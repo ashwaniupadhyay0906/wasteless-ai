@@ -1,0 +1,63 @@
+# WAI v1.24: notification titles (saved by the server in English, shown in the reader's language)
+New registration	नया पंजीकरण	Naya registration
+Account approved	खाता मंज़ूर	Account approve ho gaya
+Verification removed	सत्यापन हटाया गया	Verification hata diya gaya
+Document update	दस्तावेज़ अपडेट	Document update
+Document to review	जाँचने के लिए दस्तावेज़	Review ke liye document
+Password reset request	पासवर्ड रीसेट अनुरोध	Password reset request
+Security alert	सुरक्षा अलर्ट	Security alert
+Food-safety inspection	खाद्य सुरक्षा जाँच	Food-safety inspection
+Referral	रेफ़रल	Referral
+New donation available	नया दान उपलब्ध	Naya donation available
+New donor offer	नया दाता प्रस्ताव	Naya donor offer
+No partner yet	अभी कोई साथी नहीं	Abhi koi partner nahi
+Over-preparation	ज़रूरत से ज़्यादा तैयारी	Zarurat se zyada banaya
+New city	नया शहर	Naya shehar
+New pickup request	नया पिकअप अनुरोध	Naya pickup request
+Pickup accepted	पिकअप स्वीकार	Pickup accept hua
+Pickup declined	पिकअप अस्वीकार	Pickup decline hua
+Pickup time changed	पिकअप का समय बदला	Pickup ka time badla
+Food picked up	भोजन उठा लिया गया	Khana utha liya gaya
+Delivery confirmed	डिलीवरी पक्की	Delivery confirm hui
+Container	कंटेनर	Container
+Volunteer update	स्वयंसेवक अपडेट	Volunteer update
+Food recall alert	भोजन वापसी अलर्ट	Food recall alert
+Temperature alert	तापमान अलर्ट	Temperature alert
+Food refused	भोजन लौटाया गया	Khana lautaya gaya
+Expired stock	समय-सीमा पार स्टॉक	Expired stock
+Stock alert	स्टॉक अलर्ट	Stock alert
+Fridge empty	फ्रिज खाली	Fridge khali
+Fridge out of order	फ्रिज ख़राब	Fridge kharab
+Billing update	बिलिंग अपडेट	Billing update
+Support reply	सहायता का जवाब	Support ka jawab
+New complaint	नई शिकायत	Nayi shikayat
+Complaint update	शिकायत अपडेट	Complaint update
+New message	नया संदेश	Naya message
+Story update	कहानी अपडेट	Story update
+Kitchen task	रसोई का काम	Kitchen task
+Software update	सॉफ़्टवेयर अपडेट	Software update
+System alert	सिस्टम अलर्ट	System alert
+Weekly tips	साप्ताहिक सुझाव	Weekly tips
+Waste insight	बर्बादी की जानकारी	Waste insight
+Zero-waste day	शून्य बर्बादी दिवस	Zero-waste day
+System update	सिस्टम अपडेट	System update
+Unknown location	स्थान पता नहीं	Location pata nahi
+Local network	लोकल नेटवर्क	Local network
+Sign-in places (city / country)	साइन-इन स्थान (शहर / देश)	Sign-in jagah (shehar / desh)
+To show the city of each sign-in, put a free IP-to-city file (DB-IP “IP to City Lite”, .mmdb) at data/geoip-city.mmdb, or set GEO_HEADERS=on when the site runs behind Cloudflare, Vercel or CloudFront.	हर साइन-इन का शहर दिखाने के लिए मुफ़्त IP-से-शहर फ़ाइल (DB-IP “IP to City Lite”, .mmdb) को data/geoip-city.mmdb पर रखें, या साइट Cloudflare, Vercel या CloudFront के पीछे हो तो GEO_HEADERS=on सेट करें।	Har sign-in ka shehar dikhane ke liye free IP-to-city file (DB-IP “IP to City Lite”, .mmdb) data/geoip-city.mmdb par rakhein, ya site Cloudflare, Vercel ya CloudFront ke peeche ho to GEO_HEADERS=on set karein.
+The assistant could not answer right now	सहायक अभी जवाब नहीं दे सका	Assistant abhi jawab nahi de paya
+The answer was cut off. Please try again.	जवाब बीच में कट गया। कृपया फिर कोशिश करें।	Jawab beech me kat gaya. Phir try karein.
+Digit 1	अंक 1	Digit 1
+Digit 2	अंक 2	Digit 2
+Digit 3	अंक 3	Digit 3
+Digit 4	अंक 4	Digit 4
+Digit 5	अंक 5	Digit 5
+Digit 6	अंक 6	Digit 6
+Backup code	बैकअप कोड	Backup code
+Enter admin email	एडमिन ईमेल लिखें	Admin email likhein
+This is the first sign-in recorded for this account.	इस खाते का यह पहला दर्ज साइन-इन है।	Is account ka ye pehla record hua sign-in hai.
+The code in your app changes in {s}s	आपके ऐप का कोड {s} सेकंड में बदलेगा	Aapke app ka code {s}s me badlega
+food provider	भोजन प्रदाता	food provider
+Visitor	आगंतुक	Visitor
+visitor	आगंतुक	visitor
+The place comes from the IP address (city when the administrator has added a location file). It can be approximate.	स्थान IP पते से आता है (शहर तब दिखता है जब एडमिन ने लोकेशन फ़ाइल जोड़ी हो)। यह अनुमानित हो सकता है।	Jagah IP address se aati hai (shehar tab dikhta hai jab admin ne location file jodi ho). Ye thoda approximate ho sakta hai.

@@ -1,0 +1,186 @@
+/* WAI v1.12: twelve preloaders drawn after the design reference (glowing leaf mark, gold cloche, ripples…).
+   Colours follow the theme and the chosen style: --pl-a (main), --pl-b (second), --pl-g (gold), --pl-bg (backdrop).
+   --pl-k is the speed (Admin → Appearance → speed): 0.65 fast, 1 normal, 1.5 slow. */
+:root { --pl-bg: #04150f; --pl-a: #8ee04a; --pl-b: #1fbf8f; --pl-g: #f2c94c; --pl-ink: #eafbe9; --pl-line: rgba(255,255,255,.12); }
+html[data-theme="light"] { --pl-bg: #f1f7f3; --pl-a: #3f9b2a; --pl-b: #0f9a74; --pl-g: #c99a1c; --pl-ink: #0b2a1d; --pl-line: rgba(6,43,38,.14); }
+html[data-theme="night"] { --pl-bg: #000; }
+html[data-theme="contrast"] { --pl-bg: #000; --pl-a: #ffe600; --pl-b: #fff; --pl-g: #ffe600; --pl-ink: #fff; --pl-line: #fff; }
+html[data-style="premium"]:not([data-theme="contrast"]) { --pl-a: #e2bd6a; --pl-b: #f4dfa6; --pl-g: #e2bd6a; }
+html[data-style="premium"][data-theme="light"] { --pl-a: #9a7428; --pl-b: #c79a3c; --pl-g: #9a7428; }
+html[data-style="saffron"]:not([data-theme="contrast"]) { --pl-a: #ff9f1c; --pl-b: #ff5e3a; }
+html[data-style="saffron"][data-theme="light"] { --pl-a: #d9700a; --pl-b: #c0392b; }
+html[data-style="glass"]:not([data-theme="contrast"]), html[data-style="ocean"]:not([data-theme="contrast"]) { --pl-a: #6fe3f0; --pl-b: #2fb6d6; }
+html[data-style="glass"][data-theme="light"], html[data-style="ocean"][data-theme="light"] { --pl-a: #0b8fb0; --pl-b: #10708f; }
+html[data-style="corporate"]:not([data-theme="contrast"]) { --pl-a: #5aa9ff; --pl-b: #9cc8ff; }
+html[data-style="corporate"][data-theme="light"] { --pl-a: #1f5fbf; --pl-b: #3b82f6; }
+html[data-style="royal"]:not([data-theme="contrast"]) { --pl-a: #d4a64a; --pl-b: #b0413e; --pl-g: #d4a64a; }
+html[data-style="royal"][data-theme="light"] { --pl-bg: #f8f3e8; --pl-a: #7a1f2b; --pl-b: #b08a2e; }
+html[data-style="neon"]:not([data-theme="contrast"]) { --pl-a: #39ff9f; --pl-b: #ff3cac; }
+html[data-style="neon"][data-theme="light"] { --pl-a: #00a86b; --pl-b: #d0278a; }
+html[data-style="earth"]:not([data-theme="contrast"]) { --pl-a: #9cc25a; --pl-b: #c98b4a; }
+html[data-style="earth"][data-theme="light"] { --pl-bg: #f3efe6; --pl-a: #5f8a2e; --pl-b: #9a6332; }
+html[data-style="bento"]:not([data-theme="contrast"]) { --pl-a: #c6ff3d; --pl-b: #7cf0c8; }
+html[data-style="bento"][data-theme="light"] { --pl-a: #4d8a00; --pl-b: #0f9a74; }
+html[data-style="compact"]:not([data-theme="contrast"]) { --pl-a: #22c55e; --pl-b: #60a5fa; }
+html[data-style="compact"][data-theme="light"] { --pl-a: #16a34a; --pl-b: #2563eb; }
+
+/* backdrop follows the style too (dark / night use the style's own dark colour; light its light colour) */
+html[data-style="premium"]:not([data-theme="light"]):not([data-theme="contrast"]) { --pl-bg: #0b0c0f; } html[data-style="premium"][data-theme="light"] { --pl-bg: #f7f4ee; }
+html[data-style="saffron"]:not([data-theme="light"]):not([data-theme="contrast"]) { --pl-bg: #170b08; } html[data-style="saffron"][data-theme="light"] { --pl-bg: #fff7ee; }
+html[data-style="glass"]:not([data-theme="light"]):not([data-theme="contrast"]) { --pl-bg: #04202a; } html[data-style="glass"][data-theme="light"] { --pl-bg: #eaf6fa; }
+html[data-style="ocean"]:not([data-theme="light"]):not([data-theme="contrast"]) { --pl-bg: #061a24; } html[data-style="ocean"][data-theme="light"] { --pl-bg: #eef6fb; }
+html[data-style="corporate"]:not([data-theme="light"]):not([data-theme="contrast"]) { --pl-bg: #0a111c; } html[data-style="corporate"][data-theme="light"] { --pl-bg: #f3f5f9; }
+html[data-style="royal"]:not([data-theme="light"]):not([data-theme="contrast"]) { --pl-bg: #140b0c; }
+html[data-style="neon"]:not([data-theme="light"]):not([data-theme="contrast"]) { --pl-bg: #06060b; } html[data-style="neon"][data-theme="light"] { --pl-bg: #f4f5fb; }
+html[data-style="earth"]:not([data-theme="light"]):not([data-theme="contrast"]) { --pl-bg: #15120d; }
+html[data-style="bento"]:not([data-theme="light"]):not([data-theme="contrast"]) { --pl-bg: #0b0b0d; } html[data-style="bento"][data-theme="light"] { --pl-bg: #f2f2f4; }
+html[data-style="compact"]:not([data-theme="light"]):not([data-theme="contrast"]) { --pl-bg: #0f1115; } html[data-style="compact"][data-theme="light"] { --pl-bg: #f6f7f9; }
+html[data-style="minimal"][data-theme="light"] { --pl-bg: #f6f7f6; }
+html[data-style][data-theme="night"]:not([data-style="classic"]) { --pl-bg: #000; }
+
+/* every other shade is made from the three theme colours, so changing the style or theme recolours everything */
+:root, html[data-theme], html[data-style] { --pl-hi: color-mix(in srgb, var(--pl-a) 55%, #fff); --pl-lo: color-mix(in srgb, var(--pl-b) 70%, #000); --pl-glow: color-mix(in srgb, var(--pl-a) 55%, transparent); --pl-soft: color-mix(in srgb, var(--pl-a) 14%, transparent); }
+
+.wl-preloader { position: fixed; inset: 0; z-index: 2147483000; display: grid; place-items: center; background: radial-gradient(55% 45% at 50% 46%, color-mix(in srgb, var(--pl-a) 13%, var(--pl-bg)), var(--pl-bg) 75%); transition: opacity .4s ease, visibility .4s; }
+.wl-preloader.pl-out { opacity: 0; visibility: hidden; }
+.pl-preview-full { cursor: pointer; }
+.pl-close { position: absolute; top: 18px; right: 18px; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--pl-line); background: transparent; color: var(--pl-ink); font-size: 1rem; cursor: pointer; }
+.pl-box { --pl-k: 1; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.pl-art { position: relative; width: 150px; height: 150px; display: grid; place-items: center; }
+.pl-brand, .pl-mark { display: grid; justify-items: center; line-height: 1.02; color: var(--pl-ink); font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', system-ui, sans-serif; }
+.pl-brand b, .pl-mark b { font-size: 2.1rem; font-weight: 800; letter-spacing: .01em; text-shadow: 0 0 18px var(--pl-soft); }
+.pl-brand b::first-letter { color: var(--pl-ink); }
+.pl-brand small, .pl-mark small { font-size: .9rem; font-weight: 500; opacity: .85; margin-top: 3px; }
+.pl-mark .pl-lf { width: 26px; height: 26px; margin-bottom: 2px; }
+.pl-mark b { font-size: 1.5rem; } .pl-mark small { font-size: .62rem; }
+.pl-prev { overflow: hidden; }
+.pl-prev .pl-box { transform: scale(.55); }
+
+/* shared pieces: gradient leaf, steam */
+.pl-lf { width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 0 6px var(--pl-glow)); }
+.pl-lf .g0 { stop-color: var(--pl-b); } .pl-lf .g1 { stop-color: var(--pl-hi); }
+.pl-lf .v { fill: none; stroke: color-mix(in srgb, var(--pl-bg) 55%, var(--pl-b)); stroke-width: 1.5; stroke-linecap: round; }
+.sprout { position: relative; display: block; width: 46px; height: 30px; }
+.sprout .pl-lf { position: absolute; bottom: 0; width: 24px; height: 24px; }
+.sprout .lf-l { left: 2px; transform: scaleX(-1) rotate(8deg); } .sprout .lf-r { right: 2px; transform: rotate(-8deg); }
+.pl-steam { width: 60px; height: 34px; overflow: visible; filter: drop-shadow(0 0 4px var(--pl-glow)); }
+.pl-steam path { fill: none; stroke: var(--pl-hi); stroke-width: 3.4; stroke-linecap: round; opacity: 0; animation: pl-steam calc(2.4s * var(--pl-k)) ease-in-out infinite; }
+.pl-steam path:nth-child(2) { animation-delay: calc(.35s * var(--pl-k)); stroke: var(--pl-a); }
+.pl-steam path:nth-child(3) { animation-delay: calc(.7s * var(--pl-k)); stroke: var(--pl-b); }
+@keyframes pl-steam { 0% { opacity: 0; transform: translateY(8px); } 40% { opacity: .95; } 100% { opacity: 0; transform: translateY(-8px); } }
+@keyframes pl-spin { to { transform: rotate(360deg); } }
+.pl-art .core { position: absolute; display: grid; place-items: center; }
+
+/* 01 Sprouting Leaf: gradient sprout inside a sweeping gradient arc */
+.pl-leaf .arc { position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from 0deg, transparent 0 12%, color-mix(in srgb, var(--pl-b) 60%, transparent) 30%, var(--pl-a) 62%, var(--pl-hi) 72%, transparent 74%);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 7px), #000 calc(100% - 6px)); mask: radial-gradient(farthest-side, transparent calc(100% - 7px), #000 calc(100% - 6px));
+  animation: pl-spin calc(2.4s * var(--pl-k)) linear infinite; filter: drop-shadow(0 0 8px var(--pl-glow)); }
+.pl-leaf .soil { position: absolute; bottom: 34px; width: 96px; height: 14px; border-radius: 50%; background: radial-gradient(closest-side, var(--pl-a), color-mix(in srgb, var(--pl-b) 50%, transparent) 60%, transparent); opacity: .85; }
+.pl-leaf .stem { position: absolute; bottom: 40px; left: calc(50% - 2.5px); width: 5px; height: 44px; border-radius: 4px; background: linear-gradient(var(--pl-hi), var(--pl-b)); transform-origin: bottom; animation: pl-stem calc(2.6s * var(--pl-k)) ease-in-out infinite; box-shadow: 0 0 8px var(--pl-glow); }
+.pl-leaf .pl-l1, .pl-leaf .pl-l2 { position: absolute; width: 44px; height: 44px; bottom: 74px; animation: pl-sprout calc(2.6s * var(--pl-k)) cubic-bezier(.34, 1.56, .64, 1) infinite; }
+.pl-leaf .pl-l1 { left: 31px; transform-origin: 100% 100%; } .pl-leaf .pl-l1 .pl-lf { transform: scaleX(-1); }
+.pl-leaf .pl-l2 { left: 75px; transform-origin: 0 100%; animation-delay: calc(.18s * var(--pl-k)); }
+@keyframes pl-stem { 0%, 10% { transform: scaleY(0); } 35%, 85% { transform: scaleY(1); } 100% { transform: scaleY(0); } }
+@keyframes pl-sprout { 0%, 25% { transform: scale(0); } 50%, 85% { transform: scale(1); } 100% { transform: scale(0); } }
+
+/* 02 Filling Bowl: glass bowl, rising liquid wave, steam, glowing plate */
+.pl-bowl .pl-steam { position: absolute; top: 2px; left: 45px; }
+.pl-bowl .cup { position: absolute; top: 48px; left: 13px; width: 124px; height: 64px; border: 3px solid var(--pl-hi); border-top-width: 4px; border-radius: 4px 4px 64px 64px / 4px 4px 60px 60px; overflow: hidden;
+  background: linear-gradient(color-mix(in srgb, var(--pl-a) 10%, transparent), color-mix(in srgb, var(--pl-b) 18%, transparent)); box-shadow: 0 0 22px var(--pl-glow), inset 0 -8px 16px color-mix(in srgb, var(--pl-b) 25%, transparent); }
+.pl-bowl .liq { position: absolute; left: -50%; width: 200%; height: 100%; bottom: 0; background: linear-gradient(var(--pl-a), var(--pl-b) 55%, var(--pl-lo)); border-radius: 42% 46% 0 0; animation: pl-fill calc(2.8s * var(--pl-k)) ease-in-out infinite, pl-wave calc(1.6s * var(--pl-k)) linear infinite; }
+.pl-bowl .shine { position: absolute; top: 6px; left: 12px; width: 26px; height: 40px; border-radius: 50%; background: linear-gradient(rgba(255,255,255,.35), transparent); transform: rotate(18deg); }
+.pl-bowl .mk { position: absolute; width: 30px; height: 30px; left: 44px; top: 20px; z-index: 1; }
+.pl-bowl .plate { position: absolute; top: 112px; left: 8px; width: 134px; height: 14px; border-radius: 50%; border: 3px solid var(--pl-a); box-shadow: 0 0 16px var(--pl-glow), inset 0 0 8px var(--pl-glow); }
+@keyframes pl-fill { 0% { transform: translateY(100%); } 55%, 100% { transform: translateY(22%); } }
+@keyframes pl-wave { from { margin-left: 0; } to { margin-left: -50%; } }
+
+/* 03 Lifting Cloche: glossy dome with gold knob and rim lifts; light beam and sparkles */
+.pl-cloche .dome { position: absolute; top: 26px; left: 19px; width: 112px; height: 60px; border-radius: 112px 112px 6px 6px; transform-origin: 100% 100%; animation: pl-lid calc(2.8s * var(--pl-k)) ease-in-out infinite;
+  background: radial-gradient(70% 95% at 34% 22%, var(--pl-hi), var(--pl-a) 38%, var(--pl-b) 72%, var(--pl-lo)); box-shadow: inset 0 -8px 14px rgba(0,0,0,.22), 0 0 18px var(--pl-glow); }
+.pl-cloche .gloss { position: absolute; top: 10px; left: 18px; width: 34px; height: 16px; border-radius: 50%; background: rgba(255,255,255,.35); transform: rotate(-18deg); }
+.pl-cloche .knob { position: absolute; top: -11px; left: 47px; width: 18px; height: 14px; border-radius: 50% 50% 4px 4px; background: radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--pl-g) 40%, #fff), var(--pl-g) 60%, color-mix(in srgb, var(--pl-g) 60%, #000)); }
+.pl-cloche .rim { position: absolute; bottom: -6px; left: -7px; right: -7px; height: 9px; border-radius: 9px; background: linear-gradient(90deg, color-mix(in srgb, var(--pl-g) 60%, #000), var(--pl-g) 40%, color-mix(in srgb, var(--pl-g) 45%, #fff) 60%, var(--pl-g)); }
+.pl-cloche .mk { position: absolute; left: 42px; top: 16px; width: 28px; height: 28px; }
+.pl-cloche .mk .g0 { stop-color: color-mix(in srgb, var(--pl-lo) 70%, var(--pl-bg)); } .pl-cloche .mk .g1 { stop-color: var(--pl-b); }
+.pl-cloche .beam { position: absolute; top: 86px; left: 30px; width: 90px; height: 30px; background: radial-gradient(60% 100% at 50% 100%, var(--pl-hi), color-mix(in srgb, var(--pl-a) 40%, transparent) 50%, transparent 75%); opacity: 0; animation: pl-glow calc(2.8s * var(--pl-k)) ease-in-out infinite; }
+.pl-cloche .plate { position: absolute; top: 108px; left: 10px; width: 130px; height: 16px; border-radius: 50%; background: radial-gradient(closest-side, var(--pl-hi), var(--pl-a) 55%, transparent 70%); border: 3px solid color-mix(in srgb, var(--pl-a) 60%, #fff); box-shadow: 0 0 18px var(--pl-glow); }
+.pl-cloche .sp { position: absolute; color: var(--pl-g); font-style: normal; opacity: 0; text-shadow: 0 0 8px var(--pl-g); animation: pl-tw calc(2.8s * var(--pl-k)) ease-in-out infinite; }
+.pl-cloche .s1 { top: 6px; right: 4px; font-size: 22px; } .pl-cloche .s2 { top: 34px; right: -6px; font-size: 13px; animation-delay: calc(.3s * var(--pl-k)); } .pl-cloche .s3 { top: 70px; left: 2px; font-size: 13px; animation-delay: calc(.5s * var(--pl-k)); }
+@keyframes pl-lid { 0%, 20% { transform: none; } 50%, 70% { transform: translate(6px, -16px) rotate(15deg); } 100% { transform: none; } }
+@keyframes pl-glow { 0%, 30% { opacity: 0; } 55%, 70% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes pl-tw { 0%, 35% { opacity: 0; transform: scale(.4); } 55% { opacity: 1; transform: scale(1.15); } 80%, 100% { opacity: 0; transform: scale(.6); } }
+
+/* 04 Pulse Rings: glowing ring with the name inside; soft rings spread out */
+.pl-pulse i { position: absolute; inset: 10px; border-radius: 50%; border: 3px solid var(--pl-a); opacity: 0; animation: pl-ring calc(2.4s * var(--pl-k)) ease-out infinite; box-shadow: 0 0 14px var(--pl-glow); }
+.pl-pulse i:nth-child(2) { animation-delay: calc(.8s * var(--pl-k)); } .pl-pulse i:nth-child(3) { animation-delay: calc(1.6s * var(--pl-k)); }
+.pl-pulse .core { width: 116px; height: 116px; border-radius: 50%; border: 4px solid var(--pl-a); background: radial-gradient(circle, color-mix(in srgb, var(--pl-a) 14%, var(--pl-bg)), var(--pl-bg) 75%); box-shadow: 0 0 26px var(--pl-glow), inset 0 0 18px var(--pl-soft); }
+@keyframes pl-ring { 0% { transform: scale(.75); opacity: .9; } 100% { transform: scale(1.35); opacity: 0; } }
+
+/* 05 Dual Arcs: two gradient arcs chase around the name */
+.pl-arcs .arc { position: absolute; inset: 0; border-radius: 50%; -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 10px), #000 calc(100% - 9px)); mask: radial-gradient(farthest-side, transparent calc(100% - 10px), #000 calc(100% - 9px)); animation: pl-spin calc(1.8s * var(--pl-k)) cubic-bezier(.6, .15, .35, .9) infinite; filter: drop-shadow(0 0 7px var(--pl-glow)); }
+.pl-arcs .a1 { background: conic-gradient(from 300deg, transparent 0 2%, var(--pl-hi) 3%, var(--pl-a) 22%, color-mix(in srgb, var(--pl-a) 40%, transparent) 38%, transparent 40%); }
+.pl-arcs .a2 { background: conic-gradient(from 120deg, transparent 0 2%, var(--pl-b) 3%, color-mix(in srgb, var(--pl-b) 70%, var(--pl-hi)) 22%, color-mix(in srgb, var(--pl-b) 30%, transparent) 38%, transparent 40%); }
+.pl-arcs .core { inset: 0; animation: pl-breathe calc(1.8s * var(--pl-k)) ease-in-out infinite; }
+@keyframes pl-breathe { 0%, 100% { transform: scale(.94); } 50% { transform: scale(1.04); } }
+
+/* 06 Three-dot Wave: glowing dots with soft shadows */
+.pl-dots { display: flex; gap: 18px; align-items: end; height: 96px; width: auto; }
+.pl-dots span { display: grid; justify-items: center; gap: 12px; }
+.pl-dots span i { width: 24px; height: 24px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, var(--pl-hi), var(--pl-b) 70%); box-shadow: 0 0 16px var(--pl-glow); animation: pl-jump calc(1.2s * var(--pl-k)) ease-in-out infinite; }
+.pl-dots span:nth-child(2) i { width: 32px; height: 32px; background: radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--pl-hi) 70%, #fff), var(--pl-a) 70%); animation-delay: calc(.15s * var(--pl-k)); }
+.pl-dots span:nth-child(3) i { animation-delay: calc(.3s * var(--pl-k)); }
+.pl-dots span b { width: 28px; height: 6px; border-radius: 50%; background: radial-gradient(closest-side, var(--pl-glow), transparent); animation: pl-shadow calc(1.2s * var(--pl-k)) ease-in-out infinite; }
+.pl-dots span:nth-child(2) b { animation-delay: calc(.15s * var(--pl-k)); } .pl-dots span:nth-child(3) b { animation-delay: calc(.3s * var(--pl-k)); }
+@keyframes pl-jump { 0%, 70%, 100% { transform: translateY(0); } 35% { transform: translateY(-30px); } }
+@keyframes pl-shadow { 0%, 70%, 100% { transform: scale(1); opacity: .9; } 35% { transform: scale(.5); opacity: .35; } }
+
+/* 07 Orbit: glowing dots circle the name on a thin path */
+.pl-orbit .path { position: absolute; inset: 8px; border-radius: 50%; border: 2px solid color-mix(in srgb, var(--pl-b) 60%, transparent); box-shadow: 0 0 10px var(--pl-soft); }
+.pl-orbit .o { position: absolute; inset: 8px; animation: pl-spin calc(3s * var(--pl-k)) linear infinite; }
+.pl-orbit .o i { position: absolute; top: -10px; left: calc(50% - 10px); width: 20px; height: 20px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--pl-hi) 70%, #fff), var(--pl-a) 70%); box-shadow: 0 0 14px var(--pl-a); }
+.pl-orbit .o2 { animation-delay: calc(-1s * var(--pl-k)); } .pl-orbit .o2 i { background: radial-gradient(circle at 35% 30%, var(--pl-hi), var(--pl-b) 70%); box-shadow: 0 0 14px var(--pl-b); }
+.pl-orbit .o3 { animation-delay: calc(-2s * var(--pl-k)); } .pl-orbit .o3 i { width: 15px; height: 15px; top: -7px; left: calc(50% - 7px); }
+.pl-orbit .core { inset: 0; }
+
+/* 08 Breathing Logo / 12 Shimmer Line: the logo tile */
+.pl-tile { position: relative; width: 124px; height: 124px; border-radius: 30px; display: grid; place-items: center; align-content: center; border: 4px solid var(--pl-a); background: radial-gradient(circle at 50% 35%, color-mix(in srgb, var(--pl-a) 16%, var(--pl-bg)), var(--pl-bg) 80%); color: var(--pl-ink); box-shadow: 0 0 24px var(--pl-glow), inset 0 0 18px var(--pl-soft); }
+.pl-tile b { font: 800 1.7rem/1 'Plus Jakarta Sans', system-ui, sans-serif; margin-top: 2px; text-shadow: 0 0 14px var(--pl-soft); }
+.pl-tile .pl-smile { width: 54px; height: 14px; margin-top: 4px; border-bottom: 5px solid var(--pl-a); border-radius: 0 0 54px 54px; filter: drop-shadow(0 0 4px var(--pl-glow)); }
+.pl-breath .pl-tile { animation: pl-breath calc(2.2s * var(--pl-k)) ease-in-out infinite; }
+@keyframes pl-breath { 0%, 100% { transform: scale(.94); box-shadow: 0 0 16px var(--pl-soft), inset 0 0 14px var(--pl-soft); } 50% { transform: scale(1.04); box-shadow: 0 0 0 12px var(--pl-soft), 0 0 44px var(--pl-glow), inset 0 0 20px var(--pl-soft); } }
+.pl-shimmer { height: 70px; } .pl-shimmer .top { width: 44px; height: 44px; display: block; }
+.pl-shline { position: relative; display: block; width: 190px; height: 9px; border-radius: 9px; background: color-mix(in srgb, var(--pl-a) 14%, var(--pl-bg)); border: 1.5px solid color-mix(in srgb, var(--pl-a) 45%, transparent); overflow: hidden; margin-top: 4px; }
+.pl-shline::before { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, transparent, var(--pl-soft), transparent); }
+.pl-shline i { position: absolute; inset: 0; width: 55%; background: linear-gradient(90deg, transparent, var(--pl-a), color-mix(in srgb, var(--pl-g) 75%, #fff), var(--pl-a), transparent); animation: pl-sh calc(1.4s * var(--pl-k)) ease-in-out infinite alternate; box-shadow: 0 0 10px var(--pl-glow); }
+@keyframes pl-sh { from { transform: translateX(-40%); } to { transform: translateX(120%); } }
+
+/* 09 Soft Blob: glossy gradient blob changes shape around the name */
+.pl-blob .b { position: absolute; inset: 4px; background: radial-gradient(circle at 30% 25%, var(--pl-hi), var(--pl-a) 40%, var(--pl-b) 80%); animation: pl-morph calc(3.4s * var(--pl-k)) ease-in-out infinite; box-shadow: 0 0 34px var(--pl-glow), inset 0 -10px 20px color-mix(in srgb, var(--pl-lo) 50%, transparent); }
+.pl-blob .b2 { inset: 14px; opacity: .3; background: radial-gradient(circle, #fff, transparent 70%); animation-duration: calc(4.6s * var(--pl-k)); animation-direction: reverse; }
+.pl-blob .core { inset: 0; z-index: 1; }
+.pl-blob .pl-mark { color: color-mix(in srgb, var(--pl-bg) 85%, #000); } .pl-blob .pl-mark b { text-shadow: none; }
+.pl-blob .pl-mark .g0 { stop-color: color-mix(in srgb, var(--pl-lo) 80%, #000); } .pl-blob .pl-mark .g1 { stop-color: var(--pl-lo); }
+html[data-theme="light"] .pl-blob .pl-mark { color: #fff; }
+@keyframes pl-morph { 0%, 100% { border-radius: 42% 58% 61% 39% / 45% 39% 61% 55%; } 33% { border-radius: 60% 40% 35% 65% / 60% 55% 45% 40%; } 66% { border-radius: 38% 62% 55% 45% / 40% 60% 40% 60%; } }
+
+/* 10 Rising Bars: five gradient bars rise in turn */
+.pl-bars { display: flex; align-items: end; gap: 10px; height: 110px; width: auto; }
+.pl-bars i { width: 20px; border-radius: 7px; background: linear-gradient(to top, var(--pl-lo), var(--pl-b) 40%, var(--pl-a) 80%, var(--pl-hi)); transform-origin: bottom; animation: pl-rise calc(1.8s * var(--pl-k)) ease-in-out infinite; box-shadow: 0 0 12px var(--pl-soft); }
+.pl-bars i:nth-child(1) { height: 26%; } .pl-bars i:nth-child(2) { height: 44%; animation-delay: calc(.12s * var(--pl-k)); } .pl-bars i:nth-child(3) { height: 62%; animation-delay: calc(.24s * var(--pl-k)); }
+.pl-bars i:nth-child(4) { height: 80%; animation-delay: calc(.36s * var(--pl-k)); } .pl-bars i:nth-child(5) { height: 100%; animation-delay: calc(.48s * var(--pl-k)); }
+@keyframes pl-rise { 0%, 100% { transform: scaleY(.4); opacity: .65; } 50% { transform: scaleY(1); opacity: 1; } }
+
+/* 11 Water Ripple: a glossy drop falls again and again; glowing ripples keep spreading */
+.pl-ripple .drop { position: absolute; top: 4px; left: calc(50% - 15px); width: 30px; height: 40px; border-radius: 50% 50% 50% 50% / 62% 62% 38% 38%; background: radial-gradient(circle at 38% 62%, color-mix(in srgb, var(--pl-hi) 60%, #fff), var(--pl-a) 45%, var(--pl-b) 85%); clip-path: polygon(50% 0, 100% 62%, 92% 85%, 70% 100%, 30% 100%, 8% 85%, 0 62%); animation: pl-drop calc(1.8s * var(--pl-k)) cubic-bezier(.5, 0, .9, .6) infinite; filter: drop-shadow(0 0 10px var(--pl-glow)); }
+.pl-ripple .r { position: absolute; top: 102px; left: calc(50% - 70px); width: 140px; height: 38px; border-radius: 50%; border: 3px solid var(--pl-a); animation: pl-rip calc(1.8s * var(--pl-k)) ease-out infinite; box-shadow: 0 0 14px var(--pl-glow), inset 0 0 10px var(--pl-soft); }
+.pl-ripple .r:nth-child(3) { animation-delay: calc(-.6s * var(--pl-k)); border-color: var(--pl-hi); } .pl-ripple .r:nth-child(4) { animation-delay: calc(-1.2s * var(--pl-k)); border-color: var(--pl-b); }
+@keyframes pl-drop { 0% { transform: translateY(-6px); opacity: 0; } 10% { opacity: 1; } 70% { transform: translateY(58px); opacity: 1; } 80%, 100% { transform: translateY(64px) scale(.35); opacity: 0; } }
+@keyframes pl-rip { 0% { transform: scale(.2); opacity: 0; } 15% { opacity: 1; } 100% { transform: scale(1.1); opacity: 0; } }
+
+/* people who switched animations off see a still picture */
+@media (prefers-reduced-motion: reduce) {
+  .wl-preloader *, .pl-prev * { animation: none !important; }
+  .pl-leaf .stem, .pl-leaf .pl-l1, .pl-leaf .pl-l2 { transform: none; } .pl-bowl .liq { transform: translateY(22%); } .pl-bars i { transform: none; }
+  .pl-pulse i { opacity: .35; transform: scale(1.1); } .pl-pulse i:nth-child(n+2) { display: none; }
+  .pl-steam path, .pl-ripple .r:nth-child(2), .pl-cloche .sp { opacity: .75; } .pl-ripple .drop { opacity: 1; } .pl-cloche .beam { opacity: .8; }
+}

@@ -1,0 +1,217 @@
+# WAI v1.21: today's kitchen, admin extras, inspections, emergency teams
+{a} MB free of {b} MB	{b} MB में से {a} MB खाली	{b} MB me se {a} MB free
+{a} missing · {b} edited here · {c} waiting for review	{a} बाकी · {b} यहाँ बदले · {c} जाँच के इंतज़ार में	{a} baaki · {b} yahan edit · {c} review ke intezaar me
+{a} of {b} checked	{b} में से {a} जाँचे	{b} me se {a} check hue
+{a} of {b} connected	{b} में से {a} जुड़े	{b} me se {a} connected
+{a} of {b} items ready	{b} में से {a} आइटम तैयार	{b} me se {a} items ready
+{a} of {b} requests delivered in this period.	इस अवधि में {b} में से {a} अनुरोध पहुँचाए गए।	Is period me {b} me se {a} requests deliver hui.
+{a} of {b} steps done	{b} में से {a} चरण पूरे	{b} me se {a} steps complete
+{n} checks copied from {d}	{d} से {n} जाँचें कॉपी हुईं	{d} se {n} checks copy hue
+{n} failed last time	{n} पिछली बार विफल	{n} pichhli baar fail
+{n} on the way or waiting	{n} रास्ते में या इंतज़ार में	{n} raaste me ya waiting
+{n} phrases in the app	ऐप में {n} वाक्यांश	App me {n} phrases
+{n} with a location	{n} जगह के साथ	{n} location ke saath
+A channel shows as connected once its keys are saved. It is only proven to work after a test message gets through — check the delivery log below.	कुंजियाँ सहेजते ही चैनल जुड़ा दिखता है। यह काम करता है, यह तभी पक्का है जब टेस्ट संदेश पहुँचे — नीचे डिलीवरी लॉग देखें।	Keys save hote hi channel connected dikhta hai. Ye kaam karta hai, ye tabhi pakka hai jab test message pahunche — neeche delivery log dekhein.
+A food-safety inspection is planned on {x1}.	{x1} को खाद्य-सुरक्षा निरीक्षण तय है।	{x1} ko food-safety inspection planned hai.
+Account created	खाता बना	Account bana
+Add a kitchen task	रसोई का काम जोड़ें	Kitchen task add karein
+Add a photo	फ़ोटो जोड़ें	Photo add karein
+Add a quality check	गुणवत्ता जाँच जोड़ें	Quality check add karein
+Add a resource request	संसाधन अनुरोध जोड़ें	Resource request add karein
+Add a response team	राहत टीम जोड़ें	Response team add karein
+Add a score with the result	नतीजे के साथ स्कोर जोड़ें	Result ke saath score add karein
+Add request	अनुरोध जोड़ें	Request add karein
+Add team	टीम जोड़ें	Team add karein
+Add the keys from your provider, save, then send a test.	अपने प्रदाता की कुंजियाँ डालें, सहेजें, फिर टेस्ट भेजें।	Apne provider ki keys daalein, save karein, phir test bhejein.
+Add your kitchen location in Profile to see it on the map.	नक्शे पर देखने के लिए प्रोफ़ाइल में रसोई की जगह जोड़ें।	Map par dekhne ke liye Profile me kitchen location add karein.
+AI images and video: needs an AI key	AI चित्र और वीडियो: AI कुंजी चाहिए	AI images aur video: AI key chahiye
+AI images and video: on	AI चित्र और वीडियो: चालू	AI images aur video: on
+All channels	सभी चैनल	Sabhi channels
+All countries	सभी देश	Sabhi countries
+Also send by	इससे भी भेजें	Isse bhi bhejein
+Announcement not found	घोषणा नहीं मिली	Announcement nahi mili
+Anyone	कोई भी	Koi bhi
+App / browser push	ऐप / ब्राउज़र पुश	App / browser push
+Ask for volunteers	स्वयंसेवक माँगें	Volunteers maangein
+Average score	औसत स्कोर	Average score
+Background jobs	बैकग्राउंड काम	Background jobs
+Bell	घंटी	Bell
+Browser push	ब्राउज़र पुश	Browser push
+by kind of event	आयोजन के प्रकार से	Event ke type se
+Cancel announcement	घोषणा रद्द करें	Announcement cancel karein
+Cancel this scheduled announcement?	यह तय घोषणा रद्द करें?	Ye scheduled announcement cancel karein?
+Changed	बदला गया	Badla gaya
+Community fridges empty	सामुदायिक फ्रिज खाली	Community fridge khaali
+Community fridges out of order	सामुदायिक फ्रिज खराब	Community fridge kharaab
+conditional	शर्तों के साथ	conditional
+Connected — keys are saved	जुड़ा — कुंजियाँ सहेजी गईं	Connected — keys saved hain
+Copy from the last checklist	पिछली सूची से कॉपी करें	Pichhli checklist se copy karein
+CPU (this app)	CPU (यह ऐप)	CPU (ye app)
+CPU %	CPU %	CPU %
+CPU and memory	CPU और मेमोरी	CPU aur memory
+CSR / ESG summary	CSR / ESG सारांश	CSR / ESG summary
+Daily summary	दिन का सारांश	Daily summary
+delivered %	पहुँचाया %	delivered %
+Delivery and sync log	डिलीवरी और सिंक लॉग	Delivery aur sync log
+Delivery success	डिलीवरी सफलता	Delivery success
+Disk used	डिस्क उपयोग	Disk used
+Documents uploaded	दस्तावेज़ अपलोड हुए	Documents upload hue
+done by {n}	{n} ने किया	{n} ne kiya
+Due time	समय सीमा	Due time
+e.g. Clean the fryer	जैसे: फ्रायर साफ़ करें	Jaise: fryer saaf karein
+e.g. Cold room below 5 °C	जैसे: कोल्ड रूम 5 °C से नीचे	Jaise: cold room 5 °C se neeche
+e.g. Drinking water	जैसे: पीने का पानी	Jaise: peene ka paani
+Edit task	काम बदलें	Task edit karein
+Events	इवेंट	Events
+Failed or conditional	विफल या शर्तों के साथ	Fail ya conditional
+Food business	खाद्य व्यवसाय	Food business
+Food business not found	खाद्य व्यवसाय नहीं मिला	Food business nahi mila
+Food sources · 30 days	भोजन के स्रोत · 30 दिन	Food sources · 30 din
+Food-safety inspection result: {x1} (score {x2}).	खाद्य-सुरक्षा निरीक्षण का नतीजा: {x1} (स्कोर {x2})।	Food-safety inspection result: {x1} (score {x2}).
+Food-safety inspections	खाद्य-सुरक्षा निरीक्षण	Food-safety inspections
+for the team, today	टीम के लिए, आज	Team ke liye, aaj
+from today's records	आज के रिकॉर्ड से	Aaj ke records se
+From today's records	आज के रिकॉर्ड से	Aaj ke records se
+Fulfilled	पूरा हुआ	Fulfilled
+hinglish	हिंग्लिश	hinglish
+Hygiene and temperature checks for the day. Add them once — after that you can copy them each day.	दिन की सफ़ाई और तापमान जाँचें। एक बार जोड़ें — फिर हर दिन कॉपी कर सकते हैं।	Din ki hygiene aur temperature checks. Ek baar add karein — phir har din copy kar sakte hain.
+Impact numbers from your records	आपके रिकॉर्ड से असर के आँकड़े	Aapke records se impact numbers
+Inspection not found	निरीक्षण नहीं मिला	Inspection nahi mila
+Inspection scheduled — the business is told	निरीक्षण तय — व्यवसाय को बताया गया	Inspection schedule hua — business ko bata diya
+Inspections	निरीक्षण	Inspections
+Inspector	निरीक्षक	Inspector
+Inspector must be an admin	निरीक्षक एडमिन होना चाहिए	Inspector admin hona chahiye
+Job	काम	Job
+Joined in the last 6 months, except the total.	कुल को छोड़कर, पिछले 6 महीनों में जुड़े।	Total ke alawa, pichhle 6 mahino me jude.
+Keys saved	कुंजियाँ सहेजी गईं	Keys saved
+Kitchen notes	रसोई नोट	Kitchen notes
+kitchens and NGOs joining · 6 months	जुड़ने वाली रसोइयाँ और NGO · 6 महीने	Judne wali kitchens aur NGOs · 6 mahine
+last 200 messages · addresses are partly hidden	पिछले 200 संदेश · पते आंशिक रूप से छिपे	Pichhle 200 messages · address thode chhupe hain
+Last call	आख़िरी कॉल	Last call
+last delivered pickups	आख़िरी पहुँचाए गए पिकअप	Last delivered pickups
+Last run	आख़िरी बार चला	Last run
+Listed for NGOs	NGO के लिए सूचीबद्ध	NGOs ke liye listed
+listings by kind of food business	खाद्य व्यवसाय के प्रकार से लिस्टिंग	Food business ke type se listings
+Listings expired without pickup in the last 7 days	पिछले 7 दिनों में बिना पिकअप समाप्त लिस्टिंग	Pichhle 7 din me bina pickup expire hui listings
+load {l} · {n} cores	लोड {l} · {n} कोर	load {l} · {n} cores
+Make posters, reels and reports in minutes	मिनटों में पोस्टर, रील और रिपोर्ट बनाएँ	Minutes me posters, reels aur reports banayein
+Map of donor offers	दाता प्रस्तावों का नक्शा	Donor offers ka map
+Map of pickups	पिकअप का नक्शा	Pickups ka map
+Mark as fulfilled	पूरा हुआ चिह्नित करें	Fulfilled mark karein
+Mark done	पूरा चिह्नित करें	Done mark karein
+Mark not done	अधूरा चिह्नित करें	Not done mark karein
+Members	सदस्य	Members
+Memory (RSS)	मेमोरी (RSS)	Memory (RSS)
+memory MB	मेमोरी MB	memory MB
+Menu item not found	मेन्यू आइटम नहीं मिला	Menu item nahi mila
+Monthly food waste report	मासिक भोजन बर्बादी रिपोर्ट	Monthly food waste report
+New city or new service	नया शहर या नई सेवा	Naya city ya nayi service
+New kitchen task for you: {x1}	आपके लिए नया रसोई काम: {x1}	Aapke liye naya kitchen task: {x1}
+No active pickups right now.	अभी कोई सक्रिय पिकअप नहीं।	Abhi koi active pickup nahi.
+No inspections planned	कोई निरीक्षण तय नहीं	Koi inspection planned nahi
+No inspections yet	अभी कोई निरीक्षण नहीं	Abhi koi inspection nahi
+No job has run yet since the server started.	सर्वर शुरू होने के बाद कोई काम नहीं चला।	Server start hone ke baad koi job nahi chali.
+No messages sent yet	अभी कोई संदेश नहीं भेजा	Abhi koi message nahi bheja
+No notes yet.	अभी कोई नोट नहीं।	Abhi koi note nahi.
+No pickup requests in the last 8 weeks.	पिछले 8 हफ़्तों में कोई पिकअप अनुरोध नहीं।	Pichhle 8 hafton me koi pickup request nahi.
+No resource requests yet	अभी कोई संसाधन अनुरोध नहीं	Abhi koi resource request nahi
+No results yet	अभी कोई नतीजा नहीं	Abhi koi result nahi
+No tasks for today yet. Add one and give it to someone in your team.	आज के लिए अभी कोई काम नहीं। एक जोड़ें और टीम में किसी को दें।	Aaj ke liye abhi koi task nahi. Ek add karein aur team me kisi ko dein.
+No teams yet	अभी कोई टीम नहीं	Abhi koi team nahi
+Nobody has joined yet.	अभी कोई नहीं जुड़ा।	Abhi koi nahi juda.
+Note not found	नोट नहीं मिला	Note nahi mila
+Nothing logged for today yet.	आज का अभी कुछ दर्ज नहीं।	Aaj ka abhi kuchh log nahi hua.
+Nothing needs attention right now	अभी किसी चीज़ पर ध्यान की ज़रूरत नहीं	Abhi kisi cheez par dhyaan ki zarurat nahi
+Nothing waiting for review	जाँच के लिए कुछ बाकी नहीं	Review ke liye kuchh baaki nahi
+Numbers come from your real records — nothing is made up. Posters, animations and documents work without any AI key.	आँकड़े आपके असली रिकॉर्ड से आते हैं — कुछ भी गढ़ा नहीं जाता। पोस्टर, एनिमेशन और दस्तावेज़ बिना AI कुंजी के चलते हैं।	Numbers aapke asli records se aate hain — kuchh bhi banaya nahi jata. Posters, animation aur documents bina AI key ke chalte hain.
+offers	प्रस्ताव	offers
+one sample a minute	हर मिनट एक नमूना	Har minute ek sample
+Only a scheduled announcement can be changed	केवल तय घोषणा बदली जा सकती है	Sirf scheduled announcement badal sakte hain
+Only photos can be added to a menu item	मेन्यू आइटम में केवल फ़ोटो जोड़ी जा सकती है	Menu item me sirf photo add ho sakti hai
+Only the writer or a manager can remove this note	यह नोट केवल लिखने वाला या मैनेजर हटा सकता है	Ye note sirf likhne wala ya manager hata sakta hai
+Open offers on the map	नक्शे पर खुले प्रस्ताव	Map par open offers
+Open requests	खुले अनुरोध	Open requests
+Organisation verified	संगठन सत्यापित	Organisation verified
+Organisations waiting for verification	सत्यापन के इंतज़ार में संगठन	Verification ke intezaar me organisations
+Passed	पास	Passed
+People in teams	टीमों में लोग	Teams me log
+Photo saved	फ़ोटो सहेजी गई	Photo save hui
+Pick a date and time	तारीख और समय चुनें	Date aur time chunein
+pick one to start	शुरू करने के लिए एक चुनें	Shuru karne ke liye ek chunein
+Pickup map	पिकअप नक्शा	Pickup map
+pickup requests per week · 8 weeks	हर हफ़्ते पिकअप अनुरोध · 8 हफ़्ते	Har hafte pickup requests · 8 hafte
+Places appear here once they have a location.	जगह मिलते ही स्थान यहाँ दिखेंगे।	Location milte hi jagah yahan dikhengi.
+planned and done by the authority	प्राधिकरण द्वारा तय और किए गए	Authority dwara planned aur kiye gaye
+Posters, animation, PDF, Word, PPT: ready	पोस्टर, एनिमेशन, PDF, Word, PPT: तैयार	Posters, animation, PDF, Word, PPT: ready
+Prep timeline	तैयारी समयरेखा	Prep timeline
+Preparation status	तैयारी की स्थिति	Preparation status
+Preparing	बन रहा है	Ban raha hai
+Priority	प्राथमिकता	Priority
+Quality checklist	गुणवत्ता जाँच सूची	Quality checklist
+Quality checks	गुणवत्ता जाँचें	Quality checks
+Recent donations	हाल के दान	Recent donations
+Record result	नतीजा दर्ज करें	Result record karein
+Record the result	नतीजा दर्ज करें	Result record karein
+released	मुक्त	released
+Remove photo	फ़ोटो हटाएँ	Photo hatayein
+Remove this task?	यह काम हटाएँ?	Ye task hatayein?
+Resource requests	संसाधन अनुरोध	Resource requests
+Response teams	राहत टीमें	Response teams
+response teams and resources	राहत टीमें और संसाधन	Response teams aur resources
+Result saved — the business is told	नतीजा सहेजा — व्यवसाय को बताया गया	Result save hua — business ko bata diya
+Review queue	जाँच कतार	Review queue
+Reviewed	जाँचा गया	Reviewed
+Reviewed by the administrator	एडमिन द्वारा जाँचा गया	Admin ne review kiya
+Runs / failed	चले / विफल	Runs / failed
+Samples are taken every minute while the server runs and are kept in memory only (last 2 hours).	सर्वर चलते समय हर मिनट नमूने लिए जाते हैं और केवल मेमोरी में रखे जाते हैं (पिछले 2 घंटे)।	Server chalte samay har minute samples liye jaate hain aur sirf memory me rakhe jaate hain (pichhle 2 ghante).
+Save result	नतीजा सहेजें	Result save karein
+Schedule an inspection	निरीक्षण तय करें	Inspection schedule karein
+Schedule announcement	घोषणा तय करें	Announcement schedule karein
+Scheduled for {d}	{d} के लिए तय	{d} ke liye scheduled
+Score	स्कोर	Score
+Score (0–100)	स्कोर (0–100)	Score (0–100)
+Score must be between 0 and 100	स्कोर 0 से 100 के बीच होना चाहिए	Score 0 se 100 ke beech hona chahiye
+Send at	भेजने का समय	Send at
+Send later	बाद में भेजें	Baad me bhejein
+Send now	अभी भेजें	Abhi bhejein
+Served	परोसा गया	Serve hua
+Setup steps	सेटअप चरण	Setup steps
+Share festival food safely	त्योहार का भोजन सुरक्षित बाँटें	Tyohaar ka khana safely share karein
+Show reviewed too	जाँचे हुए भी दिखाएँ	Reviewed bhi dikhayein
+since the server started	सर्वर शुरू होने के बाद से	Server start hone ke baad se
+Slides for a review meeting	समीक्षा बैठक के लिए स्लाइड	Review meeting ke liye slides
+standby	तैयार खड़ी	standby
+Task	काम	Task
+Task not found	काम नहीं मिला	Task nahi mila
+Tasks done	पूरे काम	Tasks done
+Team lead	टीम प्रमुख	Team lead
+Team name	टीम का नाम	Team ka naam
+Team not found	टीम नहीं मिली	Team nahi mili
+Teams & resources	टीमें और संसाधन	Teams aur resources
+Teams active	सक्रिय टीमें	Active teams
+Templates	टेम्पलेट	Templates
+text changed by admins, checked by a second person	एडमिन द्वारा बदला पाठ, दूसरे व्यक्ति द्वारा जाँचा	Admin ka badla text, doosra vyakti check kare
+Thank partners and volunteers	साथियों और स्वयंसेवकों को धन्यवाद	Partners aur volunteers ko thank you
+That person is not in your team	वह व्यक्ति आपकी टीम में नहीं है	Wo vyakti aapki team me nahi hai
+The bell list always gets it. Other channels reach only people who turned them on, and only when that channel is set up in Integrations.	घंटी सूची में हमेशा जाता है। दूसरे चैनल केवल उन्हीं तक पहुँचते हैं जिन्होंने उन्हें चालू किया है, और तभी जब वह चैनल इंटीग्रेशन में सेट हो।	Bell list me hamesha jata hai. Doosre channels sirf unhi tak pahunchte hain jinhone on kiya hai, aur tabhi jab wo channel Integrations me set ho.
+The chart fills in as samples are taken (one a minute).	नमूने लेने के साथ चार्ट भरता है (हर मिनट एक)।	Samples lene ke saath chart bharta hai (har minute ek).
+There is no earlier checklist to copy. Add the checks once and they can be copied from then on.	कॉपी करने के लिए पहले की कोई सूची नहीं है। एक बार जाँचें जोड़ें, फिर उन्हें कॉपी किया जा सकता है।	Copy karne ke liye pehle ki koi checklist nahi. Ek baar checks add karein, phir copy ho sakti hai.
+things that need attention	जिन पर ध्यान चाहिए	Jin par dhyaan chahiye
+This day already has a checklist	इस दिन की सूची पहले से है	Is din ki checklist pehle se hai
+Time must look like 14:30	समय 14:30 जैसा होना चाहिए	Time 14:30 jaisa hona chahiye
+Title (optional)	शीर्षक (वैकल्पिक)	Title (optional)
+total users	कुल उपयोगकर्ता	Total users
+Translation	अनुवाद	Translation
+Translation not found	अनुवाद नहीं मिला	Translation nahi mila
+Translation progress	अनुवाद प्रगति	Translation progress
+User growth	उपयोगकर्ता वृद्धि	User growth
+Verification progress	सत्यापन प्रगति	Verification progress
+Waste rate above 15% in the last 30 days (percent)	पिछले 30 दिनों में बर्बादी दर 15% से ऊपर (प्रतिशत)	Pichhle 30 din me waste rate 15% se upar (percent)
+Webhook calls · last result	वेबहुक कॉल · आख़िरी नतीजा	Webhook calls · last result
+What is needed	क्या चाहिए	Kya chahiye
+Where offers come from	प्रस्ताव कहाँ से आते हैं	Offers kahan se aate hain
+where uploads are stored	जहाँ अपलोड रखे जाते हैं	Jahan uploads rakhe jaate hain
+where your food is going	आपका भोजन कहाँ जा रहा है	Aapka khana kahan ja raha hai
+Who provided it (optional)	किसने दिया (वैकल्पिक)	Kisne diya (optional)
+Write a note for the team…	टीम के लिए नोट लिखें…	Team ke liye note likhein…
+your kitchen	आपकी रसोई	Aapki kitchen

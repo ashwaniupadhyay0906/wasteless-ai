@@ -1,0 +1,270 @@
+# WAI v.1.02 — part 7
+Every delivery is recorded in a tamper-proof ledger. Scan to verify.	हर डिलीवरी छेड़छाड़-रोधी लेजर में दर्ज है। जाँचने के लिए स्कैन करें।	Har delivery tamper-proof ledger mein darj hai. Verify karne ke liye scan karein.
+Every delivery, donor collection, receipt and certificate is chained by SHA-256. Anyone can check an entry at /verify.	हर डिलीवरी, दान संग्रह, रसीद और प्रमाणपत्र SHA-256 से जुड़ी चेन में है। कोई भी /verify पर जाँच सकता है।	Har delivery, donor collection, receipt aur certificate SHA-256 chain mein hai. Koi bhi /verify par check kar sakta hai.
+Every delivery, donor collection, receipt and certificate on WasteLess AI is written to a tamper-proof ledger. Paste the code from a certificate or receipt, or scan its QR code.	WasteLess AI पर हर डिलीवरी, दान संग्रह, रसीद और प्रमाणपत्र छेड़छाड़-रोधी लेजर में लिखा जाता है। प्रमाणपत्र या रसीद का कोड डालें, या उसका QR कोड स्कैन करें।	WasteLess AI par har delivery, donor collection, receipt aur certificate tamper-proof ledger mein likha jata hai. Certificate ya receipt ka code daalein, ya uska QR code scan karein.
+Every edit makes a new version, so you can always go back.	हर बदलाव नया संस्करण बनाता है, इसलिए आप हमेशा पीछे जा सकते हैं।	Har edit naya version banata hai, isliye aap hamesha wapas ja sakte hain.
+Every verified kitchen and NGO in the city gets an alert. The website shows a banner, and kitchens can mark food as “Emergency relief”.	शहर की हर सत्यापित रसोई और NGO को अलर्ट जाता है। वेबसाइट पर बैनर दिखता है, और रसोई खाने को “आपातकालीन राहत” चिह्नित कर सकती है।	City ki har verified kitchen aur NGO ko alert jata hai. Website par banner dikhta hai, aur kitchens khane ko “Emergency relief” mark kar sakti hain.
+Everything	सब कुछ	Sab kuchh
+Expected demand today	आज की अनुमानित माँग	Aaj ki expected demand
+Expected shortage	अनुमानित कमी	Expected kami
+Expired	समाप्त	Expire
+Expiring within 24 hours:	24 घंटे में समाप्त होने वाला:	24 ghante mein expire hone wala:
+Extra food from a wedding, party, langar or your home? Tell us and a verified NGO nearby will collect it. No account needed.	शादी, पार्टी, लंगर या घर का बचा खाना? हमें बताएँ, पास का सत्यापित NGO ले जाएगा। खाते की ज़रूरत नहीं।	Shaadi, party, langar ya ghar ka extra khana? Humein batayein, paas ka verified NGO le jayega. Account ki zaroorat nahi.
+Facebook	Facebook	Facebook
+Facebook / Instagram / Threads	Facebook / Instagram / Threads	Facebook / Instagram / Threads
+Facebook Page	Facebook पेज	Facebook Page
+Facebook Pages, Instagram business accounts, Threads and LinkedIn pages need a Meta / LinkedIn developer app; the app must pass their review before it can post for you.	Facebook पेज, Instagram बिज़नेस खाते, Threads और LinkedIn पेज के लिए Meta / LinkedIn डेवलपर ऐप चाहिए; आपकी ओर से पोस्ट करने से पहले ऐप को उनकी समीक्षा पास करनी होती है।	Facebook Pages, Instagram business accounts, Threads aur LinkedIn pages ke liye Meta / LinkedIn developer app chahiye; aapki taraf se post karne se pehle app ko unka review pass karna hota hai.
+failed	विफल	fail
+Failed	विफल	Fail
+Families and event hosts can offer food without an account — claim it in Donor offers.	परिवार और कार्यक्रम आयोजक बिना खाते के खाना दे सकते हैं — Donor offers में इसे लें।	Families aur event hosts bina account ke khana de sakte hain — Donor offers mein claim karein.
+Feature	फ़ीचर	Feature
+Feature switches	फ़ीचर स्विच	Feature switches
+Festival	त्योहार	Tyohaar
+Festival calendar API	त्योहार कैलेंडर API	Festival calendar API
+Festival dates (Diwali, Eid, Holi…) change every year. Import public holidays, then check and add festivals yourself.	त्योहारों की तारीखें (दिवाली, ईद, होली…) हर साल बदलती हैं। सार्वजनिक छुट्टियाँ आयात करें, फिर त्योहार खुद जाँचकर जोड़ें।	Tyohaaron ki dates (Diwali, Eid, Holi…) har saal badalti hain. Public holidays import karein, phir festivals khud check karke add karein.
+Festival poster: share your extra sweets this Diwali	त्योहार पोस्टर: इस दिवाली अपनी अतिरिक्त मिठाई बाँटें	Festival poster: is Diwali apni extra mithai baantein
+Figures come from confirmed deliveries in WasteLess AI.	आँकड़े WasteLess AI की पुष्टि हुई डिलीवरी से आते हैं।	Figures WasteLess AI ki confirmed deliveries se aate hain.
+figures confirmed at delivery	डिलीवरी पर पुष्टि हुए आँकड़े	delivery par confirm hue figures
+File is too large (max 40 MB)	फ़ाइल बहुत बड़ी है (अधिकतम 40 MB)	File bahut badi hai (max 40 MB)
+Fill	भराव	Bharav
+Find an NGO	NGO ढूँढें	NGO dhoondhein
+Find food near you	अपने पास खाना ढूँढें	Apne paas khana dhoondhein
+Fit for	किसके लिए ठीक	Kiske liye theek
+Flood relief — Gomti Nagar	बाढ़ राहत — गोमती नगर	Flood relief — Gomti Nagar
+Follow the recommended quantity in AI forecast — it already includes a safety buffer.	AI पूर्वानुमान की सुझाई मात्रा अपनाएँ — इसमें पहले से सुरक्षा गुंजाइश है।	AI forecast ki recommended quantity follow karein — usmein pehle se safety buffer hai.
+Food	खाना	Khana
+Food bank	फ़ूड बैंक	Food bank
+Food businesses	खाद्य व्यवसाय	Food businesses
+Food complaints	खाने की शिकायतें	Food complaints
+Food from a {x1} donor: about {x2} meals — open Donor offers to claim it.	{x1} दानकर्ता से खाना: लगभग {x2} भोजन — लेने के लिए Donor offers खोलें।	{x1} donor se khana: lagbhag {x2} meals — claim karne ke liye Donor offers kholein.
+Food from homes, weddings and events	घरों, शादियों और कार्यक्रमों से खाना	Gharon, shaadiyon aur events se khana
+Food must stay good for at least 30 more minutes	खाना कम से कम 30 मिनट और ठीक रहना चाहिए	Khana kam se kam 30 minute aur theek rehna chahiye
+Food not fit for people goes to animal shelters and gaushalas; the rest to compost or biogas — nothing to landfill.	जो खाना लोगों के लिए ठीक नहीं, वह पशु आश्रय और गौशाला जाता है; बाकी कम्पोस्ट या बायोगैस — कूड़े में कुछ नहीं।	Jo khana logon ke liye theek nahi woh animal shelters aur gaushala jata hai; baaki compost ya biogas — landfill mein kuchh nahi.
+Food offered by homes, weddings and events near you	आपके पास घरों, शादियों और कार्यक्रमों से दिया गया खाना	Aapke paas gharon, shaadiyon aur events se diya gaya khana
+FOOD RECALL from {x1}: {x2}. Stop serving it and check the pickups listed in Recalls.	{x1} से खाद्य रिकॉल: {x2}। इसे परोसना बंद करें और Recalls में दिए पिकअप जाँचें।	{x1} se FOOD RECALL: {x2}. Ise parosna band karein aur Recalls mein diye pickups check karein.
+Food recalls & batch tracing	खाद्य रिकॉल और बैच ट्रेसिंग	Food recalls & batch tracing
+Food rescue review	खाद्य बचाव समीक्षा	Food rescue review
+Food safety checklist	खाद्य सुरक्षा जाँच सूची	Food safety checklist
+Food safety checklist for my staff in Hindi	मेरे कर्मचारियों के लिए हिंदी में खाद्य सुरक्षा जाँच सूची	Mere staff ke liye Hindi mein food safety checklist
+Food safety checks at pickup	पिकअप पर खाद्य सुरक्षा जाँच	Pickup par food safety checks
+Food safety inspection	खाद्य सुरक्षा निरीक्षण	Food safety inspection
+Food Safety Officer	खाद्य सुरक्षा अधिकारी	Food Safety Officer
+Food safety score	खाद्य सुरक्षा स्कोर	Food safety score
+Food saved	बचाया गया खाना	Bachaya gaya khana
+Food type	खाने का प्रकार	Khane ka type
+Food was cooked today and kept covered	खाना आज पका और ढका रखा गया	Khana aaj paka aur dhaka rakha gaya
+Food waste	खाने की बर्बादी	Food waste
+Food waste report	खाने की बर्बादी रिपोर्ट	Food waste report
+For	किसके लिए	Kiske liye
+For animals	पशुओं के लिए	Janwaron ke liye
+For municipal corporations and city officers: food rescued, waste rate, hunger hotspots, fridges and emergencies in one place.	नगर निगम और शहर अधिकारियों के लिए: बचाया खाना, बर्बादी दर, भूख के हॉटस्पॉट, फ़्रिज और आपातकाल एक जगह।	Nagar nigam aur city officers ke liye: bachaya khana, waste rate, hunger hotspots, fridges aur emergencies ek jagah.
+For people	लोगों के लिए	Logon ke liye
+Free	मुफ़्त	Free
+fridge	फ़्रिज	fridge
+Fridge	फ़्रिज	Fridge
+Fridge not found	फ़्रिज नहीं मिला	Fridge nahi mila
+From console.cloud.google.com.	console.cloud.google.com से।	console.cloud.google.com se.
+From developer.x.com (paid plan needed to post).	developer.x.com से (पोस्ट करने के लिए सशुल्क प्लान चाहिए)।	developer.x.com se (post karne ke liye paid plan chahiye).
+From developers.facebook.com. Ad account ID looks like act_123…	developers.facebook.com से। विज्ञापन खाता ID act_123… जैसा होता है	developers.facebook.com se. Ad account ID act_123… jaisa hota hai
+From developers.pinterest.com.	developers.pinterest.com से।	developers.pinterest.com se.
+From linkedin.com/developers.	linkedin.com/developers से।	linkedin.com/developers se.
+From where I am	जहाँ मैं हूँ वहाँ से	Jahan main hoon wahan se
+fruit	फल	fruit
+Fruit	फल	Fal
+Fruit & vegetables	फल और सब्ज़ियाँ	Fal aur sabziyan
+Full transparency report	पूरी पारदर्शिता रिपोर्ट	Poori transparency report
+Gaushala	गौशाला	Gaushala
+Generate	बनाएँ	Generate
+Genuine record	असली रिकॉर्ड	Asli record
+Get my own forecast	मेरा अपना पूर्वानुमान पाएँ	Mera apna forecast paayein
+Give food now	अभी खाना दें	Abhi khana dein
+Give this code to the person who collects the food	यह कोड खाना लेने वाले व्यक्ति को दें	Yeh code khana lene wale ko dein
+Give this code to the person who collects the food:	यह कोड खाना लेने वाले व्यक्ति को दें:	Yeh code khana lene wale ko dein:
+Give to…	किसे दें…	Kise dein…
+Go live	लाइव करें	Live karein
+Goes to	कहाँ जाता है	Kahan jata hai
+Goes to (path on this site)	कहाँ जाता है (इस साइट का पथ)	Kahan jata hai (is site ka path)
+Good until	कब तक ठीक	Kab tak theek
+Google / YouTube (prepare)	Google / YouTube (तैयार करें)	Google / YouTube (prepare)
+Google and LinkedIn campaigns are prepared here; open the platform's ads manager to launch them (their APIs need extra approval). Use the brief and tracking link shown.	Google और LinkedIn अभियान यहाँ तैयार होते हैं; शुरू करने के लिए उनका ads manager खोलें (उनकी API को अतिरिक्त स्वीकृति चाहिए)। दिखाया गया ब्रीफ़ और ट्रैकिंग लिंक इस्तेमाल करें।	Google aur LinkedIn campaigns yahan prepare hote hain; launch karne ke liye unka ads manager kholein (unki APIs ko extra approval chahiye). Dikhaya gaya brief aur tracking link use karein.
+Google app (YouTube, Google Ads)	Google ऐप (YouTube, Google Ads)	Google app (YouTube, Google Ads)
+Got it. Now tell me how to edit it — for example “crop to square, make it brighter and add the text Thank you”.	मिल गया। अब बताएँ कैसे बदलना है — जैसे “चौकोर काटो, चमकीला करो और Thank you लिखो”।	Mil gaya. Ab batayein kaise edit karna hai — jaise “square crop karo, brighter karo aur Thank you likho”.
+Grade	श्रेणी	Grade
+Grocery / supermarket	किराना / सुपरमार्केट	Grocery / supermarket
+Grow & connect	बढ़ें और जुड़ें	Grow & connect
+Grow city by city	शहर-दर-शहर बढ़ें	City by city badhein
+Halal	हलाल	Halal
+Halve food waste	खाने की बर्बादी आधी करें	Food waste aadha karein
+Handover code	हैंडओवर कोड	Handover code
+Handover code from the donor	दानकर्ता का हैंडओवर कोड	Donor ka handover code
+Handover code from the kitchen	रसोई का हैंडओवर कोड	Kitchen ka handover code
+Handovers confirmed with a code	कोड से पुष्टि हुए हैंडओवर	Code se confirm hue handovers
+Hash	हैश	Hash
+Help center	सहायता केंद्र	Help center
+Help center articles (also used by the assistant)	सहायता केंद्र लेख (सहायक भी इस्तेमाल करता है)	Help center articles (assistant bhi use karta hai)
+Help us pick up surplus food and deliver it to people who need it. Join for a few hours a week.	अतिरिक्त खाना उठाकर ज़रूरतमंदों तक पहुँचाने में मदद करें। हफ़्ते में कुछ घंटे जुड़ें।	Extra khana uthakar zarooratmandon tak pahunchane mein madad karein. Hafte mein kuchh ghante judein.
+Here it is. Tell me what to change (for example “make the title bigger” or “add our logo”).	यह रहा। बताएँ क्या बदलना है (जैसे “शीर्षक बड़ा करो” या “हमारा लोगो जोड़ो”)।	Yeh raha. Batayein kya badalna hai (jaise “title bada karo” ya “hamara logo add karo”).
+Hi! Ask me anything about WasteLess AI.	नमस्ते! WasteLess AI के बारे में कुछ भी पूछें।	Namaste! WasteLess AI ke baare mein kuchh bhi poochhein.
+Hierarchical training (city → country → global)	पदानुक्रमित प्रशिक्षण (शहर → देश → वैश्विक)	Hierarchical training (city → country → global)
+Highest allowed °C	अधिकतम अनुमत °C	Maximum allowed °C
+Holidays and festivals	छुट्टियाँ और त्योहार	Chhuttiyan aur tyohaar
+Holidays by country	देश के अनुसार छुट्टियाँ	Country ke hisaab se chhuttiyan
+home	घर	ghar
+Home	घर	Ghar
+Home page	होम पेज	Home page
+Hospital	अस्पताल	Hospital
+Hostel / mess	हॉस्टल / मेस	Hostel / mess
+hot (above 60 °C)	गरम (60 °C से ऊपर)	garam (60 °C se upar)
+Hot food is above 60 °C or cooled below 5 °C within 2 hours	गरम खाना 60 °C से ऊपर हो या 2 घंटे में 5 °C से नीचे ठंडा किया गया हो	Garam khana 60 °C se upar ho ya 2 ghante mein 5 °C se neeche thanda kiya gaya ho
+Hotspot not found	हॉटस्पॉट नहीं मिला	Hotspot nahi mila
+Hotspots & fridges	हॉटस्पॉट और फ़्रिज	Hotspots & fridges
+Hours	घंटे	Ghante
+Hours are logged automatically from pickup to delivery. NSS / NCC students can download a verified certificate.	पिकअप से डिलीवरी तक के घंटे अपने-आप दर्ज होते हैं। NSS / NCC छात्र सत्यापित प्रमाणपत्र डाउनलोड कर सकते हैं।	Pickup se delivery tak ke ghante apne-aap log hote hain. NSS / NCC students verified certificate download kar sakte hain.
+Hours cannot be in the future	घंटे भविष्य के नहीं हो सकते	Hours future ke nahi ho sakte
+Hours given	दिए गए घंटे	Diye gaye ghante
+How do I register my kitchen?	मैं अपनी रसोई कैसे पंजीकृत करूँ?	Main apni kitchen kaise register karoon?
+How does WasteLess AI work?	WasteLess AI कैसे काम करता है?	WasteLess AI kaise kaam karta hai?
+How great is the need (1–5)	ज़रूरत कितनी है (1–5)	Zaroorat kitni hai (1–5)
+How happy were the people? (optional)	लोग कितने खुश थे? (वैकल्पिक)	Log kitne khush the? (optional)
+How many	कितने	Kitne
+How many approvals are pending?	कितनी स्वीकृतियाँ बाकी हैं?	Kitne approvals pending hain?
+How many meals were saved?	कितने भोजन बचाए गए?	Kitne meals bachaye gaye?
+How much should I cook tomorrow?	कल मुझे कितना पकाना चाहिए?	Kal mujhe kitna pakana chahiye?
+How posting works	पोस्टिंग कैसे काम करती है	Posting kaise kaam karti hai
+How should I edit it?	इसे कैसे बदलूँ?	Ise kaise edit karoon?
+How should we alert you?	हम आपको कैसे सूचित करें?	Aapko kaise alert karein?
+How we prove it	हम इसे कैसे साबित करते हैं	Hum ise kaise saabit karte hain
+Hunger hotspots	भूख के हॉटस्पॉट	Hunger hotspots
+I can list {n} meals as surplus for 3 hours. Confirm to notify nearby NGOs.	मैं {n} भोजन 3 घंटे के लिए अतिरिक्त के रूप में सूचीबद्ध कर सकता हूँ। पास के NGO को बताने के लिए पुष्टि करें।	Main {n} meals 3 ghante ke liye surplus list kar sakta hoon. Paas ke NGOs ko batane ke liye confirm karein.
+I could not understand the change. Try: "first 15 seconds", "make it a reel", "mute", "add our logo", "write \"Thank you\" at the bottom"	बदलाव समझ नहीं आया। ऐसे लिखें: "पहले 15 सेकंड", "रील बनाओ", "आवाज़ बंद", "हमारा लोगो जोड़ो", "नीचे \"Thank you\" लिखो"	Badlaav samajh nahi aaya. Aise likhein: "first 15 seconds", "reel banao", "mute", "hamara logo lagao", "neeche \"Thank you\" likho"
+I could not understand the change. Try: "make it brighter", "make it a 9:16 story", "add our logo top right", "write \"Thank you\" at the bottom"	बदलाव समझ नहीं आया। ऐसे लिखें: "चमकीला करो", "9:16 स्टोरी बनाओ", "ऊपर दाएँ हमारा लोगो जोड़ो", "नीचे \"Thank you\" लिखो"	Badlaav samajh nahi aaya. Aise likhein: "brighter karo", "9:16 story banao", "upar right hamara logo lagao", "neeche \"Thank you\" likho"
+I have extra food from a wedding	मेरे पास शादी का बचा खाना है	Mere paas shaadi ka extra khana hai
+I will collect	मैं ले जाऊँगा	Main le jaunga
+If a batch turns out unsafe, find every NGO that received it and alert them at once.	अगर कोई बैच असुरक्षित निकले, तो उसे पाने वाले हर NGO को ढूँढकर तुरंत सूचित करें।	Agar koi batch unsafe nikle, to use paane wale har NGO ko dhoondhkar turant alert karein.
+If your city is not open yet, we will add you to the waiting list.	अगर आपका शहर अभी खुला नहीं है, तो हम आपको प्रतीक्षा सूची में जोड़ देंगे।	Agar aapki city abhi open nahi hai, to hum aapko waiting list mein add kar denge.
+If your kitchen shares this many meals every day, in one year that is:	अगर आपकी रसोई रोज़ इतने भोजन बाँटे, तो एक साल में यह होगा:	Agar aapki kitchen roz itne meals baante, to ek saal mein yeh hoga:
+Images	इमेज	Images
+Impact calculator	प्रभाव कैलकुलेटर	Impact calculator
+Impact of {name}	{name} का प्रभाव	{name} ka impact
+Impact report	प्रभाव रिपोर्ट	Impact report
+Impact so far	अब तक का प्रभाव	Ab tak ka impact
+imperial	इंपीरियल	imperial
+Import {n} rows	{n} पंक्तियाँ आयात करें	{n} rows import karein
+Import Excel / CSV	Excel / CSV आयात	Excel / CSV import
+import it into Postman or Swagger UI.	इसे Postman या Swagger UI में आयात करें।	ise Postman ya Swagger UI mein import karein.
+Import past food logs	पुराने खाद्य लॉग आयात करें	Purane food logs import karein
+Import this year	इस साल की आयात करें	Is saal ki import karein
+Imported	आयात हुआ	Import ho gaya
+impressions	इंप्रेशन	impressions
+in	में	mein
+in the fridge	फ़्रिज में	fridge mein
+including 5 min per stop	हर पड़ाव पर 5 मिनट सहित	har stop par 5 minute shamil
+Individual	व्यक्तिगत	Individual
+Inspect	जाँचें	Inspect karein
+inspector	निरीक्षक	inspector
+Instagram (Business / Creator)	Instagram (बिज़नेस / क्रिएटर)	Instagram (Business / Creator)
+Instagram business account ID and the linked Page token	Instagram बिज़नेस खाता ID और जुड़े पेज का टोकन	Instagram business account ID aur linked Page token
+Instagram, Facebook photos, Threads and Pinterest download your media from your website, so PUBLIC_URL must be your https:// address.	Instagram, Facebook फ़ोटो, Threads और Pinterest आपकी वेबसाइट से मीडिया डाउनलोड करते हैं, इसलिए PUBLIC_URL आपका https:// पता होना चाहिए।	Instagram, Facebook photos, Threads aur Pinterest aapki website se media download karte hain, isliye PUBLIC_URL aapka https:// address hona chahiye.
+intact	सही	intact
+Integrations	एकीकरण	Integrations
+Interests	रुचियाँ	Interests
+Invalid push subscription	गलत पुश सदस्यता	Galat push subscription
+Invite other kitchens and NGOs	दूसरी रसोइयों और NGO को आमंत्रित करें	Doosri kitchens aur NGOs ko invite karein
+Is it still safe? (freshness check)	क्या यह अभी भी सुरक्षित है? (ताज़गी जाँच)	Kya yeh abhi bhi safe hai? (freshness check)
+Item names must match your menu items (or set a mapping).	आइटम के नाम आपके मेनू आइटम से मिलने चाहिए (या मैपिंग तय करें)।	Item names aapke menu items se milne chahiye (ya mapping set karein).
+Jain	जैन	Jain
+Join me on WasteLess AI — together we turn extra food into meals.	WasteLess AI पर मेरे साथ जुड़ें — मिलकर अतिरिक्त खाने को भोजन बनाएँ।	WasteLess AI par mere saath judein — milkar extra khane ko meals banayein.
+kcal per unit (optional)	प्रति यूनिट kcal (वैकल्पिक)	Har unit kcal (optional)
+keeps the last {n}	अंतिम {n} रखता है	aakhri {n} rakhta hai
+Kept	रखा गया	Rakha gaya
+Key ID, secret and webhook secret; plans as JSON.	Key ID, सीक्रेट और वेबहुक सीक्रेट; प्लान JSON में।	Key ID, secret aur webhook secret; plans JSON mein.
+Keys are created automatically. Contact email for push services.	कुंजियाँ अपने-आप बनती हैं। पुश सेवाओं के लिए संपर्क ईमेल।	Keys apne-aap banti hain. Push services ke liye contact email.
+kg CO₂e avoided (estimate)	kg CO₂e बचा (अनुमान)	kg CO₂e bacha (estimate)
+kind	प्रकार	kind
+Kind	प्रकार	Kind
+kitchen	रसोई	kitchen
+Kitchens	रसोइयाँ	Kitchens
+Kitchens (clients)	रसोइयाँ (क्लाइंट)	Kitchens (clients)
+Kitchens / NGOs	रसोइयाँ / NGO	Kitchens / NGOs
+Kitchens predict demand with AI and share safe surplus with NGOs nearby. Join today.	रसोइयाँ AI से माँग का अनुमान लगाती हैं और सुरक्षित अतिरिक्त खाना पास के NGO से बाँटती हैं। आज ही जुड़ें।	Kitchens AI se demand predict karti hain aur safe surplus paas ke NGOs ke saath baantti hain. Aaj hi judein.
+Kitchens that share surplus food and NGOs that deliver it make this possible.	अतिरिक्त खाना बाँटने वाली रसोइयाँ और उसे पहुँचाने वाले NGO इसे संभव बनाते हैं।	Surplus khana baantne wali kitchens aur use pahunchane wale NGOs ise mumkin banate hain.
+Landscape 16:9 (YouTube)	लैंडस्केप 16:9 (YouTube)	Landscape 16:9 (YouTube)
+Langar / religious event	लंगर / धार्मिक कार्यक्रम	Langar / religious event
+Langar / temple / religious kitchen	लंगर / मंदिर / धार्मिक रसोई	Langar / mandir / religious kitchen
+Language added	भाषा जोड़ी गई	Language add ho gayi
+Languages (codes)	भाषाएँ (कोड)	Languages (codes)
+last {h} h	पिछले {h} घंटे	pichhle {h} ghante
+Last 30 days: {w} of {p} units wasted ({r}%).	पिछले 30 दिन: {p} में से {w} यूनिट बर्बाद ({r}%)।	Pichhle 30 din: {p} mein se {w} units waste ({r}%).
+Last backup	पिछला बैकअप	Pichhla backup
+Last reading	पिछली रीडिंग	Pichhli reading
+Last result	पिछला परिणाम	Pichhla result
+Last used	पिछली बार इस्तेमाल	Last use
+Latest deliveries	नवीनतम डिलीवरी	Latest deliveries
+Launch	शुरू करें	Launch karein
+Launch / new city	शुरुआत / नया शहर	Launch / nayi city
+Leaderboard · last 30 days	लीडरबोर्ड · पिछले 30 दिन	Leaderboard · pichhle 30 din
+leave empty to use the bot from Integrations	Integrations वाला बॉट इस्तेमाल करने के लिए खाली छोड़ें	Integrations wala bot use karne ke liye khaali chhodein
+Leave empty to use the platform default.	प्लेटफ़ॉर्म डिफ़ॉल्ट के लिए खाली छोड़ें।	Platform default ke liye khaali chhodein.
+Leave the current view first	पहले मौजूदा दृश्य छोड़ें	Pehle current view chhodein
+Ledger	लेजर	Ledger
+Ledger entries checked: {n}	जाँची गई लेजर प्रविष्टियाँ: {n}	Check ki gayi ledger entries: {n}
+Ledger is intact: {n} entries checked.	लेजर सही है: {n} प्रविष्टियाँ जाँची गईं।	Ledger intact hai: {n} entries check hui.
+left to right	बाएँ से दाएँ	left to right
+leftover	बचा हुआ	bacha hua
+Licence verified	लाइसेंस सत्यापित	Licence verified
+Licences	लाइसेंस	Licences
+likes	लाइक	likes
+line	पंक्ति	line
+Link	लिंक	Link
+Link clicks	लिंक क्लिक	Link clicks
+Link goes to	लिंक कहाँ जाता है	Link kahan jata hai
+Link preview 1.91:1	लिंक प्रीव्यू 1.91:1	Link preview 1.91:1
+LinkedIn (organisation page or profile)	LinkedIn (संस्था पेज या प्रोफ़ाइल)	LinkedIn (organisation page ya profile)
+LinkedIn (prepare)	LinkedIn (तैयार करें)	LinkedIn (prepare)
+Links	लिंक	Links
+Links & referrals	लिंक और रेफ़रल	Links & referrals
+List extra food and nearby NGOs are told at once. Give the 4-digit handover code to the person who collects it.	अतिरिक्त खाना सूचीबद्ध करें, पास के NGO को तुरंत पता चलेगा। 4 अंकों का हैंडओवर कोड खाना लेने वाले को दें।	Extra khana list karein, paas ke NGOs ko turant pata chalega. 4-digit handover code khana lene wale ko dein.
+live	लाइव	live
+Live impact map	लाइव प्रभाव नक्शा	Live impact map
+Live numbers from the platform database. Nothing here is typed in by hand.	प्लेटफ़ॉर्म डेटाबेस से लाइव संख्याएँ। यहाँ कुछ भी हाथ से नहीं लिखा गया।	Platform database se live numbers. Yahan kuchh bhi haath se nahi likha gaya.
+Location added	स्थान जोड़ा गया	Location add ho gayi
+Location not available	स्थान उपलब्ध नहीं	Location available nahi
+Log what you cook	जो पकाते हैं उसे दर्ज करें	Jo pakate hain use log karein
+Login created. Share the email and password with the volunteer — they should change it after the first login.	लॉगिन बन गया। ईमेल और पासवर्ड स्वयंसेवक को दें — पहले लॉगिन के बाद वे इसे बदल लें।	Login ban gaya. Email aur password volunteer ko dein — pehle login ke baad woh ise badal lein.
+Login did not finish	लॉगिन पूरा नहीं हुआ	Login poora nahi hua
+Logo path (uploads/…)	लोगो पथ (uploads/…)	Logo path (uploads/…)
+Lost	खो गया	Kho gaya
+Lowest allowed °C	न्यूनतम अनुमत °C	Minimum allowed °C
+lunch	दोपहर का खाना	lunch
+Made	बनाया गया	Banaya
+Made with	किससे बना	Kisse bana
+Main causes and what to do	मुख्य कारण और क्या करें	Main kaaran aur kya karein
+Make a CSR report PDF	CSR रिपोर्ट PDF बनाओ	CSR report PDF banao
+Make a new link?	नया लिंक बनाएँ?	Naya link banayein?
+Make a thank-you poster	धन्यवाद पोस्टर बनाओ	Thank-you poster banao
+Make another staff member a manager first, so your organisation keeps working	पहले किसी और कर्मचारी को मैनेजर बनाएँ, ताकि आपकी संस्था चलती रहे	Pehle kisi aur staff member ko manager banayein, taaki aapki organisation chalti rahe
+Make it black and white with a soft blur	हल्के ब्लर के साथ ब्लैक एंड व्हाइट करो	Halke blur ke saath black and white karo
+Make receipt	रसीद बनाएँ	Receipt banayein
+Make the summary shorter	सारांश छोटा करो	Summary chhoti karo
+map	नक्शा	map
+Mark a hunger hotspot	भूख का हॉटस्पॉट चिह्नित करें	Hunger hotspot mark karein
+mark extra food as “Emergency relief” when you list it	सूचीबद्ध करते समय अतिरिक्त खाने को “आपातकालीन राहत” चिह्नित करें	list karte waqt extra khane ko “Emergency relief” mark karein
+Mark returned	लौटाया चिह्नित करें	Return mark karein
+marketing	मार्केटिंग	marketing
+Marketing	मार्केटिंग	Marketing
+Max pickup distance (km)	अधिकतम पिकअप दूरी (km)	Max pickup doori (km)
+meals / day	भोजन / दिन	meals / din
+Meals are counted only when the receiving partner confirms delivery. Food weight, CO₂e and water use standard factors set by the administrator and are estimates.	भोजन तभी गिने जाते हैं जब पाने वाला साझेदार डिलीवरी की पुष्टि करे। खाने का वज़न, CO₂e और पानी एडमिन के तय मानक कारकों से हैं और अनुमान हैं।	Meals tabhi gine jaate hain jab receiving partner delivery confirm kare. Khane ka weight, CO₂e aur paani admin ke set kiye standard factors se hain aur estimate hain.
+Meals collected	लिए गए भोजन	Liye gaye meals
+Meals delivered by month	महीने के अनुसार पहुँचाए भोजन	Mahine ke hisaab se pahunchaye meals
+Meals delivered per month	हर महीने पहुँचाए भोजन	Har mahine pahunchaye meals
+Meals needed (if known)	ज़रूरी भोजन (अगर पता हो)	Zaroori meals (agar pata ho)
+Meals that reached people	लोगों तक पहुँचे भोजन	Logon tak pahunche meals
+meals usually left over	आमतौर पर बचने वाले भोजन	aamtaur par bachne wale meals
+Meals you prepare	आप कितना भोजन बनाते हैं	Aap kitne meals banate hain
+Meeting / review	बैठक / समीक्षा	Meeting / review
+Meeting notes template for the monthly food rescue review	मासिक खाद्य बचाव समीक्षा के लिए बैठक नोट्स टेम्पलेट	Monthly food rescue review ke liye meeting notes template
+Memory	मेमोरी	Memory
+Menu item (weight is added to its waste when the item is counted in kg)	मेनू आइटम (आइटम kg में गिना जाए तो वज़न उसकी बर्बादी में जुड़ता है)	Menu item (item kg mein gina jaye to weight uske waste mein judta hai)
+Menu suggestions	मेनू सुझाव	Menu suggestions
+Mess RSVP	मेस RSVP	Mess RSVP

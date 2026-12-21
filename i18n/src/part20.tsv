@@ -1,0 +1,372 @@
+# WAI v1.19: suppliers, purchase orders, containers, receipts, recalls, billing, consents, support
+{a} by {b} · version {v}	{a} · {b} द्वारा · संस्करण {v}	{a} · {b} ne · version {v}
+{n} all time	अब तक {n}	Ab tak {n}
+{n} cancelled	{n} रद्द	{n} cancel
+{n} item(s) have no price, so they are not counted.	{n} चीज़ों की कीमत नहीं डाली गई, इसलिए वे नहीं गिनी गईं।	{n} items ka price nahi dala, isliye wo count nahi hue.
+{n} left now	अभी {n} बचा है	Abhi {n} bacha hai
+{n} rating(s)	{n} रेटिंग	{n} rating
+{n} stars	{n} स्टार	{n} star
+{n} trip(s)	{n} चक्कर	{n} trip
+{x1} cancelled donation receipt {x2}. Reason: {x3}	{x1} ने दान रसीद {x2} रद्द की। कारण: {x3}	{x1} ne donation receipt {x2} cancel ki. Reason: {x3}
+{x1} returned container {x2} ({x3}).	{x1} ने कंटेनर {x2} लौटाया ({x3})।	{x1} ne container {x2} wapas kiya ({x3}).
+1 plate, 250 g…	1 प्लेट, 250 ग्राम…	1 plate, 250 g…
+14 digits	14 अंक	14 digit
+15 characters	15 अक्षर	15 character
+A cancelled receipt is kept with a “Cancelled” mark and the reason. It is never deleted, and its QR still shows that it was cancelled.	रद्द रसीद “रद्द” निशान और कारण के साथ रखी जाती है। वह कभी मिटाई नहीं जाती, और उसका QR भी दिखाता है कि वह रद्द हुई।	Cancel ki gayi receipt “Cancelled” mark aur reason ke saath rakhi jaati hai. Wo kabhi delete nahi hoti, aur uska QR bhi dikhata hai ki wo cancel hui.
+A closed recall cannot be changed	बंद हुआ रिकॉल बदला नहीं जा सकता	Band hua recall badla nahi ja sakta
+A code is counted as used only after the payment is confirmed by Razorpay.	कोड तभी इस्तेमाल हुआ गिना जाता है जब Razorpay भुगतान की पुष्टि कर दे।	Code tabhi use hua gina jata hai jab Razorpay payment confirm kar de.
+A percentage cannot be more than 100	प्रतिशत 100 से ज़्यादा नहीं हो सकता	Percentage 100 se zyada nahi ho sakta
+About the organisation	संस्था के बारे में	Sanstha ke baare me
+Accept part	कुछ हिस्सा दें	Kuch hissa do
+Accept part of “{t}”	“{t}” का कुछ हिस्सा दें	“{t}” ka kuch hissa do
+Account & system	खाता और सिस्टम	Account aur system
+action must be accept, reject or reschedule	कार्रवाई accept, reject या reschedule होनी चाहिए	Action accept, reject ya reschedule honi chahiye
+Active team members	सक्रिय टीम सदस्य	Active team members
+Add a line	एक लाइन जोड़ें	Ek line jodo
+Add a supplier	सप्लायर जोड़ें	Supplier jodo
+Add an internal note…	अंदरूनी नोट लिखें…	Internal note likho…
+Add at least one item to the order	ऑर्डर में कम से कम एक चीज़ जोड़ें	Order me kam se kam ek item jodo
+Add evidence	सबूत जोड़ें	Saboot jodo
+Add supplier	सप्लायर जोड़ें	Supplier jodo
+Add to stock	स्टॉक में जोड़ें	Stock me jodo
+Add yearly days for next year	हर साल वाले दिन अगले साल के लिए जोड़ें	Har saal wale din agle saal ke liye jodo
+added on top of the “will eat” count for guests and late answers	मेहमानों और देर से जवाब के लिए “खाएँगे” गिनती के ऊपर जोड़ा जाता है	Guests aur late jawab ke liye “khayenge” count ke upar joda jata hai
+Added to stock	स्टॉक में जोड़ा गया	Stock me jod diya
+Adjusted	बदला गया	Adjust kiya
+Admin note	एडमिन का नोट	Admin note
+Agreements & consent	समझौते और सहमति	Agreements aur consent
+AI Studio files / month	AI स्टूडियो फ़ाइलें / महीना	AI Studio files / mahina
+AI Studio files this month	इस महीने AI स्टूडियो फ़ाइलें	Is mahine AI Studio files
+Alert below (optional)	इससे कम पर चेतावनी (वैकल्पिक)	Isse kam par alert (optional)
+All movements	सभी बदलाव	Saare movements
+All used	पूरा इस्तेमाल	Poora use hua
+Allow pop-ups to print labels	लेबल छापने के लिए पॉप-अप की अनुमति दें	Label print karne ke liye pop-up allow karo
+Already given to another partner	पहले ही दूसरे पार्टनर को दिया	Pehle hi doosre partner ko diya
+An event can be at most 31 days long	कोई कार्यक्रम ज़्यादा से ज़्यादा 31 दिन का हो सकता है	Event zyada se zyada 31 din ka ho sakta hai
+An order that is {x1} cannot be changed to {x2}	{x1} वाला ऑर्डर {x2} में नहीं बदला जा सकता	{x1} wala order {x2} me nahi badla ja sakta
+Answers for this day are closed (cut-off {x1}:00 the day before)	इस दिन के जवाब बंद हैं (एक दिन पहले {x1}:00 तक)	Is din ke jawab band hain (ek din pehle {x1}:00 tak)
+Answers for tomorrow close at	कल के जवाब बंद होने का समय	Kal ke jawab band hone ka time
+Anything to add? (optional)	कुछ और कहना है? (वैकल्पिक)	Kuch aur kehna hai? (optional)
+assign an owner	किसी को सौंपें	Kisi ko assign karo
+Assigned to admins	एडमिन को सौंपे गए	Admins ko assign
+At kitchen	रसोई में	Kitchen me
+At most 10 files per recall	एक रिकॉल में ज़्यादा से ज़्यादा 10 फ़ाइलें	Ek recall me zyada se zyada 10 files
+at your kitchen	आपकी रसोई में	Aapke kitchen me
+Authorised by	अधिकृत व्यक्ति	Authorised by
+Authorised by (name and role)	अधिकृत व्यक्ति (नाम और पद)	Authorised by (naam aur pad)
+Average rating	औसत रेटिंग	Average rating
+back by {d}	{d} तक वापस	{d} tak wapas
+Back in stock	फिर से स्टॉक में	Wapas stock me
+Bars show how many said they would eat.	बार दिखाते हैं कि कितनों ने कहा वे खाएँगे।	Bars dikhate hain kitno ne kaha wo khayenge.
+Batch	बैच	Batch
+Batch no.	बैच नंबर	Batch no.
+Batch no. (optional)	बैच नंबर (वैकल्पिक)	Batch no. (optional)
+Batches	बैच	Batches
+Below minimum level	न्यूनतम स्तर से कम	Minimum level se kam
+Billing & receipts	बिलिंग और रसीदें	Billing aur receipts
+Billing address	बिलिंग पता	Billing address
+By	किसने	Kisne
+Camera could not start. Type the code instead.	कैमरा शुरू नहीं हुआ। कोड टाइप करें।	Camera start nahi hua. Code type karo.
+Campus event	कैंपस कार्यक्रम	Campus event
+Cancel order	ऑर्डर रद्द करें	Order cancel karo
+Cancel receipt	रसीद रद्द करें	Receipt cancel karo
+Cancel receipt {n}	रसीद {n} रद्द करें	Receipt {n} cancel karo
+Cancel this order?	यह ऑर्डर रद्द करें?	Ye order cancel karein?
+CANCELLED	रद्द	CANCELLED
+Check price	कीमत देखें	Price check karo
+Choose a time in the future	आगे का समय चुनें	Aage ka time chuno
+Choose an active administrator	कोई सक्रिय एडमिन चुनें	Koi active admin chuno
+Choose the partner that takes it	ले जाने वाला पार्टनर चुनें	Le jaane wala partner chuno
+Clean and good	साफ़ और ठीक	Saaf aur theek
+clean and ready	साफ़ और तैयार	Saaf aur ready
+Cleaned	साफ़ हुआ	Saaf hua
+cleaning	सफ़ाई में	Cleaning me
+Closing note	बंद करने का नोट	Closing note
+Code not found	कोड नहीं मिला	Code nahi mila
+Cold room, rack 2…	कोल्ड रूम, रैक 2…	Cold room, rack 2…
+Community	समुदाय	Community
+Condition	हालत	Condition
+Contact person	संपर्क व्यक्ति	Contact person
+Container {x1} was issued to you. Please return it by {x2}.	कंटेनर {x1} आपको दिया गया। कृपया {x2} तक लौटाएँ।	Container {x1} aapko diya gaya. Please {x2} tak wapas karo.
+Container code	कंटेनर कोड	Container code
+Container history	कंटेनर इतिहास	Container history
+Container labels	कंटेनर लेबल	Container labels
+critical	गंभीर	critical
+Critical	गंभीर	Critical
+damaged	टूटा-फूटा	damaged
+Damaged	टूटा-फूटा	Damaged
+Delivery time	डिलीवरी समय	Delivery time
+Delivery time (days)	डिलीवरी समय (दिन)	Delivery time (din)
+Description (optional)	विवरण (वैकल्पिक)	Description (optional)
+Discount	छूट	Discount
+Draft orders	ड्राफ़्ट ऑर्डर	Draft orders
+due {d}	{d} तक देना था	{d} tak dena tha
+Each change is saved with the date, the person and the version of the text. Older records are kept.	हर बदलाव तारीख, व्यक्ति और टेक्स्ट के संस्करण के साथ सहेजा जाता है। पुराने रिकॉर्ड रखे जाते हैं।	Har badlav date, person aur text ke version ke saath save hota hai. Purane records rakhe jaate hain.
+Edit {name}	{name} बदलें	{name} edit karo
+Edit supplier	सप्लायर बदलें	Supplier edit karo
+empty = no limit	खाली = कोई सीमा नहीं	Khali = koi limit nahi
+End date (optional)	आखिरी तारीख (वैकल्पिक)	End date (optional)
+End date must be on or after the start date	आखिरी तारीख शुरू की तारीख के बराबर या बाद में होनी चाहिए	End date start date ke barabar ya baad me honi chahiye
+Enter a quantity up to the listed amount	लिस्ट की गई मात्रा तक की मात्रा डालें	Listed quantity tak ki quantity daalo
+Enter a quantity up to what is left	बची हुई मात्रा तक डालें	Bachi hui quantity tak daalo
+Enter at least one received quantity	कम से कम एक मिली हुई मात्रा डालें	Kam se kam ek received quantity daalo
+Enter what really arrived. Each line becomes a stock batch with its own expiry. Leave the quantity empty for items that did not come.	जो सच में आया वह डालें। हर लाइन अपनी एक्सपायरी के साथ एक स्टॉक बैच बनती है। जो चीज़ नहीं आई, उसकी मात्रा खाली छोड़ें।	Jo sach me aaya wo daalo. Har line apni expiry ke saath ek stock batch banti hai. Jo item nahi aaya, uski quantity khali chhodo.
+Every change to stock is written here and never edited. Movements before v1.19 were not recorded.	स्टॉक का हर बदलाव यहाँ लिखा जाता है और कभी बदला नहीं जाता। v1.19 से पहले के बदलाव दर्ज नहीं हैं।	Stock ka har badlav yahan likha jata hai aur kabhi edit nahi hota. v1.19 se pehle ke movements record nahi hain.
+every year	हर साल	Har saal
+Everyone who can be recognised in the photos agreed to be shown (a parent or guardian for children).	फ़ोटो में पहचाने जा सकने वाले सभी लोगों ने दिखाए जाने की सहमति दी है (बच्चों के लिए माता-पिता या अभिभावक ने)।	Photo me pehchane ja sakne wale sab logon ne dikhaye jaane ki permission di hai (bacchon ke liye parent ya guardian ne).
+Evidence	सबूत	Saboot
+Exams	परीक्षा	Exams
+Expected back by	कब तक वापस	Kab tak wapas
+Expected change	अनुमानित बदलाव	Expected change
+Expected delivery	अपेक्षित डिलीवरी	Expected delivery
+Expected demand change %	अनुमानित मांग बदलाव %	Expected demand change %
+Expired stock cannot be donated	एक्सपायर्ड स्टॉक दान नहीं किया जा सकता	Expired stock donate nahi ho sakta
+Expiry for {x1} is already past	{x1} की एक्सपायरी निकल चुकी है	{x1} ki expiry nikal chuki hai
+Extra to cook (%)	ज़्यादा पकाएँ (%)	Extra pakao (%)
+File added	फ़ाइल जोड़ी गई	File jod di
+Find	खोजें	Dhoondo
+Food donation	भोजन दान	Food donation
+Food is no longer available	खाना अब उपलब्ध नहीं है	Khana ab available nahi hai
+Food safety & recalls	खाद्य सुरक्षा और रिकॉल	Food safety aur recalls
+Food safety rules	खाद्य सुरक्षा नियम	Food safety rules
+For example your address, PAN of the NGO, or a thank-you line	जैसे आपका पता, NGO का PAN, या धन्यवाद की एक लाइन	Jaise aapka address, NGO ka PAN, ya thank-you ki ek line
+For what? (optional)	किसके लिए? (वैकल्पिक)	Kis liye? (optional)
+Found	मिल गया	Mil gaya
+from the prices you entered	आपकी डाली कीमतों से	Aapke daale prices se
+FSSAI licence no.	FSSAI लाइसेंस नंबर	FSSAI licence no.
+Give this partner only part of the food. The rest stays listed for other partners, and anyone else who asked keeps their request.	इस पार्टनर को खाने का कुछ हिस्सा ही दें। बाकी दूसरे पार्टनरों के लिए लिस्ट रहता है, और जिन्होंने माँगा था उनकी माँग बनी रहती है।	Is partner ko khane ka kuch hissa hi do. Baaki doosre partners ke liye listed rehta hai, aur jinhone maanga tha unki request bani rehti hai.
+GST	GST	GST
+GST {p}%	GST {p}%	GST {p}%
+GST invoice	GST इनवॉइस	GST invoice
+GSTIN	GSTIN	GSTIN
+High	ज़्यादा	High
+In cleaning	सफ़ाई में	Cleaning me
+in use, owned by you	इस्तेमाल में, आपके	Use me, aapke
+Internal note	अंदरूनी नोट	Internal note
+Internal notes	अंदरूनी नोट	Internal notes
+Investigating	जाँच जारी	Jaanch chal rahi
+Invoice	इनवॉइस	Invoice
+Issue	दें	Issue karo
+Issue {code}	{code} दें	{code} issue karo
+issued	दिया गया	issued
+Issued	जारी	Issued
+It has no phone numbers, addresses or other private details of anyone.	इसमें किसी का फ़ोन नंबर, पता या दूसरी निजी जानकारी नहीं है।	Isme kisi ka phone number, address ya doosri private details nahi hain.
+Last 14 days	पिछले 14 दिन	Pichhle 14 din
+Left in batch	बैच में बचा	Batch me bacha
+Legal & tax details	कानूनी और टैक्स जानकारी	Legal aur tax details
+Legal name	कानूनी नाम	Legal naam
+Limits come from the plan set by the administrator. Prices include GST at {p}% on top of the plan price.	सीमाएँ एडमिन के तय प्लान से आती हैं। कीमत में प्लान की कीमत के ऊपर {p}% GST जुड़ता है।	Limits admin ke set kiye plan se aati hain. Price me plan price ke upar {p}% GST judta hai.
+listed: {q}	लिस्ट में: {q}	Listed: {q}
+Listings / month	लिस्टिंग / महीना	Listings / mahina
+lost	खोया	lost
+Lost / damaged	खोया / टूटा	Lost / damaged
+Low	कम	Low
+Lunch prep	दोपहर की तैयारी	Lunch prep
+Max uses	अधिकतम इस्तेमाल	Max uses
+Medium	मध्यम	Medium
+minimum level for this item	इस चीज़ का न्यूनतम स्तर	Is item ka minimum level
+More than ordered for {x1} (ordered {x2} {x3})	{x1} ऑर्डर से ज़्यादा ({x2} {x3} मँगाया था)	{x1} order se zyada ({x2} {x3} mangaya tha)
+Movement	बदलाव	Movement
+must be before {w}	{w} से पहले होना चाहिए	{w} se pehle hona chahiye
+Name, Secretary	नाम, सचिव	Naam, Secretary
+need a decision	फ़ैसला चाहिए	Faisla chahiye
+Needs cleaning	सफ़ाई चाहिए	Cleaning chahiye
+New pickup time	नया पिकअप समय	Naya pickup time
+New pickup time for "{x1}": {x2}{x3}	"{x1}" का नया पिकअप समय: {x2}{x3}	"{x1}" ka naya pickup time: {x2}{x3}
+New promo code	नया प्रोमो कोड	Naya promo code
+New purchase order	नया खरीद ऑर्डर	Naya purchase order
+No answers in the last 14 days	पिछले 14 दिनों में कोई जवाब नहीं	Pichhle 14 din me koi jawab nahi
+No container movements yet	अभी कंटेनर का कोई बदलाव नहीं	Abhi container ka koi movement nahi
+No container with this code in your organisation	आपकी संस्था में इस कोड का कोई कंटेनर नहीं	Aapki sanstha me is code ka koi container nahi
+no end date	कोई आखिरी तारीख नहीं	Koi end date nahi
+No evidence files	कोई सबूत फ़ाइल नहीं	Koi saboot file nahi
+No item is below its minimum level.	कोई चीज़ अपने न्यूनतम स्तर से कम नहीं है।	Koi item apne minimum level se kam nahi hai.
+no limit	कोई सीमा नहीं	Koi limit nahi
+No notes yet	अभी कोई नोट नहीं	Abhi koi note nahi
+No partner has collected from you yet	अभी किसी पार्टनर ने आपसे खाना नहीं लिया	Abhi kisi partner ne aapse khana nahi liya
+No promo codes yet	अभी कोई प्रोमो कोड नहीं	Abhi koi promo code nahi
+No purchase orders yet	अभी कोई खरीद ऑर्डर नहीं	Abhi koi purchase order nahi
+No reason given	कोई कारण नहीं दिया	Koi reason nahi diya
+No stock movements yet	अभी स्टॉक का कोई बदलाव नहीं	Abhi stock ka koi movement nahi
+No suppliers added yet	अभी कोई सप्लायर नहीं जोड़ा	Abhi koi supplier nahi joda
+Nobody	कोई नहीं	Koi nahi
+Not a container code	यह कंटेनर कोड नहीं है	Ye container code nahi hai
+Not chosen	नहीं चुना	Nahi chuna
+Not publishing “{t}”	“{t}” प्रकाशित नहीं कर रहे	“{t}” publish nahi kar rahe
+not recorded (sent before v1.19)	दर्ज नहीं (v1.19 से पहले भेजी गई)	Record nahi (v1.19 se pehle bheji)
+not recorded yet	अभी दर्ज नहीं	Abhi record nahi
+not sent yet	अभी भेजा नहीं	Abhi bheja nahi
+Not your recall	यह आपका रिकॉल नहीं	Ye aapka recall nahi
+Note (optional)	नोट (वैकल्पिक)	Note (optional)
+Note added	नोट जोड़ा गया	Note jod diya
+Note for the organisation	संस्था के लिए नोट	Sanstha ke liye note
+Nothing overdue	कुछ भी बकाया नहीं	Kuch bhi overdue nahi
+Nothing to print	छापने को कुछ नहीं	Print karne ko kuch nahi
+Only a clean container at the kitchen can be issued	सिर्फ़ रसोई में रखा साफ़ कंटेनर दिया जा सकता है	Sirf kitchen me rakha saaf container issue ho sakta hai
+Only a container in cleaning can be marked clean	सिर्फ़ सफ़ाई वाला कंटेनर साफ़ माना जा सकता है	Sirf cleaning wala container saaf mark ho sakta hai
+Only a lost container can be found	सिर्फ़ खोया कंटेनर ही मिला माना जा सकता है	Sirf lost container hi found mark ho sakta hai
+Only a manager can mark containers lost or retired	सिर्फ़ मैनेजर कंटेनर को खोया या हटाया हुआ बता सकता है	Sirf manager container ko lost ya retired mark kar sakta hai
+only administrators see these	ये सिर्फ़ एडमिन देखते हैं	Ye sirf admins dekhte hain
+Only an accepted pickup can be rescheduled	सिर्फ़ स्वीकार किया गया पिकअप ही आगे-पीछे हो सकता है	Sirf accepted pickup hi reschedule ho sakta hai
+Only an ordered purchase can be received	सिर्फ़ मँगाया गया ऑर्डर ही प्राप्त हो सकता है	Sirf ordered purchase hi receive ho sakta hai
+Only paid subscriptions have an invoice	सिर्फ़ भुगतान वाले प्लान का इनवॉइस होता है	Sirf paid subscription ka invoice hota hai
+Only photos can be added to a story	कहानी में सिर्फ़ फ़ोटो जोड़े जा सकते हैं	Story me sirf photos jod sakte hain
+Open recalls	खुले रिकॉल	Open recalls
+Open, not assigned	खुले, किसी को नहीं सौंपे	Open, assign nahi
+Order	ऑर्डर	Order
+Order line not found	ऑर्डर की लाइन नहीं मिली	Order line nahi mili
+Order placed	ऑर्डर दिया गया	Order de diya
+ordered	मँगाया	ordered
+Ordered	मँगाया	Ordered
+ordered {q} {u}, received {r}	{q} {u} मँगाया, {r} मिला	{q} {u} mangaya, {r} mila
+ordered from suppliers	सप्लायरों से मँगाया	Suppliers se mangaya
+Orders	ऑर्डर	Orders
+out	बाहर	bahar
+Overdue	बकाया	Overdue
+Overdue returns	बकाया वापसी	Overdue returns
+owned by {o}	{o} का	{o} ka
+PAN	PAN	PAN
+Part given: {q}	हिस्सा दिया: {q}	Hissa diya: {q}
+partly received	कुछ मिला	Kuch mila
+Partly received	कुछ मिला	Kuch mila
+Partner capacity is too small	पार्टनर की क्षमता कम है	Partner ki capacity kam hai
+past the return date	वापसी की तारीख निकल गई	Return date nikal gayi
+Percent off	प्रतिशत छूट	Percent off
+Photo not found	फ़ोटो नहीं मिली	Photo nahi mili
+photos	फ़ोटो	photos
+Photos (optional)	फ़ोटो (वैकल्पिक)	Photos (optional)
+Pickup at	पिकअप समय	Pickup time
+Pickup at {w}	पिकअप {w}	Pickup {w}
+Pickup must be before the best-before time	पिकअप best-before समय से पहले होना चाहिए	Pickup best-before time se pehle hona chahiye
+Pickup time changed — partner notified	पिकअप समय बदला — पार्टनर को बताया गया	Pickup time badla — partner ko bata diya
+Pickup time does not work	पिकअप समय ठीक नहीं	Pickup time theek nahi
+Pickups & requests	पिकअप और अनुरोध	Pickups aur requests
+Place order	ऑर्डर दें	Order do
+Please confirm the consent statements	कृपया सहमति वाले कथन पक्के करें	Please consent wale statements confirm karo
+Please confirm you have permission for the people in the photos	कृपया पक्का करें कि फ़ोटो वाले लोगों की अनुमति है	Please confirm karo ki photo wale logon ki permission hai
+Price	कीमत	Price
+Price per unit (₹)	प्रति यूनिट कीमत (₹)	Price per unit (₹)
+Price per unit ₹ (optional)	प्रति यूनिट कीमत ₹ (वैकल्पिक)	Price per unit ₹ (optional)
+Printed as text. No signature image is added.	टेक्स्ट के रूप में छपता है। कोई हस्ताक्षर की तस्वीर नहीं जोड़ी जाती।	Text ke roop me print hota hai. Koi signature image nahi judti.
+Product news by email	ईमेल से प्रोडक्ट की खबरें	Email se product news
+Promo {c}	प्रोमो {c}	Promo {c}
+Promo code	प्रोमो कोड	Promo code
+Promo code (optional)	प्रोमो कोड (वैकल्पिक)	Promo code (optional)
+Promo code created	प्रोमो कोड बना	Promo code ban gaya
+Promo codes	प्रोमो कोड	Promo codes
+Purchase orders	खरीद ऑर्डर	Purchase orders
+QR label or code	QR लेबल या कोड	QR label ya code
+QR labels	QR लेबल	QR labels
+Quantity for this partner ({u})	इस पार्टनर के लिए मात्रा ({u})	Is partner ke liye quantity ({u})
+Quantity used ({u})	इस्तेमाल मात्रा ({u})	Use hui quantity ({u})
+Rate this help	इस मदद को रेट करें	Is help ko rate karo
+Reason (optional)	कारण (वैकल्पिक)	Reason (optional)
+Reason (shown to the partner)	कारण (पार्टनर को दिखेगा)	Reason (partner ko dikhega)
+Recall closed by {x1}: {x2}	{x1} ने रिकॉल बंद किया: {x2}	{x1} ne recall band kiya: {x2}
+Receipt cancelled	रसीद रद्द हुई	Receipt cancel hui
+Receipt template	रसीद का ढाँचा	Receipt template
+Receive	प्राप्त करें	Receive karo
+Receive order #{n}	ऑर्डर #{n} प्राप्त करें	Order #{n} receive karo
+Repeats every year	हर साल दोहराएँ	Har saal repeat
+required	ज़रूरी	zaroori
+Reschedule	समय बदलें	Reschedule
+Retire	हटाएँ	Retire karo
+retired	हटाया गया	retired
+Retired	हटाया गया	Retired
+Return	लौटाएँ	Wapas karo
+Return {code}	{code} लौटाएँ	{code} wapas karo
+Return by	कब तक लौटाना है	Kab tak wapas
+Return date cannot be in the past	वापसी की तारीख बीती हुई नहीं हो सकती	Return date past me nahi ho sakti
+returned, not yet clean	लौटा, अभी साफ़ नहीं	Wapas aaya, abhi saaf nahi
+RSVP settings	RSVP सेटिंग	RSVP settings
+Rupees off	रुपये छूट	Rupees off
+Save details	जानकारी सहेजें	Details save karo
+Save template	ढाँचा सहेजें	Template save karo
+Saved: {p}. Type again only to change it.	सहेजा गया: {p}। बदलना हो तभी फिर से लिखें।	Saved: {p}. Badalna ho tabhi dobara likho.
+Scan a container	कंटेनर स्कैन करें	Container scan karo
+Scan QR	QR स्कैन करें	QR scan karo
+Selling price ₹	बिक्री कीमत ₹	Selling price ₹
+Selling price ₹ (optional)	बिक्री कीमत ₹ (वैकल्पिक)	Selling price ₹ (optional)
+server time, the evening before	सर्वर का समय, एक शाम पहले	Server time, ek shaam pehle
+Service radius (km)	सेवा दायरा (किमी)	Service radius (km)
+Serving size	परोसने का आकार	Serving size
+Serving size (optional)	परोसने का आकार (वैकल्पिक)	Serving size (optional)
+Severity	गंभीरता	Severity
+Show our name on the public impact pages	सार्वजनिक प्रभाव पेज पर हमारा नाम दिखाएँ	Public impact pages par hamara naam dikhao
+Sports	खेल	Sports
+Start date	शुरू की तारीख	Start date
+Stock & containers	स्टॉक और कंटेनर	Stock aur containers
+Stock movements	स्टॉक बदलाव	Stock movements
+Stock value	स्टॉक का मूल्य	Stock value
+Stop camera	कैमरा बंद करें	Camera band karo
+Storage place	रखने की जगह	Storage place
+Storage place (optional)	रखने की जगह (वैकल्पिक)	Storage place (optional)
+Stored privately, shown masked	निजी रूप से रखा, छिपाकर दिखाया	Private rakha, masked dikhta hai
+Suggested = will eat + {p}% extra (change it in RSVP settings).	सुझाव = खाएँगे + {p}% ज़्यादा (RSVP सेटिंग में बदलें)।	Suggested = khayenge + {p}% extra (RSVP settings me badlo).
+Suggested to cook	पकाने का सुझाव	Pakane ka suggestion
+Supplier	सप्लायर	Supplier
+Supplier (optional)	सप्लायर (वैकल्पिक)	Supplier (optional)
+Supplier added	सप्लायर जोड़ा गया	Supplier jod diya
+Supplier not found	सप्लायर नहीं मिला	Supplier nahi mila
+Suppliers	सप्लायर	Suppliers
+Support & stories	सहायता और कहानियाँ	Support aur stories
+Surplus listings this month	इस महीने अतिरिक्त खाने की लिस्टिंग	Is mahine surplus listings
+Terms of use	उपयोग की शर्तें	Terms of use
+The supplier is not told automatically. Call them too.	सप्लायर को अपने-आप नहीं बताया जाता। उन्हें फ़ोन भी करें।	Supplier ko apne-aap nahi bataya jata. Unhe call bhi karo.
+This agreement is needed to use the platform. To withdraw it, close the account from Settings.	प्लेटफ़ॉर्म इस्तेमाल करने के लिए यह समझौता ज़रूरी है। वापस लेने के लिए सेटिंग से खाता बंद करें।	Platform use karne ke liye ye agreement zaroori hai. Wapas lene ke liye Settings se account band karo.
+This browser cannot read QR codes with the camera. Type the code printed under the QR.	यह ब्राउज़र कैमरे से QR नहीं पढ़ सकता। QR के नीचे छपा कोड टाइप करें।	Ye browser camera se QR nahi padh sakta. QR ke neeche chhapa code type karo.
+This code already exists	यह कोड पहले से है	Ye code pehle se hai
+This container cannot be marked lost	यह कंटेनर खोया नहीं बताया जा सकता	Ye container lost mark nahi ho sakta
+This container is not out	यह कंटेनर बाहर नहीं है	Ye container bahar nahi hai
+This container is retired	यह कंटेनर हटाया जा चुका है	Ye container retired hai
+This promo code has been used up	यह प्रोमो कोड पूरा इस्तेमाल हो चुका	Ye promo code use ho chuka
+This promo code has expired	यह प्रोमो कोड खत्म हो गया	Ye promo code expire ho gaya
+This promo code is not valid	यह प्रोमो कोड सही नहीं है	Ye promo code valid nahi hai
+This really happened and the details are correct.	यह सच में हुआ और जानकारी सही है।	Ye sach me hua aur details sahi hain.
+This receipt is already cancelled	यह रसीद पहले ही रद्द है	Ye receipt pehle hi cancel hai
+This receipt was cancelled on	यह रसीद रद्द हुई	Ye receipt cancel hui
+Ticket #{x1} was assigned to you: {x2}	टिकट #{x1} आपको सौंपा गया: {x2}	Ticket #{x1} aapko assign hua: {x2}
+Too far for safe transport	सुरक्षित ले जाने के लिए बहुत दूर	Safe transport ke liye bahut door
+Total	कुल	Total
+Turn off a group to stop push, SMS, WhatsApp and email for it. Everything still appears in the bell list. Food safety alerts cannot be turned off.	किसी समूह को बंद करने पर उसके push, SMS, WhatsApp और ईमेल रुक जाते हैं। सब कुछ घंटी की सूची में दिखता रहता है। खाद्य सुरक्षा अलर्ट बंद नहीं हो सकते।	Kisi group ko off karne par uske push, SMS, WhatsApp aur email ruk jaate hain. Sab kuch bell list me dikhta rehta hai. Food safety alerts off nahi ho sakte.
+Turn on	चालू करें	On karo
+Type the code, e.g. C001	कोड लिखें, जैसे C001	Code likho, jaise C001
+Up to 4 photos, 3 MB each. Photos are private until an administrator publishes the story.	ज़्यादा से ज़्यादा 4 फ़ोटो, हर एक 3 MB तक। एडमिन के कहानी प्रकाशित करने तक फ़ोटो निजी रहती हैं।	Zyada se zyada 4 photos, har ek 3 MB tak. Admin ke story publish karne tak photos private rehti hain.
+Update recall	रिकॉल अपडेट करें	Recall update karo
+usable stock × your purchase price	इस्तेमाल लायक स्टॉक × आपकी खरीद कीमत	Usable stock × aapka purchase price
+Usage & limits	इस्तेमाल और सीमाएँ	Usage aur limits
+Use	इस्तेमाल करें	Use karo
+Use letters, numbers, - and _ only	सिर्फ़ अक्षर, अंक, - और _ इस्तेमाल करें	Sirf letters, numbers, - aur _ use karo
+Use part of {name}	{name} का कुछ हिस्सा इस्तेमाल करें	{name} ka kuch hissa use karo
+Used on invoices and receipts	इनवॉइस और रसीदों में इस्तेमाल	Invoice aur receipts me use
+Value of open orders	खुले ऑर्डरों का मूल्य	Open orders ki value
+Vegetables, dairy, grains…	सब्ज़ी, डेयरी, अनाज…	Sabzi, dairy, anaaj…
+version {v}	संस्करण {v}	version {v}
+Waiting for delivery	डिलीवरी का इंतज़ार	Delivery ka intezaar
+WasteLess AI may publish this story on its website and social pages.	WasteLess AI यह कहानी अपनी वेबसाइट और सोशल पेज पर प्रकाशित कर सकता है।	WasteLess AI ye story apni website aur social pages par publish kar sakta hai.
+Wedding / function	शादी / समारोह	Shaadi / function
+What they supply	वे क्या देते हैं	Wo kya supply karte hain
+what to change; they see this	क्या बदलना है; वे यह देखेंगे	Kya badalna hai; wo ye dekhenge
+What was found and what was done. Partners are told.	क्या मिला और क्या किया गया। पार्टनरों को बताया जाता है।	Kya mila aur kya kiya gaya. Partners ko bataya jata hai.
+Where containers are	कंटेनर कहाँ हैं	Containers kahan hain
+Which alerts reach your phone and email	कौन से अलर्ट आपके फ़ोन और ईमेल पर आएँ	Kaun se alerts aapke phone aur email par aayein
+With partner	पार्टनर के पास	Partner ke paas
+Write a closing note: what was found and what was done	बंद करने का नोट लिखें: क्या मिला और क्या किया गया	Closing note likho: kya mila aur kya kiya gaya
+Write a short note so the organisation knows what to change	छोटा नोट लिखें ताकि संस्था को पता चले क्या बदलना है	Chhota note likho taaki sanstha ko pata chale kya badalna hai
+Write the reason (at least 5 characters)	कारण लिखें (कम से कम 5 अक्षर)	Reason likho (kam se kam 5 character)
+You already have a supplier with this name	इस नाम का सप्लायर पहले से है	Is naam ka supplier pehle se hai
+You can only return a borrowed container	आप सिर्फ़ उधार लिया कंटेनर लौटा सकते हैं	Aap sirf udhaar liya container wapas kar sakte hain
+You can rate a ticket after it is solved	टिकट हल होने के बाद ही रेट कर सकते हैं	Ticket solve hone ke baad hi rate kar sakte ho
+You cannot give more than the listed quantity	लिस्ट की गई मात्रा से ज़्यादा नहीं दे सकते	Listed quantity se zyada nahi de sakte
+your guess, e.g. 20 or -30	आपका अनुमान, जैसे 20 या -30	Aapka andaza, jaise 20 ya -30
+Your rating	आपकी रेटिंग	Aapki rating
+Your request for "{x1}" was not accepted.{x2}	"{x1}" के लिए आपका अनुरोध स्वीकार नहीं हुआ।{x2}	"{x1}" ke liye aapki request accept nahi hui.{x2}
+gst percent	GST प्रतिशत	GST percent
+seller name	विक्रेता का नाम	Seller naam
+seller gstin	विक्रेता GSTIN	Seller GSTIN
+Team members	टीम सदस्य	Team members
+Not publishing	प्रकाशित नहीं	Publish nahi
+Nothing to download	डाउनलोड करने को कुछ नहीं	Download karne ko kuch nahi
+Your story "{x1}" is published.	आपकी कहानी "{x1}" प्रकाशित हुई।	Aapki story "{x1}" publish ho gayi.
+Your story "{x1}" was not published: {x2}	आपकी कहानी "{x1}" प्रकाशित नहीं हुई: {x2}	Aapki story "{x1}" publish nahi hui: {x2}
+Reason: {x1}	कारण: {x1}	Reason: {x1}

@@ -1,0 +1,340 @@
+— none —	— कोई नहीं —	— koi nahi —
+, and allow my organisation's data to be used to run the service (DPDP Act 2023).	, और सेवा चलाने के लिए अपनी संस्था का डेटा उपयोग करने की अनुमति देता/देती हूँ (DPDP अधिनियम 2023)।	, aur service chalane ke liye apni sanstha ka data use karne ki anumati deta/deti hoon (DPDP Act 2023).
+"{x1}" has been picked up by {x2}.	"{x1}" को {x2} ने उठा लिया है।	"{x1}" ko {x2} ne pick up kar liya hai.
+"{x1}" must be a number between 0 and 10000	"{x1}" 0 से 10000 के बीच की संख्या होनी चाहिए	"{x1}" 0 se 10000 ke beech ka number hona chahiye
+"{x1}" was assigned to another partner.	"{x1}" किसी दूसरे पार्टनर को दे दिया गया।	"{x1}" kisi doosre partner ko de diya gaya.
+"{x1}" was cancelled by {x2}.	"{x1}" को {x2} ने रद्द कर दिया।	"{x1}" ko {x2} ne cancel kar diya.
+"{x1}" was delivered: {x2} meals reached people. Thank you!	"{x1}" पहुँचा दिया गया: {x2} भोजन लोगों तक पहुँचे। धन्यवाद!	"{x1}" deliver ho gaya: {x2} meals logon tak pahunche. Shukriya!
+"Read more" opens	"और पढ़ें" से खुलेगा	"Read more" se khulega
+(8+ characters, letters and numbers)	(8+ अक्षर, अक्षर और अंक दोनों)	(8+ characters, letters aur numbers dono)
+(min 8 characters)	(कम से कम 8 अक्षर)	(kam se kam 8 characters)
+{a} in progress · {b} expired	{a} प्रगति में · {b} समाप्त	{a} chal rahe · {b} expire
+{a} of {b} units	{b} में से {a} यूनिट	{b} me se {a} units
+{a}–{b} of {n}	{n} में से {a}–{b}	{n} me se {a}–{b}
+{f} folds × {h} days. The live system uses the federated linear model because only it can be trained without pooling kitchens' data; the others are shown for comparison.	{f} फ़ोल्ड × {h} दिन। लाइव सिस्टम फ़ेडरेटेड लीनियर मॉडल का उपयोग करता है क्योंकि केवल उसे ही किचन का डेटा इकट्ठा किए बिना प्रशिक्षित किया जा सकता है; बाकी तुलना के लिए दिखाए गए हैं।	{f} folds × {h} din. Live system federated linear model use karta hai kyunki sirf use hi kitchens ka data ikattha kiye bina train kiya ja sakta hai; baaki comparison ke liye dikhaye gaye hain.
+{h}h {m}m left	{h} घं {m} मि बाकी	{h}h {m}m baaki
+{item} — log {n} more day(s) to get a forecast.	{item} — पूर्वानुमान पाने के लिए {n} और दिन दर्ज करें।	{item} — forecast paane ke liye {n} aur din log karein.
+{km} km away · updated {when}	{km} किमी दूर · अपडेट {when}	{km} km door · update {when}
+{m}m left	{m} मि बाकी	{m}m baaki
+{n} active menu items	{n} सक्रिय मेन्यू आइटम	{n} active menu items
+{n} area(s)	{n} क्षेत्र	{n} area
+{n} area(s) cached	{n} क्षेत्र सहेजे गए	{n} area cached
+{n} checks	{n} जाँचें	{n} checks
+{n} clients. The federated model reaches {p}% of the centralized accuracy without pooling data.	{n} क्लाइंट। फ़ेडरेटेड मॉडल डेटा इकट्ठा किए बिना केंद्रीकृत मॉडल की {p}% सटीकता तक पहुँचता है।	{n} clients. Federated model data ikattha kiye bina centralized ki {p}% accuracy tak pahunchta hai.
+{n} completed rescues	{n} पूरे हुए बचाव	{n} poore hue rescues
+{n} days	{n} दिन	{n} din
+{n} days left	{n} दिन बाकी	{n} din baaki
+{n} device(s) signed out	{n} डिवाइस साइन आउट हुए	{n} device sign out hue
+{n} draft(s)	{n} ड्राफ़्ट	{n} draft
+{n} entries saved offline are waiting to be sent	ऑफ़लाइन सहेजी गई {n} एंट्री भेजे जाने का इंतज़ार कर रही हैं	Offline save ki gayi {n} entries bheje jaane ka intezaar kar rahi hain
+{n} h	{n} घं	{n} ghante
+{n} h left	{n} घंटे बाकी	{n} ghante baaki
+{n} holiday(s) imported	{n} छुट्टियाँ जोड़ी गईं	{n} holidays import hui
+{n} item-days	{n} आइटम-दिन	{n} item-din
+{n} km average	औसत {n} किमी	average {n} km
+{n} listings	{n} लिस्टिंग	{n} listings
+{n} meals	{n} भोजन	{n} meals
+{n} meals delivered	{n} भोजन पहुँचाए गए	{n} meals deliver hue
+{n} min	{n} मिनट	{n} minute
+{n} open listing(s), best match first.	{n} खुली लिस्टिंग, सबसे अच्छा मिलान पहले।	{n} open listings, best match pehle.
+{n} open listings	{n} खुली लिस्टिंग	{n} open listings
+{n} organisation(s) have no location yet and are not shown.	{n} संस्थाओं का स्थान अभी नहीं है, इसलिए वे नहीं दिखाई गईं।	{n} sansthaon ki location abhi nahi hai, isliye wo nahi dikhayi gayi.
+{n} organisations unverified	{n} संस्थाएँ असत्यापित	{n} sansthayein unverified
+{n} points	{n} अंक	{n} points
+{n} pts	{n} अंक	{n} pts
+{n} ratings	{n} रेटिंग	{n} ratings
+{n} registration(s) waiting for approval.	{n} पंजीकरण स्वीकृति की प्रतीक्षा में हैं।	{n} registration approval ka intezaar kar rahe hain.
+{n} request(s)	{n} अनुरोध	{n} request
+{n} rescues	{n} बचाव	{n} rescues
+{n} saved entries were sent	सहेजी गई {n} एंट्री भेज दी गईं	Save ki gayi {n} entries bhej di gayi
+{n} shown	{n} दिखाए गए	{n} dikhaye gaye
+{n} units wasted	{n} यूनिट बर्बाद	{n} units barbaad
+{n} users	{n} उपयोगकर्ता	{n} users
+{n}% better	{n}% बेहतर	{n}% behtar
+{n}% vs 7-day average	7-दिन औसत की तुलना में {n}%	7-din average ke mukable {n}%
+{p} chance of surplus	{p} बचत की संभावना	{p} surplus ka chance
+{p} of prepared	बनाए गए का {p}	banaye gaye ka {p}
+{p} translated	{p} अनुवादित	{p} translate hua
+{r} rounds · {e} epochs ·	{r} राउंड · {e} एपॉक ·	{r} rounds · {e} epochs ·
+{x1} ({x2} {x3}) expires in {x4} hour(s) — use it, or donate it before then.	{x1} ({x2} {x3}) {x4} घंटे में समाप्त हो जाएगा — इसे इस्तेमाल करें या उससे पहले दान कर दें।	{x1} ({x2} {x3}) {x4} ghante me expire ho jayega — use kar lein ya usse pehle donate kar dein.
+{x1} asked for a password reset.	{x1} ने पासवर्ड रीसेट माँगा है।	{x1} ne password reset maanga hai.
+{x1} cancelled their request for "{x2}".	{x1} ने "{x2}" के लिए अपना अनुरोध रद्द कर दिया।	{x1} ne "{x2}" ke liye apna request cancel kar diya.
+{x1} refused "{x2}" at pickup: {x3}	{x1} ने पिकअप पर "{x2}" लेने से मना किया: {x3}	{x1} ne pickup par "{x2}" lene se mana kiya: {x3}
+{x1} requested "{x2}" (match {x3}/100).	{x1} ने "{x2}" का अनुरोध किया (मिलान {x3}/100)।	{x1} ne "{x2}" request kiya (match {x3}/100).
+{x1} uploaded a document for verification ({x2}).	{x1} ने सत्यापन के लिए दस्तावेज़ अपलोड किया ({x2})।	{x1} ne verification ke liye document upload kiya ({x2}).
+{x1}: you usually prepare {x2} {x3}, expected demand tomorrow is ~{x4}. Prepare about {x5}.	{x1}: आप आमतौर पर {x2} {x3} बनाते हैं, कल की अनुमानित माँग ~{x4} है। लगभग {x5} बनाएँ।	{x1}: aap aam taur par {x2} {x3} banate hain, kal ki expected demand ~{x4} hai. Lagbhag {x5} banaiye.
+{x1}{x2} will collect "{x3}".	{x1}{x2} "{x3}" लेने आएँगे।	{x1}{x2} "{x3}" lene aayenge.
+▲ {n} points higher	▲ {n} अंक अधिक	▲ {n} points zyada
+▼ {n} points lower	▼ {n} अंक कम	▼ {n} points kam
+14-day average	14-दिन का औसत	14-din ka average
+2-step	2-चरण	2-step
+2-step required	2-चरण सत्यापन ज़रूरी	2-step zaroori
+4-step strip under the hero	हीरो के नीचे 4-चरण पट्टी	Hero ke neeche 4-step strip
+7-day average (baseline)	7-दिन औसत (आधार)	7-din average (baseline)
+7-day demand forecast	7-दिन की माँग का पूर्वानुमान	7-din ka demand forecast
+8+ characters with letters and numbers	अक्षर और अंकों के साथ 8+ वर्ण	Letters aur numbers ke saath 8+ characters
+80% range coverage	80% सीमा कवरेज	80% range coverage
+A natural A/B comparison: days when a kitchen prepared within ±10% of the AI recommendation, versus days when it did not. If the forecast helps, "followed" days should waste less.	एक स्वाभाविक A/B तुलना: वे दिन जब किचन ने AI सुझाव के ±10% के भीतर बनाया, बनाम वे दिन जब ऐसा नहीं किया। अगर पूर्वानुमान मदद करता है, तो "पालन किए गए" दिनों में बर्बादी कम होनी चाहिए।	Ek natural A/B comparison: wo din jab kitchen ne AI suggestion ke ±10% ke andar banaya, vs wo din jab nahi banaya. Agar forecast madad karta hai to "followed" dinon me waste kam hona chahiye.
+About	हमारे बारे में	About
+About how many more portions were asked for after it ran out?	खत्म होने के बाद लगभग कितने और हिस्से माँगे गए?	Khatam hone ke baad lagbhag kitne aur portions maange gaye?
+About panel & team	परिचय पैनल और टीम	About panel aur team
+About text	परिचय पाठ	About text
+Accept	स्वीकार करें	Accept karein
+accept → delivered {t}	स्वीकार → पहुँचाया {t}	accept → deliver {t}
+accepted	स्वीकृत	accepted
+accepted or on the way	स्वीकृत या रास्ते में	accepted ya raaste me
+Accepted pickups appear here in time order.	स्वीकृत पिकअप यहाँ समय के क्रम में दिखते हैं।	Accepted pickups yahan time ke order me dikhte hain.
+Account	खाता	Account
+Account created. An administrator will verify your organisation before you can log in.	खाता बन गया। लॉग इन करने से पहले एक व्यवस्थापक आपकी संस्था का सत्यापन करेगा।	Account ban gaya. Login se pehle admin aapki sanstha verify karega.
+Account created. You can log in now.	खाता बन गया। अब आप लॉग इन कर सकते हैं।	Account ban gaya. Ab aap login kar sakte hain.
+Account unlocked	खाता अनलॉक हुआ	Account unlock ho gaya
+Account: {email} · Key:	खाता: {email} · कुंजी:	Account: {email} · Key:
+Accounts with two-step verification	दो-चरण सत्यापन वाले खाते	2-step verification wale accounts
+Action	कार्रवाई	Action
+action must be accept or reject	कार्रवाई स्वीकार या अस्वीकार होनी चाहिए	action accept ya reject hona chahiye
+action must be picked_up, delivered, cancel or assign	कार्रवाई picked_up, delivered, cancel या assign होनी चाहिए	action picked_up, delivered, cancel ya assign hona chahiye
+Activate	सक्रिय करें	Activate karein
+active	सक्रिय	active
+Active forecasting model	सक्रिय पूर्वानुमान मॉडल	Active forecasting model
+active listings	सक्रिय लिस्टिंग	active listings
+Active listings	सक्रिय लिस्टिंग	Active listings
+Active pickups	सक्रिय पिकअप	Active pickups
+Active providers / partners	सक्रिय प्रदाता / पार्टनर	Active providers / partners
+Active sessions	सक्रिय सत्र	Active sessions
+Actual (sold)	वास्तविक (बिका)	Actual (bika)
+Add	जोड़ें	Add karein
+Add a holiday	छुट्टी जोड़ें	Holiday add karein
+Add a menu item	मेन्यू आइटम जोड़ें	Menu item add karein
+Add a question	प्रश्न जोड़ें	Sawaal add karein
+Add a special day	विशेष दिन जोड़ें	Special day add karein
+Add a staff member	स्टाफ़ सदस्य जोड़ें	Staff member add karein
+Add a volunteer	स्वयंसेवक जोड़ें	Volunteer add karein
+Add an administrator	व्यवस्थापक जोड़ें	Admin add karein
+Add between 1 and 100 changes	1 से 100 बदलाव जोड़ें	1 se 100 changes add karein
+Add change	बदलाव जोड़ें	Change add karein
+Add fixed national holidays ({a}, {b})	तय राष्ट्रीय छुट्टियाँ जोड़ें ({a}, {b})	Fixed national holidays add karein ({a}, {b})
+Add Hindi and Hinglish text (shown to users who chose those languages)	हिन्दी और हिंग्लिश पाठ जोड़ें (उन भाषाओं को चुनने वाले उपयोगकर्ताओं को दिखेगा)	Hindi aur Hinglish text add karein (un languages ko chunne wale users ko dikhega)
+Add ingredients per portion below to get a shopping list.	खरीदारी सूची पाने के लिए नीचे प्रति हिस्सा सामग्री जोड़ें।	Shopping list paane ke liye neeche per portion ingredients add karein.
+Add item	आइटम जोड़ें	Item add karein
+Add items and log daily data to get forecasts.	पूर्वानुमान पाने के लिए आइटम जोड़ें और रोज़ का डेटा दर्ज करें।	Forecast paane ke liye items add karein aur roz ka data log karein.
+Add menu items and daily logs to get alerts.	अलर्ट पाने के लिए मेन्यू आइटम और रोज़ाना लॉग जोड़ें।	Alerts paane ke liye menu items aur daily logs add karein.
+Add slide	स्लाइड जोड़ें	Slide add karein
+Add stock	स्टॉक जोड़ें	Stock add karein
+Add volunteer	स्वयंसेवक जोड़ें	Volunteer add karein
+Add your items first in Menu items.	पहले "मेन्यू आइटम" में अपने आइटम जोड़ें।	Pehle Menu items me apne items add karein.
+Add your location in Profile so we can rank surplus by distance.	प्रोफ़ाइल में अपना स्थान जोड़ें ताकि हम दूरी के अनुसार बचा भोजन क्रम में दिखा सकें।	Profile me apni location add karein taaki hum surplus ko doori ke hisaab se rank kar sakein.
+Address	पता	Address
+admin	व्यवस्थापक	admin
+Admin	व्यवस्थापक	Admin
+Admin Panel	एडमिन पैनल	Admin Panel
+Administration	प्रशासन	Administration
+Administrator created	व्यवस्थापक बनाया गया	Admin ban gaya
+Administrator not found	व्यवस्थापक नहीं मिला	Admin nahi mila
+Administrators	व्यवस्थापक	Admins
+After	बाद	Baad me
+after 5 wrong passwords, for 15 minutes	5 गलत पासवर्ड के बाद, 15 मिनट के लिए	5 galat password ke baad, 15 minute ke liye
+After your password, you also enter a 6-digit code from an authenticator app (Google Authenticator, Microsoft Authenticator, Authy, 2FAS…). This protects the account even if the password leaks.	पासवर्ड के बाद आप ऑथेंटिकेटर ऐप (Google Authenticator, Microsoft Authenticator, Authy, 2FAS…) से 6 अंकों का कोड भी डालते हैं। पासवर्ड लीक होने पर भी खाता सुरक्षित रहता है।	Password ke baad aap authenticator app (Google Authenticator, Microsoft Authenticator, Authy, 2FAS…) se 6-digit code bhi daalte hain. Password leak ho jaye tab bhi account safe rehta hai.
+Against	किसके विरुद्ध	Kiske khilaaf
+AI alerts	AI अलर्ट	AI alerts
+AI Demand Forecast	AI माँग पूर्वानुमान	AI Demand Forecast
+AI forecast	AI पूर्वानुमान	AI forecast
+AI service offline: background not removed	AI सेवा बंद है: बैकग्राउंड नहीं हटाया गया	AI service offline hai: background nahi hataya gaya
+Alert admins when live error exceeds training error by (%)	जब लाइव त्रुटि प्रशिक्षण त्रुटि से इतने % अधिक हो, तब व्यवस्थापकों को सूचित करें	Jab live error training error se itne % zyada ho tab admins ko alert karein
+all	सभी	sab
+All day	पूरा दिन	Poora din
+all done	सब पूरा	sab ho gaya
+All notifications	सभी सूचनाएँ	Saari notifications
+All phrases	सभी वाक्यांश	Saare phrases
+All roles	सभी भूमिकाएँ	Saare roles
+All rows	सभी पंक्तियाँ	Saari rows
+All statuses	सभी स्थितियाँ	Saare status
+All stories	सभी कहानियाँ	Saari stories
+All surplus listings and their pickup status	सभी अतिरिक्त भोजन लिस्टिंग और उनकी पिकअप स्थिति	Saari surplus listings aur unka pickup status
+An account with this email already exists	इस ईमेल से खाता पहले से मौजूद है	Is email se account pehle se hai
+analyst	विश्लेषक	analyst
+Analyst	विश्लेषक	Analyst
+Analyst — ML, reports and map	विश्लेषक — ML, रिपोर्ट और नक्शा	Analyst — ML, reports aur map
+announcement	घोषणा	announcement
+Announcement bar	घोषणा पट्टी	Announcement bar
+Announcements	घोषणाएँ	Announcements
+Answer	उत्तर	Jawab
+API route not found	API मार्ग नहीं मिला	API route nahi mila
+Apply	लागू करें	Apply karein
+approval	स्वीकृति	approval
+Approvals & users	स्वीकृतियाँ और उपयोगकर्ता	Approvals aur users
+Approve & verify	स्वीकृत और सत्यापित करें	Approve aur verify karein
+approved	स्वीकृत	approved
+Approx. meals	लगभग भोजन	Lagbhag meals
+Approx. meals this can feed	इससे लगभग कितने लोगों का भोजन होगा	Isse lagbhag kitne meals honge
+Area (e.g. NGO panel)	क्षेत्र (जैसे NGO पैनल)	Area (jaise NGO panel)
+asked after	बाद में माँगे	baad me maange
+Assign a volunteer to an accepted pickup	स्वीकृत पिकअप के लिए स्वयंसेवक तय करें	Accepted pickup ke liye volunteer assign karein
+Assign volunteer	स्वयंसेवक तय करें	Volunteer assign karein
+Audience	श्रोता	Audience
+Audit log	ऑडिट लॉग	Audit log
+auto retrain	स्वतः पुनःप्रशिक्षण	auto retrain
+Auto-retraining & drift alerts	स्वतः पुनःप्रशिक्षण और ड्रिफ़्ट अलर्ट	Auto-retraining aur drift alerts
+Average match	औसत मिलान	Average match
+Average provider rating	प्रदाता की औसत रेटिंग	Provider ki average rating
+Back to login	लॉग इन पर वापस	Login par wapas
+Back to website	वेबसाइट पर वापस	Website par wapas
+Background kept	बैकग्राउंड रखा गया	Background rakha gaya
+Background removal needs the Python AI service. Without it the logo is used as uploaded.	बैकग्राउंड हटाने के लिए Python AI सेवा चाहिए। इसके बिना लोगो जैसा अपलोड हुआ वैसा ही उपयोग होगा।	Background hatane ke liye Python AI service chahiye. Iske bina logo jaisa upload hua waisa hi use hoga.
+Background removed	बैकग्राउंड हटा दिया गया	Background hata diya gaya
+Background tolerance	बैकग्राउंड सहनशीलता	Background tolerance
+Backtest & comparison	बैकटेस्ट और तुलना	Backtest aur comparison
+Backtesting & model comparison	बैकटेस्टिंग और मॉडल तुलना	Backtesting aur model comparison
+Backtesting needs about five weeks of daily logs.	बैकटेस्टिंग के लिए लगभग पाँच सप्ताह के रोज़ाना लॉग चाहिए।	Backtesting ke liye lagbhag paanch hafte ke daily logs chahiye.
+Backup	बैकअप	Backup
+Backup downloaded	बैकअप डाउनलोड हुआ	Backup download ho gaya
+Badge text	बैज पाठ	Badge text
+Baseline	आधार	Baseline
+Baseline MAE	आधार MAE	Baseline MAE
+Baseline MAE (7-day avg)	आधार MAE (7-दिन औसत)	Baseline MAE (7-din avg)
+Baseline term: {w} × last week's average.	आधार पद: {w} × पिछले सप्ताह का औसत।	Baseline term: {w} × pichhle hafte ka average.
+Baseline: 7-day average	आधार: 7-दिन औसत	Baseline: 7-din average
+Baseline: same day last week	आधार: पिछले सप्ताह का वही दिन	Baseline: pichhle hafte ka wahi din
+Batch not found	बैच नहीं मिला	Batch nahi mila
+Before	पहले	Pehle
+behaviour	व्यवहार	behaviour
+Behaviour	व्यवहार	Behaviour
+best	सर्वश्रेष्ठ	best
+Best before	इससे पहले उपयोग करें	Best before
+best before {when}	{when} से पहले उपयोग करें	{when} se pehle use karein
+Best matches right now	अभी के सबसे अच्छे मिलान	Abhi ke best matches
+Best-before time must be in the future	उपयोग की अंतिम समय-सीमा भविष्य में होनी चाहिए	Best-before time future me hona chahiye
+beverage	पेय	beverage
+Bike, van, e-rickshaw…	बाइक, वैन, ई-रिक्शा…	Bike, van, e-rickshaw…
+Brand colour	ब्रांड रंग	Brand colour
+Branding saved — every panel and the website are updated	ब्रांडिंग सहेजी गई — हर पैनल और वेबसाइट अपडेट हो गए	Branding save ho gayi — har panel aur website update ho gaye
+bread	रोटी/ब्रेड	bread
+Breakfast	नाश्ता	Nashta
+Browser / Google title	ब्राउज़र / Google शीर्षक	Browser / Google title
+built-in JavaScript model in use	अंतर्निहित JavaScript मॉडल उपयोग में	built-in JavaScript model use ho raha hai
+Built-in release notes come with the software and cannot be edited	अंतर्निहित रिलीज़ नोट्स सॉफ़्टवेयर के साथ आते हैं और बदले नहीं जा सकते	Built-in release notes software ke saath aate hain aur edit nahi ho sakte
+Bundled with the website	वेबसाइट के साथ शामिल	Website ke saath bundled
+buttons, highlights and charts	बटन, हाइलाइट और चार्ट	buttons, highlights aur charts
+By city	शहर के अनुसार	Shehar ke hisaab se
+By kitchen	किचन के अनुसार	Kitchen ke hisaab se
+By menu item	मेन्यू आइटम के अनुसार	Menu item ke hisaab se
+Calendar	कैलेंडर	Calendar
+Cancel	रद्द करें	Cancel
+Cancel listing	लिस्टिंग रद्द करें	Listing cancel karein
+Cancel pickup	पिकअप रद्द करें	Pickup cancel karein
+Cancel this listing?	यह लिस्टिंग रद्द करें?	Ye listing cancel karein?
+Cancel this pickup?	यह पिकअप रद्द करें?	Ye pickup cancel karein?
+cancelled	रद्द	cancelled
+Capacity	क्षमता	Capacity
+capacity {n}	क्षमता {n}	capacity {n}
+Caption	कैप्शन	Caption
+Category	श्रेणी	Category
+Caterer	कैटरर	Caterer
+centralized	केंद्रीकृत	centralized
+Centralized	केंद्रीकृत	Centralized
+Certificate of impact	प्रभाव प्रमाणपत्र	Impact certificate
+Change	बदलाव	Badlaav
+Change image	चित्र बदलें	Image badlein
+Change password	पासवर्ड बदलें	Password badlein
+Changes go live on the website as soon as you save. Each language is saved separately.	सहेजते ही बदलाव वेबसाइट पर दिखने लगते हैं। हर भाषा अलग से सहेजी जाती है।	Save karte hi changes website par live ho jaate hain. Har language alag se save hoti hai.
+Check that the request is genuine (for example by phone), then generate a one-time link valid for 24 hours and send it to the user.	जाँच लें कि अनुरोध असली है (जैसे फ़ोन से), फिर 24 घंटे के लिए मान्य एक बार का लिंक बनाकर उपयोगकर्ता को भेजें।	Check karein ki request asli hai (jaise phone se), phir 24 ghante ke liye valid one-time link banakar user ko bhejein.
+Check the food before you take it. Tick each point that is fine.	लेने से पहले भोजन जाँचें। जो बात ठीक है उस पर निशान लगाएँ।	Lene se pehle khana check karein. Jo point theek hai us par tick karein.
+checked before every training run	हर प्रशिक्षण से पहले जाँचा जाता है	har training se pehle check hota hai
+Checked every 6 hours by the server.	सर्वर हर 6 घंटे में जाँचता है।	Server har 6 ghante me check karta hai.
+Choose a new password	नया पासवर्ड चुनें	Naya password chunein
+Choose an image	चित्र चुनें	Image chunein
+Choose an uploaded or bundled image	अपलोड किया या शामिल चित्र चुनें	Upload ki hui ya bundled image chunein
+Choose image	चित्र चुनें	Image chunein
+Cities	शहर	Shehar
+City	शहर	Shehar
+Clear	साफ़ करें	Clear
+Clients	क्लाइंट	Clients
+Clients · training rows	क्लाइंट · प्रशिक्षण पंक्तियाँ	Clients · training rows
+Climate Action	जलवायु कार्रवाई	Climate Action
+Close	बंद करें	Band karein
+Code	कोड	Code
+College / office canteen	कॉलेज / ऑफ़िस कैंटीन	College / office canteen
+Colour must look like #a3f060	रंग #a3f060 जैसा होना चाहिए	Colour #a3f060 jaisa hona chahiye
+Comment (optional)	टिप्पणी (वैकल्पिक)	Comment (optional)
+Community kitchen	सामुदायिक रसोई	Community kitchen
+complaint	शिकायत	complaint
+Complaint not found	शिकायत नहीं मिली	Complaint nahi mili
+Complaint sent to the administrator.	शिकायत व्यवस्थापक को भेज दी गई।	Complaint admin ko bhej di gayi.
+complaint update	शिकायत अपडेट	complaint update
+Complaint updated	शिकायत अपडेट हुई	Complaint update ho gayi
+Complaints	शिकायतें	Complaints
+Complaints & food safety incidents	शिकायतें और खाद्य सुरक्षा घटनाएँ	Complaints aur food safety incidents
+completed rescues	पूरे हुए बचाव	poore hue rescues
+Completed rescues	पूरे हुए बचाव	Poore hue rescues
+Confirm	पुष्टि करें	Confirm karein
+Confirm delivery	डिलीवरी की पुष्टि करें	Delivery confirm karein
+Confirm password	पासवर्ड की पुष्टि करें	Password confirm karein
+Consider suspending or re-verifying.	निलंबित करने या फिर से सत्यापन करने पर विचार करें।	Suspend ya dobara verify karne par sochiye.
+contact	संपर्क	contact
+Contact	संपर्क	Contact
+Contact messages	संपर्क संदेश	Contact messages
+Contact panel	संपर्क पैनल	Contact panel
+Contact us	हमसे संपर्क करें	Humse sampark karein
+content	सामग्री	content
+Content manager	सामग्री प्रबंधक	Content manager
+Content manager — website, branding, translations and software updates	सामग्री प्रबंधक — वेबसाइट, ब्रांडिंग, अनुवाद और सॉफ़्टवेयर अपडेट	Content manager — website, branding, translations aur software updates
+Content must be an object	सामग्री एक ऑब्जेक्ट होनी चाहिए	Content ek object hona chahiye
+Cooked batch	पका हुआ बैच	Paka hua batch
+Copied	कॉपी हो गया	Copy ho gaya
+Copy	कॉपी करें	Copy karein
+Copy link	लिंक कॉपी करें	Link copy karein
+Copy this link and send it to the user. It is shown only once.	यह लिंक कॉपी करके उपयोगकर्ता को भेजें। यह केवल एक बार दिखेगा।	Ye link copy karke user ko bhejein. Ye sirf ek baar dikhega.
+Could not get location — you can add it later from your profile.	स्थान नहीं मिल सका — आप बाद में प्रोफ़ाइल से जोड़ सकते हैं।	Location nahi mil saki — aap baad me profile se add kar sakte hain.
+Could not get your location	आपका स्थान नहीं मिल सका	Aapki location nahi mil saki
+Could not load this page	यह पेज लोड नहीं हो सका	Ye page load nahi ho saka
+Create account	खाता बनाएँ	Account banayein
+Create admin	व्यवस्थापक बनाएँ	Admin banayein
+Create staff account	स्टाफ़ खाता बनाएँ	Staff account banayein
+Created	बनाया गया	Banaya gaya
+current	वर्तमान	current
+Current	वर्तमान	Current
+Current password	वर्तमान पासवर्ड	Current password
+Current password is incorrect	वर्तमान पासवर्ड गलत है	Current password galat hai
+Current version	वर्तमान संस्करण	Current version
+Daily food log	रोज़ाना भोजन लॉग	Daily food log
+Daily rows	रोज़ाना पंक्तियाँ	Daily rows
+Dark	डार्क	Dark
+Dashboard	डैशबोर्ड	Dashboard
+Data quality	डेटा गुणवत्ता	Data quality
+Database	डेटाबेस	Database
+Date	तारीख	Tareekh
+Day	दिन	Din
+Days	दिन	Din
+Days logged	दर्ज किए गए दिन	Log kiye gaye din
+Days with >30% waste	>30% बर्बादी वाले दिन	>30% waste wale din
+Days with a forecast	पूर्वानुमान वाले दिन	Forecast wale din
+Decision	निर्णय	Faisla
+Decline	अस्वीकार करें	Mana karein
+Default leaf logo	डिफ़ॉल्ट पत्ती लोगो	Default leaf logo
+Default restored	डिफ़ॉल्ट बहाल किया गया	Default wapas aa gaya
+Default theme for new visitors	नए आगंतुकों के लिए डिफ़ॉल्ट थीम	Naye visitors ke liye default theme
+Delete	हटाएँ	Delete karein
+Delete draft	ड्राफ़्ट हटाएँ	Draft delete karein
+delivered	पहुँचाया गया	delivered
+Deliveries	डिलीवरी	Deliveries
+Delivery recorded — thank you!	डिलीवरी दर्ज हुई — धन्यवाद!	Delivery record ho gayi — shukriya!
+Describe the problem with the food	भोजन की समस्या बताएँ	Khane ki problem batayein
+Description	विवरण	Description
+dessert	मिठाई	dessert
+Details	विवरण	Details
+Device	डिवाइस	Device
+Difference	अंतर	Antar
+Differential-privacy noise (0 = off)	डिफ़रेंशियल-प्राइवेसी नॉइज़ (0 = बंद)	Differential-privacy noise (0 = off)
+Dinner	रात का खाना	Dinner
+Directions	रास्ता	Raasta
+discarded	फेंका गया	discarded
+Discarded	फेंका गया	Phenk diya
+Dismiss	ख़ारिज करें	Dismiss karein
+Dismiss complaint	शिकायत ख़ारिज करें	Complaint dismiss karein
+dismissed	ख़ारिज	dismissed
+Distances are unavailable until you add your location in Profile.	जब तक आप प्रोफ़ाइल में स्थान नहीं जोड़ते, दूरी उपलब्ध नहीं होगी।	Jab tak aap Profile me location add nahi karte, doori available nahi hogi.
+Distribution CSV	वितरण CSV	Distribution CSV
+Diwali, mid-term exams, college fest…	दिवाली, मिड-टर्म परीक्षा, कॉलेज फ़ेस्ट…	Diwali, mid-term exams, college fest…
+document	दस्तावेज़	document
+Document	दस्तावेज़	Document
+Document not found	दस्तावेज़ नहीं मिला	Document nahi mila
+document review	दस्तावेज़ समीक्षा	document review

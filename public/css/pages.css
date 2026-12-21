@@ -1,0 +1,55 @@
+/* WasteLess AI — small public pages (verify, donate, RSVP, transparency, API docs) · WAI v.1.02 */
+:root { --brand: #269b45; --lime: #a4f05a; --ink-green: #073d32; --bg: #f4f8f5; --card: #fff; --card2: #f4f8f5; --line: #e3ece6; --text: #17352a; --muted: #60756a; --red: #c43d3d; --amber: #b06d00; --green: #13894a; --shadow: 0 1px 2px rgba(7, 61, 50, .05), 0 12px 30px -18px rgba(7, 61, 50, .25); color-scheme: light; }
+/* v1.22: same look as the website; follows the website theme only (not the admin or dashboard theme) */
+html[data-theme="dark"], html[data-theme="night"] { --bg: #041f1b; --card: #0a3530; --card2: #0d3f39; --line: rgba(190, 255, 230, .14); --text: #eaf6f2; --muted: #a8c4bb; --brand: #a4f05a; --red: #ff8f8f; --amber: #ffc46b; --green: #5fe08f; --shadow: 0 12px 30px -18px rgba(0, 0, 0, .6); color-scheme: dark; }
+html[data-theme="contrast"] { --bg: #000; --card: #000; --card2: #111; --line: #fff; --text: #fff; --muted: #ddd; --brand: #ffff00; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.55 "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, sans-serif; min-height: var(--vh, 100vh); display: flex; flex-direction: column; }
+a { color: var(--brand); }
+.pg-head { position: sticky; top: 0; z-index: 20; display: flex; justify-content: space-between; align-items: center; gap: 14px; padding: 12px clamp(14px, 4vw, 48px); border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--card) 92%, transparent); backdrop-filter: blur(10px); }
+.pg-brand { display: inline-flex; align-items: center; gap: 8px; }
+.pg-brand svg { width: 26px; height: 26px; }
+.pg-nav { display: flex; gap: 4px; flex: 1; justify-content: center; }
+.pg-nav a { color: var(--text); text-decoration: none; font-weight: 600; font-size: 14px; padding: 8px 12px; border-radius: 10px; }
+.pg-nav a:hover, .pg-nav a.on { background: color-mix(in srgb, var(--brand) 12%, transparent); color: var(--ink-green); }
+html[data-theme="dark"] .pg-nav a.on, html[data-theme="night"] .pg-nav a.on { color: var(--brand); }
+.pg-tools { display: flex; align-items: center; gap: 8px; }
+.pg-tools select { padding: 7px 10px; border-radius: 999px; }
+.pg-tools .pg-icon { width: 38px; height: 38px; padding: 0; border-radius: 50%; display: grid; place-items: center; background: var(--card); border: 1px solid var(--line); color: var(--text); }
+.pg-tools .pg-login { background: transparent; border: 1px solid var(--text); color: var(--text); border-radius: 999px; padding: 8px 18px; }
+.pg-tools .pg-join { background: var(--lime); color: #073d32; border-radius: 999px; padding: 9px 18px; box-shadow: 0 8px 20px -10px rgba(38, 155, 69, .7); }
+@media (max-width: 900px) { .pg-nav { display: none; } }
+@media (max-width: 520px) { .pg-login { display: none; } .pg-join { padding: 8px 12px; } }
+.pg-brand { font-weight: 800; font-size: 18px; text-decoration: none; color: var(--text); }
+.pg-main { flex: 1; width: min(880px, 100%); margin: 0 auto; padding: 24px 18px 60px; }
+.pg-main h1 { font-size: clamp(24px, 4vw, 34px); margin: 0 0 6px; }
+.pg-foot { text-align: center; padding: 16px; color: var(--muted); border-top: 1px solid var(--line); font-size: 13px; }
+.muted { color: var(--muted); } .small { font-size: 13px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px; margin: 16px 0; box-shadow: var(--shadow); }
+.ok { color: var(--green); } .bad { color: var(--red); }
+.form { display: grid; gap: 12px; } .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 600px) { .grid2 { grid-template-columns: 1fr; } }
+label { display: flex; flex-direction: column; gap: 5px; font-weight: 600; font-size: 14px; }
+label.chk { flex-direction: row; align-items: center; font-weight: 500; }
+input, select, textarea { font: inherit; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--card2); color: var(--text); }
+input.invalid, textarea.invalid, select.invalid { border-color: var(--red); }
+button, .btn { font: inherit; font-weight: 700; border: 0; border-radius: 12px; padding: 11px 18px; cursor: pointer; background: var(--brand); color: #fff; text-decoration: none; display: inline-block; }
+button.ghost { background: transparent; color: var(--text); border: 1px solid var(--line); }
+button:disabled { opacity: .6; cursor: wait; }
+.msg { min-height: 1.4em; } .msg.err { color: var(--red); } .msg.ok { color: var(--green); }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.stats div { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; }
+.stats b { display: block; font-size: 26px; } .stats small { color: var(--muted); }
+table { width: 100%; border-collapse: collapse; font-size: 14px; } th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); } td.num, th.num { text-align: right; }
+.code { font-family: ui-monospace, monospace; font-size: 13px; word-break: break-all; }
+.big-code { font-size: 40px; letter-spacing: .3em; font-weight: 800; color: var(--brand); }
+.bars { display: flex; align-items: flex-end; gap: 4px; height: 140px; } .bars div { flex: 1; background: var(--brand); border-radius: 4px 4px 0 0; min-height: 2px; position: relative; }
+.bars div span { position: absolute; bottom: -20px; left: 0; right: 0; text-align: center; font-size: 10px; color: var(--muted); }
+.slots { display: flex; gap: 10px; flex-wrap: wrap; } .slots label { flex-direction: row; align-items: center; gap: 8px; background: var(--card2); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.ep { border-bottom: 1px solid var(--line); padding: 6px 0; display: flex; gap: 10px; align-items: baseline; font-size: 14px; }
+.m { display: inline-block; min-width: 58px; font-weight: 800; font-size: 12px; padding: 2px 6px; border-radius: 6px; text-align: center; background: var(--card2); }
+.m.GET { color: var(--green); } .m.POST { color: var(--amber); } .m.PATCH { color: #7cc4ff; } .m.DELETE { color: var(--red); }
+details > summary { cursor: pointer; font-weight: 700; padding: 8px 0; }
+html[data-theme="dark"] button:not(.ghost):not(.pg-icon):not(.pg-login), html[data-theme="night"] button:not(.ghost):not(.pg-icon):not(.pg-login) { color: #073d32; }
+body { background: var(--bg) radial-gradient(1200px 500px at 100% -10%, color-mix(in srgb, var(--lime) 18%, transparent), transparent 60%); }
+input:focus, select:focus, textarea:focus { outline: 2px solid color-mix(in srgb, var(--brand) 55%, transparent); outline-offset: 1px; }

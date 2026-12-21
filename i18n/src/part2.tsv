@@ -1,0 +1,350 @@
+Document reviewed	दस्तावेज़ की समीक्षा हुई	Document review ho gaya
+Document type	दस्तावेज़ का प्रकार	Document type
+Document uploaded for review	दस्तावेज़ समीक्षा के लिए अपलोड हुआ	Document review ke liye upload ho gaya
+Documents	दस्तावेज़	Documents
+Documents are uploaded by organisations	दस्तावेज़ संस्थाएँ अपलोड करती हैं	Documents sansthayein upload karti hain
+Donate	दान करें	Donate karein
+Donate {name}	{name} दान करें	{name} donate karein
+donated	दान किया	donated
+Done	हो गया	Ho gaya
+Download backup	बैकअप डाउनलोड करें	Backup download karein
+Downloads a complete copy of the database (all tables). Keep it somewhere safe. Uploaded images and documents are in the server's data folder.	डेटाबेस की पूरी कॉपी (सभी टेबल) डाउनलोड करता है। इसे सुरक्षित जगह रखें। अपलोड किए चित्र और दस्तावेज़ सर्वर के data फ़ोल्डर में हैं।	Database ki poori copy (saari tables) download karta hai. Ise safe jagah rakhein. Upload ki gayi images aur documents server ke data folder me hain.
+DP noise	DP नॉइज़	DP noise
+draft	ड्राफ़्ट	draft
+Draft deleted	ड्राफ़्ट हटाया गया	Draft delete ho gaya
+Draft saved	ड्राफ़्ट सहेजा गया	Draft save ho gaya
+Drift	ड्रिफ़्ट	Drift
+Each bar shows how much a factor moves tomorrow's predicted demand, relative to last week's average. Green pushes demand up, red pushes it down.	हर पट्टी दिखाती है कि कोई कारक कल की अनुमानित माँग को पिछले सप्ताह के औसत की तुलना में कितना बदलता है। हरा माँग बढ़ाता है, लाल घटाता है।	Har bar dikhati hai ki koi factor kal ki predicted demand ko pichhle hafte ke average ke mukable kitna badalta hai. Hara demand badhata hai, laal ghatata hai.
+Each code works once if you lose your phone. They will not be shown again.	फ़ोन खो जाने पर हर कोड एक बार काम करता है। ये दोबारा नहीं दिखाए जाएँगे।	Phone kho jaye to har code ek baar kaam karta hai. Ye dobara nahi dikhaye jayenge.
+Each kitchen's update is clipped and random noise is added before it is averaged, so no single kitchen's data can be read back from the model. More noise = more privacy, slightly less accuracy. Try values in Experiments first.	औसत निकालने से पहले हर किचन के अपडेट को सीमित किया जाता है और उसमें रैंडम नॉइज़ जोड़ा जाता है, ताकि मॉडल से किसी एक किचन का डेटा वापस न पढ़ा जा सके। ज़्यादा नॉइज़ = ज़्यादा गोपनीयता, थोड़ी कम सटीकता। पहले एक्सपेरिमेंट में मान आज़माएँ।	Average karne se pehle har kitchen ka update clip hota hai aur random noise add hota hai, taaki model se kisi ek kitchen ka data wapas na padha ja sake. Zyada noise = zyada privacy, thodi kam accuracy. Pehle Experiments me values try karein.
+edited	संपादित	edited
+Edited by admin	व्यवस्थापक द्वारा संपादित	Admin ne edit kiya
+Email	ईमेल	Email
+Email already registered	ईमेल पहले से पंजीकृत है	Email pehle se registered hai
+Engine	इंजन	Engine
+English	English	English
+Enter approx. meals	लगभग भोजन संख्या डालें	Lagbhag meals daalein
+Enter the 6-digit code the app shows:	ऐप में दिखा 6 अंकों का कोड डालें:	App me dikh raha 6-digit code daalein:
+Enter what you have cooked so far	अब तक जितना पकाया है वह डालें	Ab tak jitna banaya hai wo daalein
+Enter your account email. The administrator will send you a secure link to set a new password.	अपने खाते का ईमेल डालें। नया पासवर्ड सेट करने के लिए व्यवस्थापक आपको एक सुरक्षित लिंक भेजेगा।	Apne account ka email daalein. Naya password set karne ke liye admin aapko ek secure link bhejega.
+Entity	इकाई	Entity
+Error during training	प्रशिक्षण के दौरान त्रुटि	Training ke dauran error
+Errors are measured on each kitchen's most recent 14 days, which the model never saw during training.	त्रुटि हर किचन के सबसे हाल के 14 दिनों पर मापी जाती है, जिन्हें मॉडल ने प्रशिक्षण में कभी नहीं देखा।	Error har kitchen ke latest 14 dinon par measure hota hai, jo model ne training me kabhi nahi dekhe.
+Estimate leftover	बचत का अनुमान लगाएँ	Bacha hua estimate karein
+Event	घटना	Event
+Every other browser and phone will need to log in again.	बाकी सभी ब्राउज़र और फ़ोन को फिर से लॉग इन करना होगा।	Baaki sabhi browser aur phone ko dobara login karna hoga.
+Every phrase has a translation.	हर वाक्यांश का अनुवाद है।	Har phrase ka translation hai.
+Everyone	सभी	Sabhi
+Expected	अनुमानित	Expected
+expected {n}	अनुमानित {n}	expected {n}
+Expected demand	अनुमानित माँग	Expected demand
+Expected demand (80% range shaded)	अनुमानित माँग (80% सीमा छायांकित)	Expected demand (80% range shaded)
+Expected leftover	अनुमानित बचा भोजन	Expected bacha hua
+expected surplus	अनुमानित अतिरिक्त भोजन	expected surplus
+Experiments lab	प्रयोग लैब	Experiments lab
+expired	समाप्त	expire
+Expired without pickup	बिना पिकअप समाप्त	Bina pickup expire
+Expires	समाप्ति	Expire
+expires {when}	{when} को समाप्त	{when} ko expire
+Expires at	समाप्ति समय	Expire time
+expiring	समाप्त होने वाला	expire hone wala
+Explainability	व्याख्या	Explainability
+FAQ	सामान्य प्रश्न	FAQ
+FAQ not found	प्रश्न नहीं मिला	FAQ nahi mila
+Favicon & app icons	फ़ेविकॉन और ऐप आइकन	Favicon aur app icons
+federated	फ़ेडरेटेड	federated
+Federated	फ़ेडरेटेड	Federated
+Federated learning	फ़ेडरेटेड लर्निंग	Federated learning
+Federated learning & privacy	फ़ेडरेटेड लर्निंग और गोपनीयता	Federated learning aur privacy
+Federated learning: every provider trains on its own data and only model weights are averaged (FedAvg). Centralized training pools all rows — use it as the comparison baseline.	फ़ेडरेटेड लर्निंग: हर प्रदाता अपने डेटा पर प्रशिक्षण करता है और केवल मॉडल वेट का औसत लिया जाता है (FedAvg)। केंद्रीकृत प्रशिक्षण सारी पंक्तियाँ इकट्ठा करता है — इसे तुलना के आधार की तरह उपयोग करें।	Federated learning: har provider apne data par train karta hai aur sirf model weights ka average hota hai (FedAvg). Centralized training saari rows ikattha karta hai — ise comparison baseline ki tarah use karein.
+Federated rounds	फ़ेडरेटेड राउंड	Federated rounds
+Federated rounds — validation error falls as clients' updates are averaged	फ़ेडरेटेड राउंड — क्लाइंट अपडेट का औसत लेने पर वैलिडेशन त्रुटि घटती है	Federated rounds — clients ke updates average hone par validation error ghatta hai
+Federated vs centralized	फ़ेडरेटेड बनाम केंद्रीकृत	Federated vs centralized
+Festivals, exams, holidays, college fests — days when demand changes. Upcoming days are used by the forecast; past days teach the model. National holidays added by the admin apply to everyone.	त्योहार, परीक्षा, छुट्टियाँ, कॉलेज फ़ेस्ट — वे दिन जब माँग बदलती है। आने वाले दिन पूर्वानुमान में उपयोग होते हैं; बीते दिन मॉडल को सिखाते हैं। व्यवस्थापक द्वारा जोड़ी राष्ट्रीय छुट्टियाँ सब पर लागू होती हैं।	Tyohaar, exams, chhuttiyan, college fests — wo din jab demand badalti hai. Aane wale din forecast me use hote hain; beete din model ko sikhate hain. Admin ki add ki hui national holidays sab par laagu hoti hain.
+File	फ़ाइल	File
+File data is missing or invalid	फ़ाइल डेटा गायब या अमान्य है	File data missing ya invalid hai
+File is empty	फ़ाइल खाली है	File khaali hai
+File is larger than 3 MB	फ़ाइल 3 MB से बड़ी है	File 3 MB se badi hai
+File missing on disk	डिस्क पर फ़ाइल नहीं है	Disk par file nahi hai
+File not found	फ़ाइल नहीं मिली	File nahi mili
+Fill at least one row.	कम से कम एक पंक्ति भरें।	Kam se kam ek row bharein.
+Fill rate (listings delivered)	पूर्ति दर (पहुँचाई गई लिस्टिंग)	Fill rate (deliver hui listings)
+first model trained {d}	पहला मॉडल {d} को प्रशिक्षित	pehla model {d} ko train hua
+First month on WasteLess AI	WasteLess AI पर पहला महीना	WasteLess AI par pehla mahina
+Fixed	ठीक किया	Fixed
+Fixed national holidays added	तय राष्ट्रीय छुट्टियाँ जोड़ी गईं	Fixed national holidays add ho gayi
+followed	पालन किया	followed
+Followed	पालन किया	Follow kiya
+Food prepared · 30 days	बनाया गया भोजन · 30 दिन	Banaya gaya khana · 30 din
+Food provider	भोजन प्रदाता	Food provider
+Food Provider Panel	भोजन प्रदाता पैनल	Food Provider Panel
+Food providers	भोजन प्रदाता	Food providers
+Food providers card	भोजन प्रदाता कार्ड	Food providers card
+Food quality, packing, ready on time…	भोजन की गुणवत्ता, पैकिंग, समय पर तैयार…	Khane ki quality, packing, time par ready…
+Food received from	भोजन मिला	Khana kahan se mila
+food refused	भोजन अस्वीकार	food refused
+Food refused — provider and admin informed	भोजन अस्वीकार — प्रदाता और व्यवस्थापक को सूचित किया गया	Food refuse kiya — provider aur admin ko bata diya
+food safety	खाद्य सुरक्षा	food safety
+Food safety	खाद्य सुरक्षा	Food safety
+Food safety check	खाद्य सुरक्षा जाँच	Food safety check
+Food safety checks passed	पास हुई खाद्य सुरक्षा जाँचें	Pass hue food safety checks
+Food safety issues, no-shows, late pickups or anything else. The administrator will review it.	खाद्य सुरक्षा समस्या, न आना, देर से पिकअप या कुछ भी। व्यवस्थापक इसकी समीक्षा करेगा।	Food safety issue, no-show, late pickup ya kuch bhi. Admin ise review karega.
+Food safety page	खाद्य सुरक्षा पेज	Food safety page
+Food safety: {x1} refused food from a provider.	खाद्य सुरक्षा: {x1} ने एक प्रदाता का भोजन अस्वीकार किया।	Food safety: {x1} ne ek provider ka khana refuse kiya.
+Food vendor	फ़ूड वेंडर	Food vendor
+Food wasted across the network	पूरे नेटवर्क में बर्बाद भोजन	Poore network me barbaad khana
+Footer	फ़ुटर	Footer
+For organisations	संस्थाओं के लिए	Sansthaon ke liye
+For Organisations	संस्थाओं के लिए	Sansthaon ke liye
+For organisations panel	संस्थाओं के लिए पैनल	Sansthaon ke liye panel
+Forecast	पूर्वानुमान	Forecast
+Forecast error is {x1}% above the training error. Consider retraining the model.	पूर्वानुमान त्रुटि प्रशिक्षण त्रुटि से {x1}% अधिक है। मॉडल को दोबारा प्रशिक्षित करने पर विचार करें।	Forecast error training error se {x1}% zyada hai. Model ko dobara train karne par sochiye.
+Forecast vs actual	पूर्वानुमान बनाम वास्तविक	Forecast vs actual
+Forecasts appear here as soon as partner kitchens start logging their daily food data.	जैसे ही पार्टनर किचन रोज़ का भोजन डेटा दर्ज करना शुरू करेंगे, पूर्वानुमान यहाँ दिखेंगे।	Jaise hi partner kitchens roz ka food data log karna shuru karenge, forecasts yahan dikhenge.
+Forecasts appear once the model is trained and items have two weeks of logs.	मॉडल प्रशिक्षित होने और आइटम के दो सप्ताह के लॉग होने पर पूर्वानुमान दिखते हैं।	Model train hone aur items ke do hafte ke logs hone par forecasts dikhte hain.
+Forgot password?	पासवर्ड भूल गए?	Password bhool gaye?
+Frequently asked questions	अक्सर पूछे जाने वाले प्रश्न	Aksar poochhe jaane wale sawaal
+Friday	शुक्रवार	Shukravaar
+From	से	Se
+From → against	से → विरुद्ध	Kisne → kiske khilaaf
+From inventory	इन्वेंटरी से	Inventory se
+Getting location…	स्थान पता किया जा रहा है…	Location le rahe hain…
+Goes to the notification bell of every active user in the audience. For a banner on the website, use Website content → Announcement bar.	चुने गए सभी सक्रिय उपयोगकर्ताओं की सूचना घंटी में जाता है। वेबसाइट पर बैनर के लिए वेबसाइट सामग्री → घोषणा पट्टी उपयोग करें।	Chune gaye sabhi active users ki notification bell me jaata hai. Website par banner ke liye Website content → Announcement bar use karein.
+Good afternoon	नमस्कार (दोपहर)	Good afternoon
+Good evening	शुभ संध्या	Good evening
+Good morning	सुप्रभात	Good morning
+Gradient boosting	ग्रेडिएंट बूस्टिंग	Gradient boosting
+Group	समूह	Group
+Group line	समूह पंक्ति	Group line
+has donated surplus food that reached people through verified partners	ने अतिरिक्त भोजन दान किया जो सत्यापित पार्टनरों के ज़रिए लोगों तक पहुँचा	ne surplus khana donate kiya jo verified partners ke zariye logon tak pahuncha
+Headline line 1	शीर्षक पंक्ति 1	Headline line 1
+Headline line 2	शीर्षक पंक्ति 2	Headline line 2
+Hero section	हीरो सेक्शन	Hero section
+high	उच्च	high
+High contrast	उच्च कंट्रास्ट	High contrast
+higher removes more	अधिक मान ज़्यादा हटाता है	zyada value zyada hatati hai
+Highlighted line	हाइलाइट पंक्ति	Highlighted line
+Hinglish	हिंग्लिश	Hinglish
+Holiday calendar	छुट्टी कैलेंडर	Holiday calendar
+Holiday saved	छुट्टी सहेजी गई	Holiday save ho gayi
+Holidays in calendar	कैलेंडर में छुट्टियाँ	Calendar me holidays
+Hospital attendants	अस्पताल परिचारक	Hospital attendants
+Hot / cold as needed	ज़रूरत के अनुसार गरम / ठंडा	Zaroorat ke hisaab se garam / thanda
+Hotel	होटल	Hotel
+How it works	यह कैसे काम करता है	Ye kaise kaam karta hai
+How It Works	कैसे काम करता है	Kaise kaam karta hai
+How it works panel	"कैसे काम करता है" पैनल	How it works panel
+How many meals reached people?	कितने भोजन लोगों तक पहुँचे?	Kitne meals logon tak pahunche?
+How much will be left today?	आज कितना बचेगा?	Aaj kitna bachega?
+How the live forecasts compared with what was actually sold, after the day happened.	दिन बीतने के बाद लाइव पूर्वानुमान की वास्तविक बिक्री से तुलना।	Din beetne ke baad live forecasts ka asli bikri se comparison.
+I agree to the	मैं सहमत हूँ	Main sehmat hoon
+If this email is registered, the administrator will send you a reset link.	अगर यह ईमेल पंजीकृत है, तो व्यवस्थापक आपको रीसेट लिंक भेजेगा।	Agar ye email registered hai to admin aapko reset link bhejega.
+Image	चित्र	Image
+Image deleted	चित्र हटाया गया	Image delete ho gayi
+Image uploaded	चित्र अपलोड हुआ	Image upload ho gayi
+Images must be bundled assets or uploaded files	चित्र शामिल एसेट या अपलोड की गई फ़ाइल होने चाहिए	Images bundled assets ya upload ki hui files honi chahiye
+Impact	प्रभाव	Impact
+Impact & certificate	प्रभाव और प्रमाणपत्र	Impact aur certificate
+Impact certificate	प्रभाव प्रमाणपत्र	Impact certificate
+Impact data is unavailable right now.	प्रभाव डेटा अभी उपलब्ध नहीं है।	Impact data abhi available nahi hai.
+Impact panel	प्रभाव पैनल	Impact panel
+Import	आयात करें	Import karein
+Import a list	सूची आयात करें	List import karein
+Improved	बेहतर किया	Improved
+in {r} completed rescues with {p} partner organisation(s)	{p} पार्टनर संस्थाओं के साथ {r} पूरे बचाव में	{p} partner sansthaon ke saath {r} poore rescues me
+In Hindi	हिन्दी में	Hindi me
+In Hinglish	हिंग्लिश में	Hinglish me
+in stock	स्टॉक में	stock me
+inactive	निष्क्रिय	inactive
+Incorrect email or password	ईमेल या पासवर्ड गलत है	Email ya password galat hai
+Ingredient	सामग्री	Ingredient
+Ingredients to arrange	जुटाने वाली सामग्री	Arrange karne wale ingredients
+Insights	विश्लेषण	Insights
+Intro	परिचय	Intro
+Invalid image	अमान्य चित्र	Invalid image
+Invalid JSON body	अमान्य JSON डेटा	Invalid JSON body
+inventory	इन्वेंटरी	inventory
+Inventory & expiry	इन्वेंटरी और समाप्ति	Inventory aur expiry
+Investigate	जाँच करें	Jaanch karein
+investigating	जाँच जारी	jaanch chal rahi
+IP	IP	IP
+Issued {date} · figures confirmed at delivery	{date} को जारी · आँकड़े डिलीवरी पर पुष्ट	{date} ko jaari · figures delivery par confirm
+Item	आइटम	Item
+Item added	आइटम जोड़ा गया	Item add ho gaya
+Item not found	आइटम नहीं मिला	Item nahi mila
+Items	आइटम	Items
+Items CSV	आइटम CSV	Items CSV
+Join the Network	नेटवर्क से जुड़ें	Network se judein
+Join the WasteLess network	WasteLess नेटवर्क से जुड़ें	WasteLess network se judein
+Joined	जुड़े	Jude
+Keep at least one active slide	कम से कम एक सक्रिय स्लाइड रखें	Kam se kam ek active slide rakhein
+Kitchen	किचन	Kitchen
+Kitchen data never leaves the kitchen	किचन का डेटा किचन से बाहर नहीं जाता	Kitchen ka data kitchen se bahar nahi jaata
+Kitchen participation	किचन की भागीदारी	Kitchen participation
+Kitchens choose this in their own Profile & settings. Kitchens that opt out are not used for training but still receive forecasts.	किचन इसे अपनी प्रोफ़ाइल और सेटिंग में चुनते हैं। जो किचन बाहर रहते हैं उनका प्रशिक्षण में उपयोग नहीं होता, फिर भी उन्हें पूर्वानुमान मिलते हैं।	Kitchens ise apni Profile aur settings me chunte hain. Jo kitchens opt out karte hain unka training me use nahi hota, phir bhi unhe forecasts milte hain.
+Language	भाषा	Language
+Language and theme are saved to your account and follow you on every device. You can also change them from the top bar.	भाषा और थीम आपके खाते में सहेजी जाती हैं और हर डिवाइस पर साथ रहती हैं। इन्हें ऊपर की पट्टी से भी बदल सकते हैं।	Language aur theme aapke account me save hoti hain aur har device par saath rehti hain. Inhe upar ki bar se bhi badal sakte hain.
+Languages	भाषाएँ	Languages
+last 14 days	पिछले 14 दिन	pichhle 14 din
+last 30 days	पिछले 30 दिन	pichhle 30 din
+Last 30 days	पिछले 30 दिन	Pichhle 30 din
+last 300 actions	पिछली 300 कार्रवाइयाँ	pichhle 300 actions
+Last active	आख़िरी बार सक्रिय	Last active
+Last backup:	आख़िरी बैकअप:	Last backup:
+Last login	आख़िरी लॉग इन	Last login
+late	देर	late
+Late pickup / delivery	देर से पिकअप / डिलीवरी	Late pickup / delivery
+latest 50	नवीनतम 50	latest 50
+Latitude	अक्षांश	Latitude
+Learning rate	लर्निंग रेट	Learning rate
+Leave a box empty to use the built-in translation. Changes apply immediately.	अंतर्निहित अनुवाद उपयोग करने के लिए बॉक्स खाली छोड़ें। बदलाव तुरंत लागू होते हैं।	Built-in translation use karne ke liye box khaali chhodein. Changes turant laagu hote hain.
+Leave a row empty to skip it. Re-saving the same date updates the entry. "Ran out" helps the AI learn the real demand.	पंक्ति छोड़ने के लिए उसे खाली रखें। उसी तारीख को दोबारा सहेजने पर एंट्री अपडेट होती है। "खत्म हो गया" से AI असली माँग सीखता है।	Row skip karne ke liye khaali chhodein. Same date dobara save karne par entry update hoti hai. "Ran out" se AI asli demand seekhta hai.
+less waste when following the AI	AI का पालन करने पर कम बर्बादी	AI follow karne par kam waste
+Light	लाइट	Light
+Line 1	पंक्ति 1	Line 1
+Line 2	पंक्ति 2	Line 2
+Linear model · centralized	लीनियर मॉडल · केंद्रीकृत	Linear model · centralized
+Linear model · federated (FedAvg)	लीनियर मॉडल · फ़ेडरेटेड (FedAvg)	Linear model · federated (FedAvg)
+link issued	लिंक जारी	link jaari
+List expected surplus	अनुमानित अतिरिक्त भोजन सूचीबद्ध करें	Expected surplus list karein
+List now	अभी सूचीबद्ध करें	Abhi list karein
+List surplus	अतिरिक्त भोजन सूचीबद्ध करें	Surplus list karein
+List surplus food	अतिरिक्त भोजन सूचीबद्ध करें	Surplus khana list karein
+Listed as surplus — nearby partners notified	अतिरिक्त भोजन के रूप में सूचीबद्ध — पास के पार्टनरों को सूचित किया	Surplus list ho gaya — paas ke partners ko bata diya
+Listed early from the same-day surplus estimate	उसी दिन के बचत अनुमान से पहले ही सूचीबद्ध	Same-day surplus estimate se pehle hi list kiya
+Listing	लिस्टिंग	Listing
+Listing "{x1}" expires soon and has no pickup yet.	लिस्टिंग "{x1}" जल्द समाप्त होगी और अभी तक कोई पिकअप नहीं है।	Listing "{x1}" jaldi expire hogi aur abhi tak koi pickup nahi hai.
+listing cancelled	लिस्टिंग रद्द	listing cancel
+Listing cancelled	लिस्टिंग रद्द की गई	Listing cancel ho gayi
+Listing not found	लिस्टिंग नहीं मिली	Listing nahi mili
+Listing published — {n} nearby partner(s) notified	लिस्टिंग प्रकाशित — पास के {n} पार्टनरों को सूचित किया	Listing publish ho gayi — paas ke {n} partners ko bataya
+Listing published — nearby partners notified	लिस्टिंग प्रकाशित — पास के पार्टनरों को सूचित किया	Listing publish ho gayi — paas ke partners ko bataya
+Listings	लिस्टिंग	Listings
+Listings & pickups	लिस्टिंग और पिकअप	Listings aur pickups
+Listings created	बनाई गई लिस्टिंग	Banayi gayi listings
+litres	लीटर	litre
+Live	लाइव	Live
+Live connections	लाइव कनेक्शन	Live connections
+Live error (MAE per item-day)	लाइव त्रुटि (प्रति आइटम-दिन MAE)	Live error (MAE per item-din)
+Live map	लाइव नक्शा	Live map
+Loading live impact…	लाइव प्रभाव लोड हो रहा है…	Live impact load ho raha hai…
+Loading release notes…	रिलीज़ नोट्स लोड हो रहे हैं…	Release notes load ho rahe hain…
+Loading stories…	कहानियाँ लोड हो रही हैं…	Stories load ho rahi hain…
+Loading…	लोड हो रहा है…	Load ho raha hai…
+Local epochs	लोकल एपॉक	Local epochs
+Local epochs per round	प्रति राउंड लोकल एपॉक	Har round me local epochs
+Location	स्थान	Location
+Location can be shared only during an active pickup	स्थान केवल सक्रिय पिकअप के दौरान साझा किया जा सकता है	Location sirf active pickup ke dauran share ho sakti hai
+Location helps match surplus with nearby partners.	स्थान से अतिरिक्त भोजन का पास के पार्टनरों से मिलान होता है।	Location se surplus ka paas ke partners se match hota hai.
+Location is not available in this browser	इस ब्राउज़र में स्थान उपलब्ध नहीं है	Is browser me location available nahi hai
+Location is not available in this browser.	इस ब्राउज़र में स्थान उपलब्ध नहीं है।	Is browser me location available nahi hai.
+Location is not available on this device	इस डिवाइस पर स्थान उपलब्ध नहीं है	Is device par location available nahi hai
+Location permission was denied	स्थान की अनुमति नहीं दी गई	Location ki permission nahi di gayi
+Location saved ({lat}, {lng})	स्थान सहेजा गया ({lat}, {lng})	Location save ho gayi ({lat}, {lng})
+location shared	स्थान साझा किया	location share ki
+locked	लॉक	locked
+Locked accounts	लॉक खाते	Locked accounts
+Locked until	तब तक लॉक	Kab tak lock
+Log out	लॉग आउट	Log out
+Login	लॉग इन	Login
+Logo	लोगो	Logo
+Logo & branding	लोगो और ब्रांडिंग	Logo aur branding
+Logo for dark themes (optional)	डार्क थीम के लिए लोगो (वैकल्पिक)	Dark themes ke liye logo (optional)
+Logo uploaded	लोगो अपलोड हुआ	Logo upload ho gaya
+Logo uploaded — background removed	लोगो अपलोड हुआ — बैकग्राउंड हटाया गया	Logo upload ho gaya — background hata diya
+Logs cannot be in the future	लॉग भविष्य की तारीख के नहीं हो सकते	Logs future ke nahi ho sakte
+Longitude	देशांतर	Longitude
+Looks, smells fine	देखने, सूँघने में ठीक	Dikhne, soonghne me theek
+low	कम	low
+Lunch	दोपहर का खाना	Lunch
+Lunch thali – 30 packed meals	लंच थाली – 30 पैक भोजन	Lunch thali – 30 packed meals
+Machine-learning settings (rounds, privacy noise, auto-retraining) are in ML & Analytics → Privacy & automation.	मशीन-लर्निंग सेटिंग (राउंड, प्राइवेसी नॉइज़, स्वतः पुनःप्रशिक्षण) ML और विश्लेषण → गोपनीयता और स्वचालन में हैं।	Machine-learning settings (rounds, privacy noise, auto-retraining) ML aur Analytics → Privacy aur automation me hain.
+MAE	MAE	MAE
+MAE (units)	MAE (यूनिट)	MAE (units)
+main	मुख्य व्यंजन	main
+Main button	मुख्य बटन	Main button
+Main menu	मुख्य मेन्यू	Main menu
+Maintenance mode	रखरखाव मोड	Maintenance mode
+manager	प्रबंधक	manager
+Map library could not load (internet needed)	नक्शा लोड नहीं हो सका (इंटरनेट चाहिए)	Map load nahi ho saka (internet chahiye)
+Map unavailable	नक्शा उपलब्ध नहीं	Map available nahi
+MAPE	MAPE	MAPE
+Mark delivered	पहुँचाया चिह्नित करें	Delivered mark karein
+Mark read	पढ़ा चिह्नित करें	Read mark karein
+Mark the pickup first, then the delivery	पहले पिकअप चिह्नित करें, फिर डिलीवरी	Pehle pickup mark karein, phir delivery
+Marked as picked up	उठाया गया चिह्नित	Picked up mark ho gaya
+Match	मिलान	Match
+match {n}/100	मिलान {n}/100	match {n}/100
+Max temperature and rain	अधिकतम तापमान और बारिश	Max temperature aur baarish
+Meal	भोजन समय	Meal
+meals	भोजन	meals
+Meals	भोजन	Meals
+Meals by month	महीने के अनुसार भोजन	Mahine ke hisaab se meals
+meals delivered	भोजन पहुँचाए गए	meals deliver hue
+Meals delivered	पहुँचाए गए भोजन	Deliver hue meals
+Meals delivered looks much higher than the listing	पहुँचाए गए भोजन लिस्टिंग से बहुत ज़्यादा लग रहे हैं	Deliver hue meals listing se bahut zyada lag rahe hain
+Meals donated	दान किए भोजन	Donate kiye meals
+Meals donated / received	दान / प्राप्त भोजन	Donate / mile meals
+meals expected	भोजन अनुमानित	meals expected
+Meals received	प्राप्त भोजन	Mile meals
+Meals received & delivered	प्राप्त और पहुँचाए भोजन	Mile aur deliver kiye meals
+Meals you can receive per day	आप प्रतिदिन कितने भोजन ले सकते हैं	Aap roz kitne meals le sakte hain
+Mean absolute error	औसत निरपेक्ष त्रुटि	Mean absolute error
+Media library	मीडिया लाइब्रेरी	Media library
+medium	मध्यम	medium
+memory {n} MB	मेमोरी {n} MB	memory {n} MB
+Menu item (optional)	मेन्यू आइटम (वैकल्पिक)	Menu item (optional)
+Menu items	मेन्यू आइटम	Menu items
+Message	संदेश	Message
+Message not found	संदेश नहीं मिला	Message nahi mila
+Messages	संदेश	Messages
+Metric	माप	Metric
+Missing	अनुपलब्ध	Missing
+Missing days	छूटे दिन	Chhoote din
+Missing days and unusual values make forecasts worse. Outliers are days where sales are more than 3 standard deviations from that item's average.	छूटे दिन और असामान्य मान पूर्वानुमान बिगाड़ते हैं। आउटलायर वे दिन हैं जब बिक्री उस आइटम के औसत से 3 मानक विचलन से ज़्यादा दूर हो।	Chhoote din aur unusual values forecast kharab karte hain. Outliers wo din hain jab bikri us item ke average se 3 standard deviation se zyada door ho.
+Missing only	केवल अनुपलब्ध	Sirf missing
+ML & Analytics	ML और विश्लेषण	ML aur Analytics
+Mode	मोड	Mode
+Model	मॉडल	Model
+model {v}	मॉडल {v}	model {v}
+Model {v} trained — MAE {m}	मॉडल {v} प्रशिक्षित — MAE {m}	Model {v} train hua — MAE {m}
+Model {x1} was retrained automatically (MAE {x2}).	मॉडल {x1} स्वतः दोबारा प्रशिक्षित हुआ (MAE {x2})।	Model {x1} automatically dobara train hua (MAE {x2}).
+Model activated and forecasts refreshed	मॉडल सक्रिय हुआ और पूर्वानुमान ताज़ा हुए	Model active ho gaya aur forecasts refresh ho gaye
+model drift	मॉडल ड्रिफ़्ट	model drift
+Model drift: live error is {n}% above the training error. Retrain the model in Models & training.	मॉडल ड्रिफ़्ट: लाइव त्रुटि प्रशिक्षण त्रुटि से {n}% अधिक है। "मॉडल और प्रशिक्षण" में मॉडल दोबारा प्रशिक्षित करें।	Model drift: live error training error se {n}% zyada hai. Models aur training me model dobara train karein.
+Models & training	मॉडल और प्रशिक्षण	Models aur training
+moderator	मॉडरेटर	moderator
+Moderator	मॉडरेटर	Moderator
+Moderator — stories, messages, complaints, announcements	मॉडरेटर — कहानियाँ, संदेश, शिकायतें, घोषणाएँ	Moderator — stories, messages, complaints, announcements
+Monday	सोमवार	Somvaar
+more waste when following the AI — check the model	AI का पालन करने पर ज़्यादा बर्बादी — मॉडल जाँचें	AI follow karne par zyada waste — model check karein
+most waste first	सबसे ज़्यादा बर्बादी पहले	sabse zyada waste pehle
+Move down	नीचे करें	Neeche karein
+Move up	ऊपर करें	Upar karein
+My complaints	मेरी शिकायतें	Meri complaints
+My pickups	मेरे पिकअप	Mere pickups
+Name	नाम	Naam
+Name, colour and theme	नाम, रंग और थीम	Naam, rang aur theme
+National and regional holidays apply to every kitchen's forecast. Festival dates (Diwali, Holi, Eid…) change every year — add them here for the coming year.	राष्ट्रीय और क्षेत्रीय छुट्टियाँ हर किचन के पूर्वानुमान पर लागू होती हैं। त्योहारों की तारीखें (दिवाली, होली, ईद…) हर साल बदलती हैं — आने वाले साल के लिए यहाँ जोड़ें।	National aur regional holidays har kitchen ke forecast par laagu hoti hain. Tyohaaron ki dates (Diwali, Holi, Eid…) har saal badalti hain — aane wale saal ke liye yahan add karein.
+Nearby surplus	पास का अतिरिक्त भोजन	Paas ka surplus
+Nearby verified partners are notified instantly; more partners are told if nobody responds	पास के सत्यापित पार्टनरों को तुरंत सूचना मिलती है; कोई जवाब न दे तो और पार्टनरों को बताया जाता है	Paas ke verified partners ko turant notification milti hai; koi jawab na de to aur partners ko bataya jaata hai
+needs {n} more days	{n} और दिन चाहिए	{n} aur din chahiye
+needs days of both kinds	दोनों तरह के दिन चाहिए	dono tarah ke din chahiye
+Network total: forecast vs actual	नेटवर्क कुल: पूर्वानुमान बनाम वास्तविक	Network total: forecast vs actual
+Network waste rate · 30 days	नेटवर्क बर्बादी दर · 30 दिन	Network waste rate · 30 din
+Network-wide · {day}	पूरा नेटवर्क · {day}	Poora network · {day}
+Network-wide · next day	पूरा नेटवर्क · अगला दिन	Poora network · agla din
+never	कभी नहीं	kabhi nahi
+new	नया	naya
+New	नया	Naya
+New {x1} complaint from {x2}.	{x2} से नई {x1} शिकायत।	{x2} se nayi {x1} complaint.
+New {x1} registration: {x2} ({x3})	नया {x1} पंजीकरण: {x2} ({x3})	Naya {x1} registration: {x2} ({x3})
+New contact message from {x1}	{x1} से नया संपर्क संदेश	{x1} se naya contact message
+new listing	नई लिस्टिंग	nayi listing
+New password	नया पासवर्ड	Naya password
+new request	नया अनुरोध	naya request
+New surplus near you: {x1} ({x2} meals) from {x3}	आपके पास नया अतिरिक्त भोजन: {x3} से {x1} ({x2} भोजन)	Aapke paas naya surplus: {x3} se {x1} ({x2} meals)
+ngo	NGO	ngo
+NGO	NGO	NGO
+NGO / partner	NGO / पार्टनर	NGO / partner
+NGO / Partner Panel	NGO / पार्टनर पैनल	NGO / Partner Panel

@@ -1,0 +1,461 @@
+# WAI v1.18: page layouts (provider, partner, admin) — batch 1
+{a} special days and {b} other days in your logs	आपके लॉग में {a} खास दिन और {b} दूसरे दिन	Aapke logs me {a} special days aur {b} doosre din
+{item}: high waste risk on some days	{item}: कुछ दिनों में बर्बादी का जोखिम ज़्यादा	{item}: kuch dino me waste ka risk zyada
+{item}: prepare about {n} tomorrow	{item}: कल लगभग {n} बनाएँ	{item}: kal lagbhag {n} banayein
+{item}: special day on {d}	{item}: {d} को खास दिन	{item}: {d} ko special day
+{n} approved	{n} मंज़ूर	{n} approved
+{n} in total	कुल {n}	Kul {n}
+{n} item(s) need more days of logs	{n} आइटम के लिए और दिनों का लॉग चाहिए	{n} item(s) ke liye aur dino ka log chahiye
+{n} items added	{n} आइटम जोड़े गए	{n} items jode gaye
+{n} items, from the forecast	{n} आइटम, पूर्वानुमान से	{n} items, forecast se
+{n} logged today	आज {n} दर्ज	Aaj {n} log hue
+{n} need food	{n} में खाना चाहिए	{n} me khana chahiye
+{n} with a login	{n} का लॉगिन है	{n} ka login hai
+14 days	14 दिन	14 din
+14+ days of logs	14+ दिन का लॉग	14+ din ka log
+about {n} extra	लगभग {n} ज़्यादा	lagbhag {n} zyada
+about {n} short	लगभग {n} कम	lagbhag {n} kam
+Account & security	खाता और सुरक्षा	Account aur security
+Active items	सक्रिय आइटम	Active items
+Add / edit recipe	रेसिपी जोड़ें / बदलें	Recipe jodein / badlein
+Add first menu item	पहला मेन्यू आइटम जोड़ें	Pehla menu item jodein
+Add first recipe	पहली रेसिपी जोड़ें	Pehli recipe jodein
+Add ingredient quantities per portion to calculate your shopping and preparation needs.	खरीदारी और तैयारी का हिसाब लगाने के लिए प्रति हिस्सा सामग्री की मात्रा जोड़ें।	Shopping aur taiyari ka hisaab lagane ke liye per portion ingredient quantity jodein.
+Add menu item	मेन्यू आइटम जोड़ें	Menu item jodein
+Add menu items	मेन्यू आइटम जोड़ें	Menu items jodein
+Add menu items and daily food logs so WasteLess AI can learn your kitchen's demand. No forecast is shown until there is enough real data.	मेन्यू आइटम और रोज़ का फ़ूड लॉग जोड़ें ताकि WasteLess AI आपकी रसोई की माँग सीख सके। पर्याप्त असली डेटा होने तक कोई पूर्वानुमान नहीं दिखेगा।	Menu items aur roz ka food log jodein taaki WasteLess AI aapki kitchen ki demand seekh sake. Kaafi asli data hone tak koi forecast nahi dikhega.
+Add menu items and record daily food data to generate your kitchen preparation plan.	रसोई की तैयारी योजना बनाने के लिए मेन्यू आइटम जोड़ें और रोज़ का डेटा दर्ज करें।	Kitchen ka prep plan banane ke liye menu items jodein aur roz ka data record karein.
+Add recipes for {n} item(s)	{n} आइटम की रेसिपी जोड़ें	{n} item(s) ki recipe jodein
+Add technical details: the page I came from ({p}), browser and app version	तकनीकी जानकारी जोड़ें: पिछला पेज ({p}), ब्राउज़र और ऐप वर्ज़न	Technical details jodein: pichla page ({p}), browser aur app version
+Add your first menu item. No sample menu is added for you.	अपना पहला मेन्यू आइटम जोड़ें। कोई नमूना मेन्यू अपने-आप नहीं जोड़ा जाता।	Apna pehla menu item jodein. Koi sample menu apne aap nahi joda jata.
+AI & forecast	AI और पूर्वानुमान	AI aur forecast
+AI demand insight	AI माँग जानकारी	AI demand insight
+AI morning briefing · {d}	AI सुबह की जानकारी · {d}	AI morning briefing · {d}
+AI recommendation	AI सुझाव	AI recommendation
+AI recommendations	AI सुझाव	AI recommendations
+AI recommended	AI का सुझाव	AI ka sujhav
+All badges earned	सभी बैज मिल चुके	Saare badges mil chuke
+All ingredients for this plan are in stock.	इस योजना की सारी सामग्री स्टॉक में है।	Is plan ki saari ingredients stock me hain.
+all items	सभी आइटम	saare items
+All meals	सभी भोजन	Saare meals
+All offers	सभी पेशकश	Saare offers
+All requests	सभी अनुरोध	Saari requests
+All stock	पूरा स्टॉक	Poora stock
+all time	अब तक	ab tak
+an admin will check	एडमिन जाँचेंगे	admin check karenge
+An RSVP is what people said, not who really came. The forecast uses it as one signal.	RSVP वह है जो लोगों ने कहा, असल में कौन आया वह नहीं। पूर्वानुमान इसे एक संकेत की तरह इस्तेमाल करता है।	RSVP wo hai jo logon ne kaha, asal me kaun aaya wo nahi. Forecast ise ek signal ki tarah use karta hai.
+Answer split	जवाब का बँटवारा	Jawab ka split
+answers	जवाब	jawab
+answers for upcoming meals	आने वाले भोजन के जवाब	aane wale meals ke jawab
+Apply filters	फ़िल्टर लगाएँ	Filters lagayein
+Approved	मंज़ूर	Approved
+approved by an admin	एडमिन द्वारा मंज़ूर	admin ne approve kiya
+as written on the receipts	जैसा रसीदों पर लिखा है	jaisa receipts par likha hai
+Assess impact	असर आँकें	Impact assess karein
+Available	उपलब्ध	Available
+Available for pickup	पिकअप के लिए उपलब्ध	Pickup ke liye available
+Avg daily demand	औसत रोज़ की माँग	Avg daily demand
+Badges come from verified deliveries.	बैज सत्यापित डिलीवरी से मिलते हैं।	Badges verified deliveries se milte hain.
+Badges earned	मिले बैज	Mile badges
+batches	बैच	batches
+batches you can use	इस्तेमाल योग्य बैच	use karne layak batches
+being worked on	काम चल रहा है	kaam chal raha hai
+Billing	बिलिंग	Billing
+Billing history	बिलिंग इतिहास	Billing history
+Browser	ब्राउज़र	Browser
+Buy {n} {u} {i}	{n} {u} {i} खरीदें	{n} {u} {i} kharidein
+by all volunteers	सभी स्वयंसेवकों द्वारा	saare volunteers dwara
+Calculated estimate, not a recorded figure	गणना किया गया अनुमान, दर्ज आँकड़ा नहीं	Calculated estimate, record kiya figure nahi
+can carry larger pickups	बड़े पिकअप ले जा सकते हैं	bade pickups le ja sakte hain
+can download a certificate	प्रमाणपत्र डाउनलोड कर सकते हैं	certificate download kar sakte hain
+Can’t find what you are looking for? Send a request to the WasteLess AI team.	जो ढूँढ रहे हैं वह नहीं मिला? WasteLess AI टीम को अनुरोध भेजें।	Jo dhoondh rahe hain wo nahi mila? WasteLess AI team ko request bhejein.
+Categories	श्रेणियाँ	Categories
+Check inventory	इन्वेंटरी देखें	Inventory dekhein
+Check the food is safe and still within its time before you publish.	प्रकाशित करने से पहले जाँचें कि खाना सुरक्षित है और समय के अंदर है।	Publish karne se pehle check karein ki khana safe hai aur time ke andar hai.
+Check the forecast and stock a few days before.	कुछ दिन पहले पूर्वानुमान और स्टॉक देखें।	Kuch din pehle forecast aur stock dekhein.
+checked by the administrator	एडमिन द्वारा जाँचा गया	admin ne check kiya
+Choose a notification	सूचना चुनें	Notification chunein
+Claimed	लिया गया	Claimed
+Claimed by you	आपने लिया	Aapne claim kiya
+Click View on a notification to see it here.	यहाँ देखने के लिए किसी सूचना पर "देखें" दबाएँ।	Yahan dekhne ke liye kisi notification par View dabayein.
+Close & report	बंद करें और रिपोर्ट	Close aur report
+CO₂e avoided	बचा CO₂e	CO₂e bacha
+compared with Inventory	इन्वेंटरी से तुलना	Inventory se tulna
+Configure recipes	रेसिपी सेट करें	Recipes set karein
+confirmed at delivery	डिलीवरी पर पुष्टि	delivery par confirm
+Confirmed by partners	पार्टनर ने पुष्टि की	Partners ne confirm kiya
+confirmed by the administrator	एडमिन ने पुष्टि की	admin ne confirm kiya
+Contact support	सहायता से संपर्क	Support se contact
+contact the admin	एडमिन से संपर्क करें	admin se contact karein
+Coordinates	निर्देशांक	Coordinates
+Create a story	कहानी बनाएँ	Story banayein
+Create listing	लिस्टिंग बनाएँ	Listing banayein
+Create purchase list	खरीद सूची बनाएँ	Purchase list banayein
+Create recipe	रेसिपी बनाएँ	Recipe banayein
+Create surplus listing	बचे खाने की लिस्टिंग बनाएँ	Surplus listing banayein
+Current inventory	मौजूदा इन्वेंटरी	Current inventory
+currently in use	अभी इस्तेमाल में	abhi use me
+day and meal	दिन और भोजन	din aur meal
+Day by day	दिन-ब-दिन	Din-ba-din
+Decline this request?	यह अनुरोध मना करें?	Ye request mana karein?
+Declined / cancelled	मना / रद्द	Declined / cancelled
+Demand change on special days	खास दिनों पर माँग में बदलाव	Special days par demand me badlav
+Demand forecast trend	माँग पूर्वानुमान का रुझान	Demand forecast trend
+different organisations	अलग संस्थाएँ	alag organisations
+Do not include names, phone numbers or photos of people without their permission.	लोगों की अनुमति के बिना नाम, फ़ोन नंबर या फ़ोटो न डालें।	Logon ki permission ke bina naam, phone number ya photo na daalein.
+do not use or donate	इस्तेमाल या दान न करें	use ya donate na karein
+Donated	दान किया	Donated
+Donation history	दान इतिहास	Donation history
+Donation summary	दान सारांश	Donation summary
+Donations & pickup	दान और पिकअप	Donations aur pickup
+Donations are counted only when a pickup is delivered — see Impact & certificate.	दान तभी गिना जाता है जब पिकअप डिलीवर हो — प्रभाव और प्रमाणपत्र देखें।	Donation tabhi gina jata hai jab pickup deliver ho — Impact & certificate dekhein.
+done	पूरा	done
+donor estimate	दाता का अनुमान	donor ka estimate
+Donors	दाता	Donors
+Download CSV	CSV डाउनलोड करें	CSV download karein
+Download forecast	पूर्वानुमान डाउनलोड करें	Forecast download karein
+Download impact report	प्रभाव रिपोर्ट डाउनलोड करें	Impact report download karein
+Download report	रिपोर्ट डाउनलोड करें	Report download karein
+Email and phone alerts are set in Security & preferences.	ईमेल और फ़ोन अलर्ट सुरक्षा और पसंद में सेट होते हैं।	Email aur phone alerts Security & preferences me set hote hain.
+enough for this plan	इस योजना के लिए काफ़ी	is plan ke liye kaafi
+Enough history	पर्याप्त इतिहास	Kaafi history
+entered by you, not verified	आपने भरा, सत्यापित नहीं	aapne bhara, verified nahi
+Expected (total)	अनुमानित (कुल)	Expected (kul)
+Expected demand per item	हर आइटम की अनुमानित माँग	Har item ki expected demand
+expired — do not use or donate	एक्सपायर — इस्तेमाल या दान न करें	expired — use ya donate na karein
+Expired food cannot be donated.	एक्सपायर खाना दान नहीं हो सकता।	Expired khana donate nahi ho sakta.
+Expiring in 30 days	30 दिन में एक्सपायर	30 din me expire
+Expiring soon	जल्द एक्सपायर	Jaldi expire
+Expiry & alerts	एक्सपायरी और अलर्ट	Expiry aur alerts
+Expiry alerts	एक्सपायरी अलर्ट	Expiry alerts
+Expiry must be in the future	एक्सपायरी आगे की तारीख होनी चाहिए	Expiry aage ki date honi chahiye
+Explore AI forecast	AI पूर्वानुमान देखें	AI forecast dekhein
+Export CSV	CSV एक्सपोर्ट	CSV export
+Export inventory	इन्वेंटरी एक्सपोर्ट	Inventory export
+Export menu	मेन्यू एक्सपोर्ट	Menu export
+Export responses (CSV)	जवाब एक्सपोर्ट (CSV)	Jawab export (CSV)
+Files use the dates chosen above and only your own records.	फ़ाइलें ऊपर चुनी तारीखों और सिर्फ़ आपके रिकॉर्ड से बनती हैं।	Files upar chuni dates aur sirf aapke records se banti hain.
+Filters	फ़िल्टर	Filters
+finished	पूरे	finished
+Follow the recommended quantity on those days.	उन दिनों सुझाई मात्रा मानें।	Un dino suggested quantity follow karein.
+follow up with these partners	इन पार्टनर से संपर्क करें	in partners se follow up karein
+Food flow	खाने का बहाव	Food flow
+Food rescued = delivered meals × {k} kg. CO₂e = food × {c} kg per kg. Water = food × {w} litres per kg. The administrator sets these factors. They are estimates, not measurements.	बचाया खाना = डिलीवर भोजन × {k} kg। CO₂e = खाना × {c} kg प्रति kg। पानी = खाना × {w} लीटर प्रति kg। ये गुणांक एडमिन तय करते हैं। ये अनुमान हैं, माप नहीं।	Bachaya khana = delivered meals × {k} kg. CO₂e = khana × {c} kg per kg. Paani = khana × {w} litre per kg. Ye factors admin set karte hain. Ye estimates hain, measurement nahi.
+Food safety tips	खाद्य सुरक्षा सुझाव	Food safety tips
+Food waste by reason	कारण के अनुसार बर्बादी	Kaaran ke hisaab se barbaadi
+for this date	इस तारीख के लिए	is date ke liye
+forecast	पूर्वानुमान	forecast
+Forecast by menu item	मेन्यू आइटम के अनुसार पूर्वानुमान	Menu item ke hisaab se forecast
+Forecast model	पूर्वानुमान मॉडल	Forecast model
+Forecasts are estimates. The shaded band is the range the real demand is expected to fall in 8 times out of 10.	पूर्वानुमान अनुमान हैं। रंगीन पट्टी वह दायरा है जिसमें असली माँग 10 में से 8 बार रहने की उम्मीद है।	Forecast estimates hain. Shaded band wo range hai jisme asli demand 10 me se 8 baar rehne ki ummeed hai.
+from delivered meals	डिलीवर भोजन से	delivered meals se
+# batch 2
+from today's food log	आज के फ़ूड लॉग से	aaj ke food log se
+from your last payment	आपके पिछले भुगतान से	aapke pichhle payment se
+from your recipes	आपकी रेसिपी से	aapki recipes se
+gave you food	ने आपको खाना दिया	ne aapko khana diya
+Generate report	रिपोर्ट बनाएँ	Report banayein
+go and pick up	जाकर लें	jaakar pick up karein
+Great! No upcoming expiry alerts found.	बढ़िया! कोई आने वाला एक्सपायरी अलर्ट नहीं।	Badhiya! Koi aane wala expiry alert nahi.
+High waste-risk items	ज़्यादा बर्बादी जोखिम वाले आइटम	High waste-risk items
+Highest waste items	सबसे ज़्यादा बर्बादी वाले आइटम	Sabse zyada waste wale items
+Highlighted days have a special day. Click a day to fill the date in the form.	रंगीन दिनों में खास दिन है। फ़ॉर्म में तारीख भरने के लिए किसी दिन पर क्लिक करें।	Highlight wale dino me special day hai. Form me date bharne ke liye kisi din par click karein.
+How can we help you today?	आज हम आपकी कैसे मदद करें?	Aaj hum aapki kaise madad karein?
+How the estimates are calculated	अनुमान कैसे निकाले जाते हैं	Estimates kaise nikale jaate hain
+I confirm the food is safe, properly stored and within its safe time.	मैं पुष्टि करता/करती हूँ कि खाना सुरक्षित, ठीक से रखा और सुरक्षित समय के अंदर है।	Main confirm karta/karti hoon ki khana safe, theek se rakha aur safe time ke andar hai.
+Identify issue	समस्या पहचानें	Issue pehchanein
+If you keep today's plan	अगर आज की योजना रखें	Agar aaj ka plan rakhein
+Impact history	प्रभाव इतिहास	Impact history
+Import CSV	CSV इम्पोर्ट	CSV import
+Import past records	पुराने रिकॉर्ड इम्पोर्ट करें	Purane records import karein
+in active items	सक्रिय आइटम में	active items me
+in circulation	इस्तेमाल में घूम रहे	circulation me
+In progress	प्रगति पर	In progress
+In stock	स्टॉक में	Stock me
+in the next 30 days	अगले 30 दिनों में	agle 30 dino me
+Inactive items	निष्क्रिय आइटम	Inactive items
+ingredients	सामग्री	ingredients
+Ingredients in stock	स्टॉक में सामग्री	Stock me ingredients
+Ingredients required	ज़रूरी सामग्री	Zaroori ingredients
+Inventory	इन्वेंटरी	Inventory
+Inventory & expiry alerts	इन्वेंटरी और एक्सपायरी अलर्ट	Inventory aur expiry alerts
+Inventory match	इन्वेंटरी मिलान	Inventory match
+Invite & grow	आमंत्रित करें और बढ़ें	Invite aur grow
+items	आइटम	items
+Items by category	श्रेणी के अनुसार आइटम	Category ke hisaab se items
+Items by meal	भोजन के अनुसार आइटम	Meal ke hisaab se items
+Items logged	दर्ज आइटम	Log kiye items
+Items without a recipe	बिना रेसिपी के आइटम	Bina recipe ke items
+kcal	kcal	kcal
+Keep cooked food hot or chilled	पका खाना गरम या ठंडा रखें	Paka khana garam ya thanda rakhein
+Key takeaway	मुख्य बात	Main baat
+last {n} days	पिछले {n} दिन	pichhle {n} din
+Last donation	आख़िरी दान	Aakhri donation
+Leaderboard	लीडरबोर्ड	Leaderboard
+Link sent	लिंक भेजा	Link bheja
+listed as surplus	बचे खाने में लिस्ट	surplus me list
+Listings shown	दिख रही लिस्टिंग	Dikh rahi listings
+Listings that break this rule are refused.	यह नियम तोड़ने वाली लिस्टिंग नहीं ली जाती।	Ye niyam todne wali listing nahi li jati.
+Location on the map	नक्शे पर स्थान	Map par location
+Log daily food to see this.	यह देखने के लिए रोज़ का खाना दर्ज करें।	Ye dekhne ke liye roz ka khana log karein.
+Log food for the day	दिन का खाना दर्ज करें	Din ka khana log karein
+Log today's food	आज का खाना दर्ज करें	Aaj ka khana log karein
+Low or missing stock	कम या नहीं स्टॉक	Kam ya missing stock
+Low stock	कम स्टॉक	Kam stock
+Mark allergens	एलर्जी वाली चीज़ें चिह्नित करें	Allergens mark karein
+marked as lost	खोया बताया	lost mark kiya
+marked as used	इस्तेमाल बताया	used mark kiya
+Meals available	उपलब्ध भोजन	Available meals
+Meals donated by month	महीने के अनुसार दान भोजन	Mahine ke hisaab se donated meals
+Meals offered near you	आपके पास दिए गए भोजन	Aapke paas offer kiye meals
+Menu & food logs	मेन्यू और फ़ूड लॉग	Menu aur food logs
+Menu performance	मेन्यू प्रदर्शन	Menu performance
+missing	नहीं है	missing
+Model trained by the administrator	एडमिन द्वारा प्रशिक्षित मॉडल	Admin ne model train kiya
+Monthly price	मासिक कीमत	Monthly price
+My badges	मेरे बैज	Mere badges
+ncc	NCC	NCC
+Need more help?	और मदद चाहिए?	Aur madad chahiye?
+Need restock	फिर से खरीदें	Restock chahiye
+Need your action	आपकी कार्रवाई चाहिए	Aapka action chahiye
+Needed {a}, in stock {b}	चाहिए {a}, स्टॉक में {b}	Chahiye {a}, stock me {b}
+needs at least 2 special days in your logs	आपके लॉग में कम से कम 2 खास दिन चाहिए	aapke logs me kam se kam 2 special days chahiye
+needs your action	आपकी कार्रवाई चाहिए	aapka action chahiye
+Never list spoiled or expired food	खराब या एक्सपायर खाना कभी लिस्ट न करें	Kharab ya expired khana kabhi list na karein
+next {n} days	अगले {n} दिन	agle {n} din
+next {n} days · range {a}–{b}	अगले {n} दिन · दायरा {a}–{b}	agle {n} din · range {a}–{b}
+next 14 days	अगले 14 दिन	agle 14 din
+Next 14 days	अगले 14 दिन	Agle 14 din
+Next 7 days	अगले 7 दिन	Agle 7 din
+Next badge	अगला बैज	Agla badge
+Next day	अगला दिन	Agla din
+Next special day	अगला खास दिन	Agla special day
+No badges yet	अभी कोई बैज नहीं	Abhi koi badge nahi
+No changes needed	कोई बदलाव ज़रूरी नहीं	Koi badlav zaroori nahi
+No entries in this period	इस अवधि में कोई एंट्री नहीं	Is period me koi entry nahi
+No food records yet	अभी कोई खाद्य रिकॉर्ड नहीं	Abhi koi food record nahi
+No forecast available	कोई पूर्वानुमान उपलब्ध नहीं	Koi forecast available nahi
+no forecast for today yet	आज का पूर्वानुमान अभी नहीं	aaj ka forecast abhi nahi
+No inventory recorded yet	अभी कोई इन्वेंटरी दर्ज नहीं	Abhi koi inventory record nahi
+no paid plan	कोई पेड प्लान नहीं	koi paid plan nahi
+No past special days	कोई पिछला खास दिन नहीं	Koi pichhla special day nahi
+No recipes configured	कोई रेसिपी सेट नहीं	Koi recipe set nahi
+No report data available	कोई रिपोर्ट डेटा नहीं	Koi report data nahi
+No screenshot and nothing you typed on other pages is sent. Never write passwords or card numbers in a ticket.	कोई स्क्रीनशॉट या दूसरे पेज पर लिखा कुछ नहीं भेजा जाता। टिकट में कभी पासवर्ड या कार्ड नंबर न लिखें।	Koi screenshot ya doosre page par likha kuch nahi bheja jata. Ticket me kabhi password ya card number na likhein.
+No special days added yet	अभी कोई खास दिन नहीं जोड़ा	Abhi koi special day nahi joda
+No surplus food listings yet	अभी कोई बचे खाने की लिस्टिंग नहीं	Abhi koi surplus listing nahi
+No verified deliveries yet	अभी कोई सत्यापित डिलीवरी नहीं	Abhi koi verified delivery nahi
+none added	कोई नहीं जोड़ा	koi nahi joda
+not counted in ingredients	सामग्री में नहीं गिने	ingredients me nahi gine
+Not enough special days in your logs yet	आपके लॉग में अभी पर्याप्त खास दिन नहीं	Aapke logs me abhi kaafi special days nahi
+Not in stock	स्टॉक में नहीं	Stock me nahi
+not in use	इस्तेमाल में नहीं	use me nahi
+not opened yet	अभी खोली नहीं	abhi kholi nahi
+Not recorded as sold or wasted	बिका या बर्बाद दर्ज नहीं	Bika ya waste record nahi
+Not set up	सेट नहीं	Set nahi
+Not sold or wasted	न बिका न बर्बाद	Na bika na waste
+Nothing changes in your kitchen until you decide.	जब तक आप तय न करें, रसोई में कुछ नहीं बदलता।	Jab tak aap tay na karein, kitchen me kuch nahi badalta.
+Nothing expires in the next 14 days	अगले 14 दिनों में कुछ एक्सपायर नहीं	Agle 14 dino me kuch expire nahi
+Nothing expires in the next 2 days	अगले 2 दिनों में कुछ एक्सपायर नहीं	Agle 2 dino me kuch expire nahi
+Nothing here	यहाँ कुछ नहीं	Yahan kuch nahi
+nothing logged yet	अभी कुछ दर्ज नहीं	abhi kuch log nahi
+Nothing recorded yet	अभी कुछ दर्ज नहीं	Abhi kuch record nahi
+Nothing to buy — everything is in stock	कुछ खरीदना नहीं — सब स्टॉक में है	Kuch kharidna nahi — sab stock me hai
+Nothing to download	डाउनलोड के लिए कुछ नहीं	Download ke liye kuch nahi
+Notification details	सूचना विवरण	Notification details
+NSS / NCC volunteers	NSS / NCC स्वयंसेवक	NSS / NCC volunteers
+Nuts, gluten, dairy, egg, soy, seafood.	मेवे, ग्लूटेन, डेयरी, अंडा, सोया, समुद्री भोजन।	Nuts, gluten, dairy, egg, soy, seafood.
+of {n} items with a forecast	पूर्वानुमान वाले {n} आइटम में से	forecast wale {n} items me se
+of active items	सक्रिय आइटम में से	active items me se
+Offers near you	आपके पास पेशकश	Aapke paas offers
+on the way	रास्ते में	raaste me
+On today's menu	आज के मेन्यू में	Aaj ke menu me
+On your special days you sold {p} {dir} than on other days	आपके खास दिनों पर दूसरे दिनों से {p} {dir} बिका	Aapke special days par doosre dino se {p} {dir} bika
+Once NGOs request your surplus food, you can review, approve and schedule pickups here.	NGO के अनुरोध आने पर आप यहाँ जाँच, मंज़ूरी और पिकअप तय कर सकते हैं।	NGO ki request aane par aap yahan review, approve aur pickup schedule kar sakte hain.
+Online payment	ऑनलाइन भुगतान	Online payment
+Only stock that is in stock and not expired is counted. Names must match the ingredient name; grams and ml are converted to kg and litres. Stock is not reduced by planning.	सिर्फ़ स्टॉक में और बिना एक्सपायर सामान गिना जाता है। नाम सामग्री के नाम से मिलना चाहिए; ग्राम और ml को kg और लीटर में बदला जाता है। योजना बनाने से स्टॉक कम नहीं होता।	Sirf stock me aur bina expire saaman gina jata hai. Naam ingredient ke naam se milna chahiye; gram aur ml ko kg aur litre me badla jata hai. Planning se stock kam nahi hota.
+Open AI forecast	AI पूर्वानुमान खोलें	AI forecast kholein
+Open for pickup	पिकअप के लिए खुला	Pickup ke liye open
+Open inventory	इन्वेंटरी खोलें	Inventory kholein
+open now	अभी खुला	abhi open
+Open related page	संबंधित पेज खोलें	Related page kholein
+open right now	अभी खुला	abhi open
+Or ask the assistant with the ✦ button.	या ✦ बटन से सहायक से पूछें।	Ya ✦ button se assistant se poochein.
+Organisation details	संस्था विवरण	Organisation details
+Out 7+ days	7+ दिन से बाहर	7+ din se bahar
+owned by you	आपके	aapke
+page	पेज	page
+Partner impact	पार्टनर प्रभाव	Partner impact
+partners were alerted	पार्टनर को बताया गया	partners ko bataya gaya
+Past	पिछले	Past
+Past special days	पिछले खास दिन	Pichhle special days
+Pending approval	मंज़ूरी बाकी	Approval baaki
+Pending pickup requests	बाकी पिकअप अनुरोध	Baaki pickup requests
+Pending review	समीक्षा बाकी	Review baaki
+People at hotspots	हॉटस्पॉट पर लोग	Hotspots par log
+pick up first	पहले लें	pehle pick up karein
+Picked up / delivered	उठाया / पहुँचाया	Picked up / delivered
+Pickup must end before best-before	पिकअप बेस्ट-बिफ़ोर से पहले खत्म हो	Pickup best-before se pehle khatam ho
+Pickup must end before the best-before time	पिकअप बेस्ट-बिफ़ोर समय से पहले खत्म होना चाहिए	Pickup best-before time se pehle khatam hona chahiye
+pickup planned	पिकअप तय	pickup tay
+Pickup start must be before pickup end	पिकअप शुरू, पिकअप खत्म से पहले होना चाहिए	Pickup start, pickup end se pehle hona chahiye
+Pickup status	पिकअप स्थिति	Pickup status
+# batch 3
+Pickups reached	पहुँचे पिकअप	Pickups tak pahunche
+Planned buffer	योजना का अतिरिक्त	Planned buffer
+Planned preparation	तय तैयारी	Planned taiyari
+Please confirm the food is safe to eat.	कृपया पुष्टि करें कि खाना खाने के लिए सुरक्षित है।	Kripya confirm karein ki khana khane ke liye safe hai.
+Popular articles	लोकप्रिय लेख	Popular articles
+Prep list	तैयारी सूची	Prep list
+Prep plan	तैयारी योजना	Prep plan
+Prep plan for	तैयारी योजना:	Prep plan for
+prepare about {n}	लगभग {n} बनाएँ	lagbhag {n} banayein
+prepared − sold − wasted	बनाया − बिका − बर्बाद	banaya − bika − waste
+Prepared, sold and wasted	बनाया, बिका और बर्बाद	Banaya, bika aur waste
+Previous day	पिछला दिन	Pichla din
+Print certificate	प्रमाणपत्र प्रिंट करें	Certificate print karein
+Print prep list	तैयारी सूची प्रिंट करें	Prep list print karein
+Privacy policy	गोपनीयता नीति	Privacy policy
+Production vs demand	उत्पादन बनाम माँग	Production vs demand
+Profile completeness	प्रोफ़ाइल पूर्णता	Profile completeness
+provider estimate	प्रोवाइडर का अनुमान	provider ka estimate
+Quick actions	त्वरित कार्य	Quick actions
+Quick reports	त्वरित रिपोर्ट	Quick reports
+Razorpay	Razorpay	Razorpay
+Read	पढ़ा	Read
+Ready for forecast	पूर्वानुमान के लिए तैयार	Forecast ke liye ready
+Ready to cook	पकाने के लिए तैयार	Pakane ke liye ready
+ready to use	इस्तेमाल के लिए तैयार	use ke liye ready
+Recall workflow	रिकॉल प्रक्रिया	Recall workflow
+Recalls that reached you	आप तक पहुँचे रिकॉल	Aap tak pahunche recalls
+receipts issued	रसीदें जारी	receipts jaari
+received today	आज मिली	aaj mili
+Recent impact records	हाल के प्रभाव रिकॉर्ड	Haal ke impact records
+Recipe	रेसिपी	Recipe
+Recipes	रेसिपी	Recipes
+Recommended (total)	सुझाया (कुल)	Recommended (kul)
+recommended − expected	सुझाया − अनुमानित	recommended − expected
+Record daily food log	रोज़ का फ़ूड लॉग दर्ज करें	Roz ka food log record karein
+Record daily food logs	रोज़ का फ़ूड लॉग दर्ज करें	Roz ka food log record karein
+Record food log	फ़ूड लॉग दर्ज करें	Food log record karein
+reference	संदर्भ	reference
+Rejected	अस्वीकृत	Rejected
+renew them in time	समय पर नवीनीकरण करें	time par renew karein
+reported at delivery	डिलीवरी पर बताया	delivery par bataya
+Requested by you	आपने माँगा	Aapne request kiya
+requests	अनुरोध	requests
+requests and deliveries	अनुरोध और डिलीवरी	requests aur deliveries
+Required	ज़रूरी	Zaroori
+Reserved	आरक्षित	Reserved
+Save special day	खास दिन सेव करें	Special day save karein
+say they will eat	कहते हैं खाएँगे	kehte hain khayenge
+Search food…	खाना खोजें…	Khana dhoondhein…
+Search for help (e.g. “add menu item”, “download report”)	मदद खोजें (जैसे “मेन्यू आइटम जोड़ें”, “रिपोर्ट डाउनलोड”)	Madad dhoondhein (jaise “add menu item”, “download report”)
+Search guides, FAQs and troubleshooting tips.	गाइड, FAQ और समस्या हल करने के सुझाव खोजें।	Guides, FAQs aur troubleshooting tips dhoondhein.
+Search in inventory…	इन्वेंटरी में खोजें…	Inventory me dhoondhein…
+Search menu items…	मेन्यू आइटम खोजें…	Menu items dhoondhein…
+Search notifications…	सूचनाएँ खोजें…	Notifications dhoondhein…
+send a reminder	याद दिलाएँ	reminder bhejein
+set by the administrator	एडमिन द्वारा तय	admin dwara set
+Shopping list (CSV)	खरीद सूची (CSV)	Shopping list (CSV)
+Shortage	कमी	Kami
+Show all {n}	सभी {n} दिखाएँ	Saare {n} dikhayein
+Show chart	चार्ट दिखाएँ	Chart dikhayein
+Show fewer	कम दिखाएँ	Kam dikhayein
+Showing {a} to {b}	{a} से {b} तक	{a} se {b} tak
+Simulation output, not an actual outcome.	अनुकरण का नतीजा, असल परिणाम नहीं।	Simulation ka nateeja, asal result nahi.
+Sold / served today	आज बिका / परोसा	Aaj bika / serve hua
+Sold and wasted together cannot be more than prepared ({item}).	बिका और बर्बाद मिलाकर बनाए से ज़्यादा नहीं हो सकते ({item})।	Bika aur waste milakar banaye se zyada nahi ho sakte ({item}).
+Sold that day	उस दिन बिका	Us din bika
+Solved / closed	हल / बंद	Solved / closed
+Sorted by expiry: use the batch that expires first (first expiry, first out).	एक्सपायरी के क्रम में: जो बैच पहले एक्सपायर हो, उसे पहले इस्तेमाल करें।	Expiry ke kram me: jo batch pehle expire ho, use pehle use karein.
+Start recording daily food preparation, consumption and waste to generate meaningful reports.	काम की रिपोर्ट के लिए रोज़ की तैयारी, खपत और बर्बादी दर्ज करना शुरू करें।	Kaam ki reports ke liye roz ki taiyari, khapat aur waste record karna shuru karein.
+Start recording your daily food preparation, sales and waste to understand and reduce food waste.	बर्बादी समझने और घटाने के लिए रोज़ की तैयारी, बिक्री और बर्बादी दर्ज करना शुरू करें।	Waste samajhne aur ghatane ke liye roz ki taiyari, sales aur waste record karna shuru karein.
+Stock by type	प्रकार के अनुसार स्टॉक	Type ke hisaab se stock
+Stock history	स्टॉक इतिहास	Stock history
+Stock status	स्टॉक स्थिति	Stock status
+stop serving and confirm	परोसना बंद करें और पुष्टि करें	serve karna band karein aur confirm karein
+Stories sent	भेजी कहानियाँ	Bheji stories
+Submit a support request	सहायता अनुरोध भेजें	Support request bhejein
+Sufficient	पर्याप्त	Kaafi
+Super admins	सुपर एडमिन	Super admins
+support	सहायता	support
+System & updates	सिस्टम और अपडेट	System aur updates
+Technical details	तकनीकी जानकारी	Technical details
+The forecast already includes this special day.	पूर्वानुमान में यह खास दिन पहले से शामिल है।	Forecast me ye special day pehle se shamil hai.
+The forecast for today appears once the model is trained and items have enough logs.	मॉडल प्रशिक्षित होने और पर्याप्त लॉग होने पर आज का पूर्वानुमान दिखेगा।	Model train hone aur kaafi logs hone par aaj ka forecast dikhega.
+The forecast needs at least 4 of the last 7 days.	पूर्वानुमान को पिछले 7 में से कम से कम 4 दिन चाहिए।	Forecast ko pichhle 7 me se kam se kam 4 din chahiye.
+The partner will be told.	पार्टनर को बताया जाएगा।	Partner ko bataya jayega.
+This is how your story will look after approval.	मंज़ूरी के बाद आपकी कहानी ऐसी दिखेगी।	Approval ke baad aapki story aisi dikhegi.
+This page as PDF	यह पेज PDF में	Ye page PDF me
+thrown away	फेंका गया	phenka gaya
+Tick “Special day?” in the daily log on those days.	उन दिनों के फ़ूड लॉग में “खास दिन?” पर टिक करें।	Un dino ke daily log me “Special day?” par tick karein.
+tickets	टिकट	tickets
+to collect	लेना बाकी	collect karna baaki
+Total containers	कुल डिब्बे	Total containers
+Total listings	कुल लिस्टिंग	Total listings
+Total menu items	कुल मेन्यू आइटम	Total menu items
+Total receipts	कुल रसीदें	Total receipts
+Total requests	कुल अनुरोध	Total requests
+Total value	कुल मूल्य	Total value
+Trace source	स्रोत का पता लगाएँ	Source trace karein
+Try a change in demand and see the recommended preparation. This is a simple estimate, not a new forecast.	माँग में बदलाव आज़माएँ और सुझाई तैयारी देखें। यह सरल अनुमान है, नया पूर्वानुमान नहीं।	Demand me badlav try karein aur suggested taiyari dekhein. Ye simple estimate hai, naya forecast nahi.
+Two-step on	दो-चरण चालू	Two-step on
+units, all items	इकाइयाँ, सभी आइटम	units, saare items
+Upcoming answers	आने वाले जवाब	Aane wale jawab
+Upcoming expiry	आने वाली एक्सपायरी	Aane wali expiry
+Upcoming meals with answers	जवाब वाले आने वाले भोजन	Jawab wale aane wale meals
+Upcoming special days	आने वाले खास दिन	Aane wale special days
+Update food log	फ़ूड लॉग अपडेट करें	Food log update karein
+upload documents in Verification & support	सत्यापन और सहायता में दस्तावेज़ अपलोड करें	Verification & support me documents upload karein
+Urgent (under 2 h)	तुरंत (2 घंटे से कम)	Urgent (2 ghante se kam)
+used to match nearby partners	पास के पार्टनर से मिलाने के लिए	paas ke partners se match ke liye
+used to train the forecast	पूर्वानुमान सिखाने में इस्तेमाल	forecast sikhane me use
+Used, donated & discarded	इस्तेमाल, दान और फेंका	Used, donated aur discarded
+Verification & documents	सत्यापन और दस्तावेज़	Verification aur documents
+Verified by the administrator	एडमिन द्वारा सत्यापित	Admin ne verify kiya
+View all	सभी देखें	Sab dekhein
+View forecast impact	पूर्वानुमान पर असर देखें	Forecast impact dekhein
+View partners	पार्टनर देखें	Partners dekhein
+View requests	अनुरोध देखें	Requests dekhein
+View surplus listings	बचे खाने की लिस्टिंग देखें	Surplus listings dekhein
+View your listings	अपनी लिस्टिंग देखें	Apni listings dekhein
+Waiting for confirmation	पुष्टि का इंतज़ार	Confirmation ka intezaar
+waiting for the team	टीम का इंतज़ार	team ka intezaar
+waiting for you	आपका इंतज़ार	aapka intezaar
+Waiting for you	आपका इंतज़ार	Aapka intezaar
+waiting or accepted	इंतज़ार में या स्वीकृत	waiting ya accepted
+Waste analysis	बर्बादी विश्लेषण	Waste analysis
+Waste by menu item (CSV)	मेन्यू आइटम के अनुसार बर्बादी (CSV)	Menu item ke hisaab se waste (CSV)
+wasted ÷ prepared	बर्बाद ÷ बनाया	waste ÷ banaya
+Wasted today	आज बर्बाद	Aaj waste
+Water saved	बचा पानी	Bacha paani
+Weekly operations (CSV)	साप्ताहिक कामकाज (CSV)	Weekly operations (CSV)
+What-if scenarios	अगर-तो स्थितियाँ	What-if scenarios
+What-if: demand changes	अगर-तो: माँग बदले	What-if: demand badle
+When in doubt, do not list it.	शक हो तो लिस्ट न करें।	Shak ho to list na karein.
+Where rescued food went	बचाया खाना कहाँ गया	Bachaya khana kahan gaya
+Where the food went	खाना कहाँ गया	Khana kahan gaya
+Will eat	खाएँगे	Khayenge
+With a vehicle	वाहन वाले	Vehicle wale
+with logs in this period	इस अवधि में लॉग वाले	is period me logs wale
+within 3 days	3 दिन के अंदर	3 din ke andar
+Write the temperature if you know it.	पता हो तो तापमान लिखें।	Pata ho to temperature likhein.
+you can write a new one	आप नई लिख सकते हैं	aap nayi likh sakte hain
+you told the kitchen	आपने रसोई को बताया	aapne kitchen ko bataya
+You usually prepare {u}; expected demand is {d}.	आप आमतौर पर {u} बनाते हैं; अनुमानित माँग {d} है।	Aap aam taur par {u} banate hain; expected demand {d} hai.
+Your AI forecast is getting ready	आपका AI पूर्वानुमान तैयार हो रहा है	Aapka AI forecast ready ho raha hai
+your estimate	आपका अनुमान	aapka estimate
+Your impact certificate becomes available after your first successfully verified food donation.	पहले सत्यापित खाद्य दान के बाद आपका प्रभाव प्रमाणपत्र मिलेगा।	Pehle verified food donation ke baad aapka impact certificate milega.
+Your kitchen is ready to start	आपकी रसोई शुरू करने को तैयार है	Aapki kitchen shuru karne ko ready hai
+your logs, last 6 months	आपके लॉग, पिछले 6 महीने	aapke logs, pichhle 6 mahine
+Your menu items	आपके मेन्यू आइटम	Aapke menu items
+Your special days	आपके खास दिन	Aapke special days
+Your story text appears here as you type.	लिखते समय आपकी कहानी यहाँ दिखेगी।	Likhte waqt aapki story yahan dikhegi.
+Your story title	आपकी कहानी का शीर्षक	Aapki story ka title
+Your surplus listings	आपकी बचे खाने की लिस्टिंग	Aapki surplus listings
+Your usual preparation is in line with the forecast.	आपकी आम तैयारी पूर्वानुमान के अनुरूप है।	Aapki usual taiyari forecast ke hisaab se hai.
+more	ज़्यादा	zyada
+less	कम	kam
+restore them now if needed	ज़रूरत हो तो अभी वापस लाएँ	zarurat ho to abhi restore karein
+nothing urgent	कुछ ज़रूरी नहीं	kuch urgent nahi

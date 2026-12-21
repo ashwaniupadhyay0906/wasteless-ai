@@ -1,0 +1,40 @@
+# One-click deploy on Render (https://render.com): New → Blueprint → select this repo
+services:
+  - type: web
+    name: wasteless-ai
+    runtime: node
+    plan: starter            # a persistent disk needs a paid instance
+    buildCommand: "echo dashboard is pre-built in public/app"   # Render native Node has no ffmpeg: use the Dockerfile (runtime: docker) for AI Studio video edits
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22.13.0"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DB_FILE
+        value: /var/data/wasteless.db
+      - key: UPLOAD_DIR
+        value: /var/data/uploads
+      - key: DOCUMENT_DIR
+        value: /var/data/documents
+      - key: AI_SERVICE_URL
+        value: http://wasteless-ai-svc:8001
+      - key: PUBLIC_URL
+        sync: false          # your https:// address — needed for social logins, webhooks and links in messages
+    disk:
+      name: data
+      mountPath: /var/data
+      sizeGB: 1
+  # Python AI service — private (not reachable from the internet)
+  - type: pserv
+    name: wasteless-ai-svc
+    runtime: python
+    rootDir: ai-service
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app:app --host 0.0.0.0 --port 8001
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"

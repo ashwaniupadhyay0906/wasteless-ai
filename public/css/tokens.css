@@ -1,0 +1,20 @@
+/* WAI v1.03 shared design tokens: one scale for the website, the drawer panels and the admin panel.
+   Change a value here and every panel follows. Colours come from Admin → Design & theme. */
+:root {
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --space-1: 6px;
+  --space-2: 12px;
+  --space-3: 18px;
+  --space-4: 28px;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, .12), 0 10px 30px -14px rgba(0, 0, 0, .35);
+  --text-xs: .78rem;
+  --text-sm: .88rem;
+  --text-md: 1rem;
+  --text-lg: 1.2rem;
+  --text-xl: clamp(1.5rem, 2.4vw, 2rem);
+  --font-ui: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, sans-serif;
+  --transition: .2s ease;
+}
+body { font-family: var(--font-ui); }

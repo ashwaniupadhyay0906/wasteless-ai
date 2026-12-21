@@ -1,0 +1,370 @@
+# WAI v1.20: reference layouts on every panel
+{a} eat · cook {c}	{a} खाएँगे · {c} पकाएँ	{a} khayenge · {c} pakao
+{a} of {b} completed	{b} में से {a} पूरे	{b} me se {a} complete
+{a} of {b} units prepared were wasted in {r}	{r} में बने {b} यूनिट में से {a} बर्बाद हुए	{r} me bane {b} unit me se {a} waste hue
+{item} had the most waste ({n}). Check its forecast before cooking.	{item} में सबसे ज़्यादा बर्बादी ({n}) हुई। पकाने से पहले इसका पूर्वानुमान देखें।	{item} me sabse zyada waste ({n}) hua. Pakane se pehle iska forecast dekho.
+{item}: log {n} more day(s) so it gets a forecast.	{item}: पूर्वानुमान के लिए {n} दिन और लॉग करें।	{item}: forecast ke liye {n} din aur log karo.
+{n} already expired	{n} पहले ही एक्सपायर	{n} pehle hi expire
+{n} batch(es) have expired. Mark them discarded so stock figures stay right.	{n} बैच एक्सपायर हो गए। स्टॉक के आँकड़े सही रहें, इसलिए इन्हें फेंका हुआ दर्ज करें।	{n} batch expire ho gaye. Stock figures sahi rahein isliye inhe discarded mark karo.
+{n} batches in stock	स्टॉक में {n} बैच	Stock me {n} batch
+{n} earned	{n} मिले	{n} mile
+{n} items	{n} चीज़ें	{n} items
+{n} partner organisations	{n} पार्टनर संस्थाएँ	{n} partner sansthayein
+{n} pending	{n} बाकी	{n} pending
+{n} photo(s) attached	{n} फ़ोटो जुड़ी	{n} photo judi
+{n} pickups in progress	{n} पिकअप चल रहे	{n} pickup chal rahe
+{n} POS item names mapped.	{n} POS नाम जोड़े गए।	{n} POS naam map kiye.
+{n} signed in	{n} ने साइन इन किया	{n} ne sign in kiya
+{n} unverified	{n} बिना सत्यापन	{n} unverified
+{n} without a price	{n} बिना कीमत	{n} bina price
+{p} of plan	योजना का {p}	Plan ka {p}
+% of total	कुल का %	Total ka %
+A device counts as connected when it sent a reading in the last 24 hours.	डिवाइस जुड़ा माना जाता है अगर उसने पिछले 24 घंटे में रीडिंग भेजी हो।	Device connected maana jata hai agar usne pichhle 24 ghante me reading bheji ho.
+accepted, in time order	स्वीकार, समय के क्रम में	Accepted, time ke order me
+Account lock after 5 wrong passwords	5 गलत पासवर्ड के बाद खाता लॉक	5 galat password ke baad account lock
+Actions	कार्रवाई	Actions
+Active API keys	सक्रिय API कुंजियाँ	Active API keys
+Active food providers	सक्रिय भोजन प्रदाता	Active food providers
+Active partner accounts	सक्रिय पार्टनर खाते	Active partner accounts
+Active recalls	सक्रिय रिकॉल	Active recalls
+Active users	सक्रिय उपयोगकर्ता	Active users
+Add / edit menu item	मेन्यू आइटम जोड़ें / बदलें	Menu item jodo / edit karo
+Add a clear, positive photo (with consent).	एक साफ़, अच्छी फ़ोटो जोड़ें (सहमति के साथ)।	Ek saaf, achhi photo jodo (consent ke saath).
+Add a selling price for {n} item(s) to see the value of waste.	बर्बादी का मूल्य देखने के लिए {n} चीज़ों की बिक्री कीमत डालें।	Waste ki value dekhne ke liye {n} items ka selling price daalo.
+Add an expected demand change to an upcoming special day to see it here.	यहाँ देखने के लिए किसी आने वाले खास दिन में अनुमानित मांग बदलाव डालें।	Yahan dekhne ke liye kisi aane wale special day me expected demand change daalo.
+Add nutrition info for {n} item(s) to improve reports.	रिपोर्ट बेहतर करने के लिए {n} चीज़ों की पोषण जानकारी डालें।	Reports behtar karne ke liye {n} items ki nutrition info daalo.
+Add purchase prices to see stock value	स्टॉक का मूल्य देखने के लिए खरीद कीमत डालें	Stock value dekhne ke liye purchase price daalo
+Add recipes to see the ingredients this plan needs.	इस योजना की सामग्री देखने के लिए रेसिपी जोड़ें।	Is plan ki ingredients dekhne ke liye recipes jodo.
+Admin 2-step	एडमिन 2-स्टेप	Admin 2-step
+After the retention period, items are deleted from the system.	रखने की अवधि के बाद चीज़ें सिस्टम से मिट जाती हैं।	Retention period ke baad items system se delete ho jaate hain.
+Agreements	समझौते	Agreements
+AI forecasting status	AI पूर्वानुमान स्थिति	AI forecasting status
+AI insights	AI जानकारी	AI insights
+AI insights & predictions	AI जानकारी और पूर्वानुमान	AI insights aur predictions
+AI kitchen insights	AI रसोई जानकारी	AI kitchen insights
+AI morning briefing	AI सुबह की जानकारी	AI morning briefing
+AI service	AI सेवा	AI service
+AI service answering	AI सेवा जवाब दे रही है	AI service jawab de rahi hai
+AI suggestions	AI सुझाव	AI suggestions
+All categories	सभी श्रेणियाँ	Saari categories
+All status	सभी स्थिति	Saare status
+Announcement preview	घोषणा का पूर्वावलोकन	Announcement preview
+Ask students or staff to confirm their meal plan so you can prepare the right quantity.	छात्रों या स्टाफ़ से भोजन की पुष्टि करवाएँ ताकि आप सही मात्रा बना सकें।	Students ya staff se meal confirm karwao taaki aap sahi quantity bana sako.
+assign someone	किसी को सौंपें	Kisi ko assign karo
+Auto-capture prepared and leftover food weight.	बने और बचे खाने का वज़न अपने-आप दर्ज करें।	Bane aur bache khane ka weight apne-aap record karo.
+Backend API	बैकएंड API	Backend API
+Backups & restore	बैकअप और रीस्टोर	Backups aur restore
+Batch / lot no.	बैच / लॉट नंबर	Batch / lot no.
+batches listed as surplus	अतिरिक्त के रूप में लिस्ट बैच	Surplus ke roop me listed batch
+below the minimum you set	आपके तय न्यूनतम से कम	Aapke set minimum se kam
+Beta	बीटा	Beta
+Border radius	कोनों की गोलाई	Border radius
+Bulk import (CSV)	एक साथ आयात (CSV)	Bulk import (CSV)
+by amount sold	बिक्री के हिसाब से	Sold ke hisaab se
+By city (meals delivered)	शहर के अनुसार (पहुँचे भोजन)	City ke hisaab se (meals delivered)
+Check stock that expires soon	जल्द एक्सपायर होने वाला स्टॉक देखें	Jaldi expire hone wala stock check karo
+Check the file first, then import	पहले फ़ाइल जाँचें, फिर आयात करें	Pehle file check karo, phir import karo
+City-wise food rescue	शहरवार भोजन बचाव	City-wise food rescue
+Closed recalls	बंद रिकॉल	Closed recalls
+CO₂e avoided (kg)	CO₂e बचाया (किग्रा)	CO₂e avoided (kg)
+Columns: date, item, prepared, sold (wasted optional)	कॉलम: date, item, prepared, sold (wasted वैकल्पिक)	Columns: date, item, prepared, sold (wasted optional)
+Completed pickups	पूरे हुए पिकअप	Completed pickups
+Connected integrations	जुड़े हुए इंटीग्रेशन	Connected integrations
+Connected with AI forecast	AI पूर्वानुमान से जुड़ा	AI forecast se juda
+Contact number	संपर्क नंबर	Contact number
+containers belong to	कंटेनर इनके हैं	Containers inke hain
+Copy RSVP link	RSVP लिंक कॉपी करें	RSVP link copy karo
+Create food recall	भोजन रिकॉल बनाएँ	Food recall banao
+Create purchase order	खरीद ऑर्डर बनाएँ	Purchase order banao
+CSV upload tips	CSV अपलोड सुझाव	CSV upload tips
+Current surplus (est.)	अभी का अतिरिक्त (अनुमान)	Current surplus (est.)
+Daily food log entries	दैनिक भोजन लॉग प्रविष्टियाँ	Daily food log entries
+Dates like 2025-03-14 or 14/03/2025	तारीख जैसे 2025-03-14 या 14/03/2025	Dates jaise 2025-03-14 ya 14/03/2025
+Days left	बचे दिन	Bache din
+Default	डिफ़ॉल्ट	Default
+Deleted by	किसने मिटाया	Kisne delete kiya
+Deleted items are kept for {n} days.	मिटाई चीज़ें {n} दिन रखी जाती हैं।	Delete kiye items {n} din rakhe jaate hain.
+Deleted on	मिटाने की तारीख	Delete kiya
+delivered pickups	पहुँचे पिकअप	Delivered pickups
+Demand (forecast)	मांग (पूर्वानुमान)	Demand (forecast)
+Demand forecast (next 7 days)	मांग पूर्वानुमान (अगले 7 दिन)	Demand forecast (agle 7 din)
+Demand impact	मांग पर असर	Demand impact
+Detail	विवरण	Detail
+Devices online (24 h)	ऑनलाइन डिवाइस (24 घंटे)	Online devices (24 h)
+Disabled	बंद	Disabled
+Donated from stock	स्टॉक से दान	Stock se donate
+Download certificate	प्रमाणपत्र डाउनलोड करें	Certificate download karo
+Download certificate (PDF)	प्रमाणपत्र डाउनलोड करें (PDF)	Certificate download karo (PDF)
+Download profile	प्रोफ़ाइल डाउनलोड करें	Profile download karo
+Each role decides which admin pages a person can open. Change a role in the table above.	हर भूमिका तय करती है कि व्यक्ति कौन से एडमिन पेज खोल सकता है। ऊपर तालिका में भूमिका बदलें।	Har role tay karta hai ki person kaun se admin pages khol sakta hai. Upar table me role badlo.
+Edit meal slots	भोजन समय बदलें	Meal slots edit karo
+Edit menu	मेन्यू बदलें	Menu edit karo
+Email service	ईमेल सेवा	Email service
+Enabled	चालू	Enabled
+Environmental impact	पर्यावरण पर असर	Environmental impact
+Errors (24 h)	त्रुटियाँ (24 घंटे)	Errors (24 h)
+Estimate the leftover	बचा हुआ अनुमानित करें	Leftover estimate karo
+estimated	अनुमानित	estimated
+event deliveries	इवेंट भेजना	Event deliveries
+Every admin action is in the audit log	हर एडमिन कार्रवाई ऑडिट लॉग में है	Har admin action audit log me hai
+expected change you entered for upcoming days	आने वाले दिनों के लिए आपका अनुमानित बदलाव	Aane wale dino ke liye aapka expected change
+expected demand {n}	अनुमानित मांग {n}	Expected demand {n}
+Expires in {n}	{n} में एक्सपायर	{n} me expire
+Expiring & expired	एक्सपायर होने वाले और हो चुके	Expiring aur expired
+Expiring in 7 days	7 दिन में एक्सपायर	7 din me expire
+expiry	एक्सपायरी	expiry
+Export / download	निर्यात / डाउनलोड	Export / download
+Failed attempts	असफल प्रयास	Failed attempts
+Fair	ठीक-ठाक	Theek-thaak
+Find a recall by menu item, listing or reason	मेन्यू आइटम, लिस्टिंग या कारण से रिकॉल खोजें	Menu item, listing ya reason se recall dhoondo
+Find answers quickly from our most popular articles.	सबसे लोकप्रिय लेखों से जल्दी जवाब पाएँ।	Popular articles se jaldi jawab pao.
+Food donation impact certificate	भोजन दान प्रभाव प्रमाणपत्र	Food donation impact certificate
+Food donation receipt	भोजन दान रसीद	Food donation receipt
+Food logged as prepared vs wasted	बना बनाम बर्बाद दर्ज भोजन	Prepared vs wasted logged food
+Food prepared	बना भोजन	Food prepared
+Food providers on map	नक्शे पर भोजन प्रदाता	Map par food providers
+Food rescued (kg)	बचाया भोजन (किग्रा)	Food rescued (kg)
+food saved	भोजन बचाया	food saved
+Food tracing	भोजन ट्रेसिंग	Food tracing
+Food waste · 30 days	भोजन बर्बादी · 30 दिन	Food waste · 30 din
+Food waste (so far)	भोजन बर्बादी (अब तक)	Food waste (ab tak)
+Food waste analytics	भोजन बर्बादी विश्लेषण	Food waste analytics
+Forecast breakdown	पूर्वानुमान का बँटवारा	Forecast breakdown
+forecasts use the simple method	पूर्वानुमान सरल तरीके से बनते हैं	Forecast simple method se bante hain
+Formats: CSV, XLS, XLSX	फ़ॉर्मेट: CSV, XLS, XLSX	Formats: CSV, XLS, XLSX
+from the latest security events	ताज़ा सुरक्षा घटनाओं से	Latest security events se
+From your past sales, special days and the day of the week	आपकी पिछली बिक्री, खास दिनों और सप्ताह के दिन से	Aapki pichhli sales, special days aur week ke din se
+from your purchase prices	आपकी खरीद कीमतों से	Aapke purchase prices se
+From your stock	आपके स्टॉक से	Aapke stock se
+Full	पूरा	Full
+Gap / surplus	कमी / अधिक	Gap / surplus
+Get a verified certificate of your food rescue and environmental impact.	अपने भोजन बचाव और पर्यावरण प्रभाव का सत्यापित प्रमाणपत्र पाएँ।	Apne food rescue aur environment impact ka verified certificate pao.
+Good	अच्छा	Achha
+Grow the impact together.	मिलकर असर बढ़ाएँ।	Milkar impact badhao.
+Healthy	ठीक	Healthy
+Highlighted days are holidays. Click a day to fill the date in the form.	हाइलाइट दिन छुट्टियाँ हैं। फ़ॉर्म में तारीख भरने के लिए दिन पर क्लिक करें।	Highlighted din chhuttiyan hain. Form me date bharne ke liye din par click karo.
+How trash works	ट्रैश कैसे काम करता है	Trash kaise kaam karta hai
+Impact & reports	असर और रिपोर्ट	Impact aur reports
+Impact summary	असर का सारांश	Impact summary
+Impact trend	असर का रुझान	Impact trend
+in this period	इस अवधि में	Is period me
+In your logs, special days sold {p} {dir} than other days.	आपके लॉग में खास दिनों पर दूसरे दिनों से {p} {dir} बिका।	Aapke logs me special days par doosre dino se {p} {dir} bika.
+Ingredient requirements	सामग्री ज़रूरत	Ingredient requirements
+Ingredient requirements (key items)	सामग्री ज़रूरत (मुख्य चीज़ें)	Ingredient requirements (key items)
+Insights appear after a few days of logs.	कुछ दिनों के लॉग के बाद जानकारी दिखेगी।	Kuch dino ke logs ke baad insights dikhenge.
+Insights appear when kitchens log food and list surplus.	जब रसोइयाँ भोजन लॉग करें और अतिरिक्त लिस्ट करें तब जानकारी दिखेगी।	Jab kitchens food log karein aur surplus list karein tab insights dikhenge.
+Integration health	इंटीग्रेशन स्थिति	Integration health
+Inventory (all stock)	इन्वेंटरी (पूरा स्टॉक)	Inventory (poora stock)
+Inventory health	इन्वेंटरी स्थिति	Inventory health
+Item details	चीज़ का विवरण	Item details
+Items on menu	मेन्यू पर चीज़ें	Menu par items
+Keep it short and true.	छोटा और सच्चा रखें।	Chhota aur sachcha rakho.
+Key insights	मुख्य जानकारी	Key insights
+kg and CO₂e are estimates from delivered meals.	किग्रा और CO₂e पहुँचे भोजन से अनुमान हैं।	kg aur CO₂e delivered meals se estimate hain.
+Kitchen tasks	रसोई के काम	Kitchen tasks
+Large	बड़ा	Large
+Last {l}	पिछले {l}	Pichhle {l}
+Last 7 days	पिछले 7 दिन	Pichhle 7 din
+Last week {b} vs the week before {a}.	पिछला सप्ताह {b}, उससे पहले {a}।	Pichhla week {b}, usse pehle {a}.
+Leaderboards	लीडरबोर्ड	Leaderboards
+List surplus for NGOs if any is left	बचा हो तो NGO के लिए अतिरिक्त लिस्ट करें	Bacha ho to NGOs ke liye surplus list karo
+Listings by status	स्थिति के अनुसार लिस्टिंग	Status ke hisaab se listings
+Live chat with a person is not available yet. Send a ticket — urgent food-safety tickets go to the top of the list. If someone is ill, call 108 first.	किसी व्यक्ति से लाइव चैट अभी उपलब्ध नहीं है। टिकट भेजें — ज़रूरी खाद्य-सुरक्षा टिकट सबसे ऊपर जाते हैं। कोई बीमार हो तो पहले 108 पर कॉल करें।	Person se live chat abhi available nahi hai. Ticket bhejo — urgent food-safety tickets list me sabse upar jaate hain. Koi beemar ho to pehle 108 par call karo.
+Location & service area	स्थान और सेवा क्षेत्र	Location aur service area
+Lock or suspend a user	उपयोगकर्ता को लॉक या निलंबित करें	User ko lock ya suspend karo
+Log food for today	आज का भोजन लॉग करें	Aaj ka food log karo
+Log preparation	तैयारी लॉग करें	Preparation log karo
+Log prepared quantities	बनी मात्रा लॉग करें	Prepared quantity log karo
+Login activity (last 7 days)	लॉगिन गतिविधि (पिछले 7 दिन)	Login activity (pichhle 7 din)
+Low stock items	कम स्टॉक वाली चीज़ें	Low stock items
+Manage admins	एडमिन प्रबंधित करें	Admins manage karo
+Manage and monitor your connected systems.	अपने जुड़े सिस्टम संभालें और देखें।	Apne connected systems manage aur monitor karo.
+Manage categories	श्रेणियाँ प्रबंधित करें	Categories manage karo
+Manage inventory	इन्वेंटरी प्रबंधित करें	Inventory manage karo
+Meal-wise RSVP	भोजन-वार RSVP	Meal-wise RSVP
+Meals delivered analytics	पहुँचे भोजन का विश्लेषण	Meals delivered analytics
+meals donated	भोजन दान	meals donated
+meals donated by month	महीने के हिसाब से दान भोजन	Mahine ke hisaab se donated meals
+Meals on offer	उपलब्ध भोजन	Meals on offer
+Meals planned	योजनाबद्ध भोजन	Meals planned
+Meals rescued and delivered over time	समय के साथ बचाए और पहुँचाए भोजन	Time ke saath rescued aur delivered meals
+Mention partners or volunteers (optional).	पार्टनर या स्वयंसेवकों का ज़िक्र करें (वैकल्पिक)।	Partners ya volunteers ka zikr karo (optional).
+Menu item, listing no. or partner…	मेन्यू आइटम, लिस्टिंग नंबर या पार्टनर…	Menu item, listing no. ya partner…
+More details: price, supplier, storage place, minimum level	और जानकारी: कीमत, सप्लायर, रखने की जगह, न्यूनतम स्तर	Aur details: price, supplier, storage place, minimum level
+Most waste in this period: {n} ({p} of prepared).	इस अवधि में सबसे ज़्यादा बर्बादी: {n} (बने का {p})।	Is period me sabse zyada waste: {n} (prepared ka {p}).
+Most waste reason: {r}.	बर्बादी का मुख्य कारण: {r}।	Waste ka main reason: {r}.
+Need help?	मदद चाहिए?	Help chahiye?
+Need immediate help?	तुरंत मदद चाहिए?	Turant help chahiye?
+Network waste rate {p}	नेटवर्क बर्बादी दर {p}	Network waste rate {p}
+Next page	अगला पेज	Agla page
+Next year	अगला साल	Agla saal
+No failed sign-ins in the latest events.	ताज़ा घटनाओं में कोई असफल साइन-इन नहीं।	Latest events me koi failed sign-in nahi.
+No forecast yet	अभी कोई पूर्वानुमान नहीं	Abhi koi forecast nahi
+No names are stored — roll numbers are hashed. The forecast uses the answers.	कोई नाम नहीं रखा जाता — रोल नंबर हैश होते हैं। पूर्वानुमान जवाबों का उपयोग करता है।	Koi naam store nahi hota — roll numbers hash hote hain. Forecast jawab use karta hai.
+No pickups planned.	कोई पिकअप तय नहीं।	Koi pickup plan nahi.
+No suggestions yet	अभी कोई सुझाव नहीं	Abhi koi suggestion nahi
+No unusual entries	कोई असामान्य प्रविष्टि नहीं	Koi unusual entry nahi
+none expired	कोई एक्सपायर नहीं	Koi expire nahi
+Not connected	जुड़ा नहीं	Connected nahi
+Not enough waste records yet	अभी बर्बादी के पर्याप्त रिकॉर्ड नहीं	Abhi waste ke kaafi records nahi
+not revoked	रद्द नहीं	Revoke nahi
+Not started	शुरू नहीं	Shuru nahi
+Nothing found	कुछ नहीं मिला	Kuch nahi mila
+Nothing to do now. Recommendations appear when stock is low or close to expiry.	अभी कुछ करने को नहीं। स्टॉक कम हो या एक्सपायरी पास हो तब सुझाव आएँगे।	Abhi kuch karne ko nahi. Stock kam ho ya expiry paas ho tab suggestions aayenge.
+Off — the simple method is used	बंद — सरल तरीका इस्तेमाल होता है	Off — simple method use hota hai
+Online	ऑनलाइन	Online
+Open prep list	तैयारी सूची खोलें	Prep list kholo
+Open the PDF for the full receipt with its QR verification code.	QR सत्यापन कोड के साथ पूरी रसीद के लिए PDF खोलें।	QR verification code ke saath poori receipt ke liye PDF kholo.
+Operational	चालू	Operational
+Organisation managers	संस्था के मैनेजर	Organisation managers
+Organisation performance (top 5)	संस्था प्रदर्शन (शीर्ष 5)	Organisation performance (top 5)
+Overall impact	कुल असर	Overall impact
+Paid	भुगतान हुआ	Paid
+part	हिस्सा	part
+Partner NGOs	पार्टनर NGO	Partner NGOs
+Partners on map	नक्शे पर पार्टनर	Map par partners
+Payment method	भुगतान तरीका	Payment method
+Pickup details	पिकअप विवरण	Pickup details
+pickups planned today	आज के तय पिकअप	Aaj ke planned pickups
+Plan features	प्लान की सुविधाएँ	Plan features
+Plan overview	प्लान का सारांश	Plan overview
+Planned	योजना	Planned
+Planned buffer: {n} above the expected demand.	योजना में अतिरिक्त: अनुमानित मांग से {n} ज़्यादा।	Planned buffer: expected demand se {n} zyada.
+Planned qty	योजनाबद्ध मात्रा	Planned qty
+Poor	कमज़ोर	Kamzor
+portions	हिस्से	portions
+POS / billing system	POS / बिलिंग सिस्टम	POS / billing system
+Prep plan (menu-wise)	तैयारी योजना (मेन्यू-वार)	Prep plan (menu-wise)
+press “Estimate leftover”	“बचा हुआ अनुमानित करें” दबाएँ	“Estimate leftover” dabao
+Previous page	पिछला पेज	Pichhla page
+Profile & details	प्रोफ़ाइल और जानकारी	Profile aur details
+Quantities from the AI forecast, past logs and special days	AI पूर्वानुमान, पिछले लॉग और खास दिनों से मात्रा	AI forecast, purane logs aur special days se quantity
+Questions about plans, invoices or GST? Write to the team.	प्लान, इनवॉइस या GST के बारे में सवाल? टीम को लिखें।	Plans, invoices ya GST ke baare me sawal? Team ko likho.
+Quick help	जल्दी मदद	Quick help
+Range	अवधि	Range
+Recall status trend	रिकॉल स्थिति रुझान	Recall status trend
+Receipt preview	रसीद पूर्वावलोकन	Receipt preview
+Recent activities	हाल की गतिविधियाँ	Recent activities
+Recent activity	हाल की गतिविधि	Recent activity
+Recent admin activity	हाल की एडमिन गतिविधि	Recent admin activity
+recommended	सुझाया	recommended
+Record sold and wasted	बिका और बर्बाद दर्ज करें	Sold aur wasted record karo
+Record usage	उपयोग दर्ज करें	Usage record karo
+Refresh forecast	पूर्वानुमान ताज़ा करें	Forecast refresh karo
+Relaxed	खुला	Relaxed
+Reorder	फिर मँगाएँ	Reorder
+Request details	अनुरोध विवरण	Request details
+Request status	अनुरोध स्थिति	Request status
+Requests waiting	इंतज़ार में अनुरोध	Requests waiting
+Required qty	ज़रूरी मात्रा	Required qty
+Restock {name}: only {q} {u} left (minimum {m}).	{name} फिर से मँगाएँ: सिर्फ़ {q} {u} बचा (न्यूनतम {m})।	{name} restock karo: sirf {q} {u} bacha (minimum {m}).
+return them to the kitchen	इन्हें रसोई को लौटाएँ	Inhe kitchen ko wapas karo
+Role & permission management	भूमिका और अनुमति प्रबंधन	Role aur permission management
+Roundness for cards, buttons and inputs	कार्ड, बटन और इनपुट के कोनों की गोलाई	Cards, buttons aur inputs ki goolai
+Rows per page	प्रति पेज पंक्तियाँ	Rows per page
+Run health check	स्वास्थ्य जाँच चलाएँ	Health check chalao
+Save entry	प्रविष्टि सहेजें	Entry save karo
+scales and sensors	तराज़ू और सेंसर	Scales aur sensors
+Scheduled pickups	तय पिकअप	Scheduled pickups
+Search radius	खोज दायरा	Search radius
+Security & access	सुरक्षा और पहुँच	Security aur access
+Security alerts	सुरक्षा अलर्ट	Security alerts
+Security settings	सुरक्षा सेटिंग	Security settings
+Select menu item	मेन्यू आइटम चुनें	Menu item chuno
+Send announcement	घोषणा भेजें	Announcement bhejo
+Send events to your own system.	अपने सिस्टम पर इवेंट भेजें।	Apne system par events bhejo.
+sent a reading	रीडिंग भेजी	Reading bheji
+Separate admin sign-in	अलग एडमिन साइन-इन	Alag admin sign-in
+Server errors (latest)	सर्वर त्रुटियाँ (ताज़ा)	Server errors (latest)
+Service	सेवा	Service
+Service health	सेवा स्थिति	Service health
+Settings groups	सेटिंग समूह	Settings groups
+Shadow style for cards	कार्ड की छाया शैली	Cards ka shadow style
+Shadows (elevation)	छाया (ऊँचाई)	Shadows (elevation)
+Share Mess RSVP	मेस RSVP साझा करें	Mess RSVP share karo
+Share the impact (meals served, people reached).	असर बताएँ (परोसे भोजन, पहुँचे लोग)।	Impact batao (meals served, log tak pahunch).
+Showing {a}–{b} of {n}	{n} में से {a}–{b}	{n} me se {a}–{b}
+Shown in the notification bell	सूचना घंटी में दिखेगा	Notification bell me dikhega
+Small	छोटा	Small
+Smart scale (kitchen)	स्मार्ट तराज़ू (रसोई)	Smart scale (kitchen)
+SMS service	SMS सेवा	SMS service
+Soft	हल्का	Soft
+Soon	जल्द	Jaldi
+Space between sections and inside cards	हिस्सों के बीच और कार्ड के अंदर जगह	Sections ke beech aur cards ke andar space
+Spacing (scale)	दूरी (पैमाना)	Spacing (scale)
+Special days are used by the forecast and the prep plan.	खास दिन पूर्वानुमान और तैयारी योजना में इस्तेमाल होते हैं।	Special days forecast aur prep plan me use hote hain.
+Stock by category	श्रेणी के अनुसार स्टॉक	Category ke hisaab se stock
+Stock movement	स्टॉक बदलाव	Stock movement
+Stock value (₹)	स्टॉक मूल्य (₹)	Stock value (₹)
+Stock value by item	चीज़ के अनुसार स्टॉक मूल्य	Item ke hisaab se stock value
+Strong	गहरा	Strong
+Surplus & pickup status	अतिरिक्त और पिकअप स्थिति	Surplus aur pickup status
+Surplus impact	अतिरिक्त भोजन का असर	Surplus impact
+Sync menu, sales and food prepared data.	मेन्यू, बिक्री और बने भोजन का डेटा सिंक करें।	Menu, sales aur prepared food ka data sync karo.
+System health	सिस्टम स्थिति	System health
+Temperature sensor	तापमान सेंसर	Temperature sensor
+The administrator has not listed features for this plan.	एडमिन ने इस प्लान की सुविधाएँ नहीं लिखीं।	Admin ne is plan ke features nahi likhe.
+The forecast appears once the model is trained and items have enough logs.	मॉडल प्रशिक्षित होने और पर्याप्त लॉग होने पर पूर्वानुमान दिखेगा।	Model train hone aur kaafi logs hone par forecast dikhega.
+Ticked automatically from today's records.	आज के रिकॉर्ड से अपने-आप टिक होता है।	Aaj ke records se apne-aap tick hota hai.
+Tips for a great story	अच्छी कहानी के सुझाव	Achhi story ke tips
+Today at a glance	आज एक नज़र में	Aaj ek nazar me
+Today's menu & production plan	आज का मेन्यू और उत्पादन योजना	Aaj ka menu aur production plan
+Today's prep plan	आज की तैयारी योजना	Aaj ka prep plan
+Top food providers (by meals)	शीर्ष भोजन प्रदाता (भोजन के अनुसार)	Top food providers (meals ke hisaab se)
+Top menu items	शीर्ष मेन्यू आइटम	Top menu items
+Top partners (NGOs)	शीर्ष पार्टनर (NGO)	Top partners (NGOs)
+Top waste reason.	बर्बादी का मुख्य कारण।	Waste ka main reason.
+total	कुल	total
+Total holidays	कुल छुट्टियाँ	Total holidays
+Total items	कुल चीज़ें	Total items
+Total meals	कुल भोजन	Total meals
+Total stock value	कुल स्टॉक मूल्य	Total stock value
+Total users	कुल उपयोगकर्ता	Total users
+Trace a batch	बैच ट्रेस करें	Batch trace karo
+Track food storage temperature (cold chain).	भोजन रखने का तापमान देखें (कोल्ड चेन)।	Food storage temperature track karo (cold chain).
+Two-step verification (TOTP)	दो-चरण सत्यापन (TOTP)	Two-step verification (TOTP)
+typical {n}	आम तौर पर {n}	Aam taur par {n}
+Upcoming (next 30 days)	आने वाले (अगले 30 दिन)	Upcoming (agle 30 din)
+Upcoming & actions	आने वाले और कार्रवाई	Upcoming aur actions
+Upcoming holidays	आने वाली छुट्टियाँ	Aane wali chhuttiyan
+Upcoming meals	आने वाले भोजन	Upcoming meals
+Upcoming pickups	आने वाले पिकअप	Upcoming pickups
+Update menu	मेन्यू अपडेट करें	Menu update karo
+Upgrade plan	प्लान बढ़ाएँ	Plan upgrade karo
+Urgent	ज़रूरी	Urgent
+usable batches not expiring in 3 days	3 दिन में एक्सपायर न होने वाले उपयोगी बैच	3 din me expire na hone wale usable batches
+Use {name} ({q} {u}) within {h} h to avoid waste.	बर्बादी से बचने के लिए {name} ({q} {u}) {h} घंटे में इस्तेमाल करें।	Waste se bachne ke liye {name} ({q} {u}) {h} ghante me use karo.
+Use part	कुछ हिस्सा इस्तेमाल करें	Kuch hissa use karo
+Verification & compliance	सत्यापन और अनुपालन	Verification aur compliance
+Verify organisations	संस्थाएँ सत्यापित करें	Organisations verify karo
+View AI recommendations	AI सुझाव देखें	AI recommendations dekho
+View all ({n})	सभी देखें ({n})	Sab dekho ({n})
+View all badges	सभी बैज देखें	Saare badges dekho
+View audit log	ऑडिट लॉग देखें	Audit log dekho
+View certificate	प्रमाणपत्र देखें	Certificate dekho
+View detailed AI analysis	विस्तृत AI विश्लेषण देखें	Detailed AI analysis dekho
+View detailed AI forecast	विस्तृत AI पूर्वानुमान देखें	Detailed AI forecast dekho
+View details	विवरण देखें	Details dekho
+View full audit log	पूरा ऑडिट लॉग देखें	Poora audit log dekho
+View full leaderboard	पूरा लीडरबोर्ड देखें	Poora leaderboard dekho
+View map	नक्शा देखें	Map dekho
+vs previous period	पिछली अवधि से	Pichhle period se
+waste	बर्बादी	waste
+Waste reduction summary	बर्बादी में कमी का सारांश	Waste reduction summary
+Waste risk alerts	बर्बादी जोखिम अलर्ट	Waste risk alerts
+Waste was {p} of prepared food in the last {n} days.	पिछले {n} दिनों में बने भोजन का {p} बर्बाद हुआ।	Pichhle {n} dino me prepared food ka {p} waste hua.
+Waste went down	बर्बादी घटी	Waste kam hua
+Waste went up	बर्बादी बढ़ी	Waste badha
+Weather in forecast	पूर्वानुमान में मौसम	Forecast me weather
+Web application (API)	वेब एप्लिकेशन (API)	Web application (API)
+What your current plan includes	आपके प्लान में क्या शामिल है	Aapke plan me kya shamil hai
+What-if: plan a different amount	अगर-तो: अलग मात्रा की योजना	What-if: alag quantity plan karo
+Who can pay	कौन भुगतान कर सकता है	Kaun pay kar sakta hai
+will eat	खाएँगे	khayenge
+with deliveries	डिलीवरी वाले	Deliveries wale
+Without a volunteer	बिना स्वयंसेवक	Bina volunteer
+You can restore items any time before they are deleted for good.	हमेशा के लिए मिटने से पहले आप कभी भी चीज़ें वापस ला सकते हैं।	Hamesha ke liye delete hone se pehle aap kabhi bhi items restore kar sakte ho.
+Your badges	आपके बैज	Aapke badges
+Your impact	आपका असर	Aapka impact
+Your impact certificate	आपका असर प्रमाणपत्र	Aapka impact certificate
+Your message appears here as you type.	लिखते समय आपका संदेश यहाँ दिखेगा।	Likhte waqt aapka message yahan dikhega.

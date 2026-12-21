@@ -1,0 +1,33 @@
+{
+  "name": "wasteless-ai",
+  "version": "1.24.0",
+  "waiVersion": "1.06",
+  "private": true,
+  "description": "WasteLess AI \u2013 AI-based food waste prediction and smart redistribution system (GCET MCA project, group A2-G11)",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch server/index.js",
+    "build": "node scripts/build.mjs",
+    "build:watch": "node scripts/build.mjs --watch",
+    "ai": "node -e \"import('./server/ai-launcher.js').then(m=>m.startAI())\"",
+    "i18n": "node scripts/i18n-extract.mjs && node scripts/i18n-build.mjs",
+    "create-admin": "node --disable-warning=ExperimentalWarning scripts/create-admin.js",
+    "load-test": "node scripts/load-test.mjs",
+    "security-check": "node scripts/security-check.mjs",
+    "prod-smoke": "node scripts/prod-smoke.mjs",
+    "export-postgres": "node --disable-warning=ExperimentalWarning scripts/export-postgres.mjs",
+    "pg-schema": "node scripts/pg-schema.mjs",
+    "test": "node --disable-warning=ExperimentalWarning --test tests/api.test.js tests/v102.test.js tests/v103.test.js tests/v104.test.js tests/v105.test.js tests/v106.test.js tests/v107.test.js tests/v108.test.js tests/schema-parity.test.js tests/v109.test.js tests/v111.test.js tests/v114.test.js tests/v119.test.js tests/v120.test.js tests/v121.test.js tests/v122.test.js tests/v124.test.js",
+    "setup-ai": "node scripts/setup-ai.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-icons": "^5.7.0"
+  }
+}

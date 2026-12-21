@@ -1,0 +1,443 @@
+# WAI v1.22: notifications, security center, profile, admin sign-in, assistant
+{a} by AI · {b} built-in	{a} AI से · {b} बिल्ट-इन	{a} AI se · {b} built-in
+{n} device(s)	{n} डिवाइस	{n} device
+{n} failed sign-in attempt(s) in the last 7 days	पिछले 7 दिनों में {n} असफल साइन-इन प्रयास	Pichhle 7 din me {n} failed sign-in koshish
+{n} messages	{n} संदेश	{n} messages
+{n} other device(s)	{n} अन्य डिवाइस	{n} aur device
+{n} recovery code(s) left	{n} रिकवरी कोड बाकी	{n} recovery code baaki
+{n} unread	{n} अपठित	{n} unread
+{n} updated	{n} अपडेट हुए	{n} update hue
+<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>	<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>	<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5"/></svg>	<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5"/></svg>	<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5"/></svg>
+<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>	<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>	<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>	<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>	<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>
+<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 1 1 3 3L7 19l-4 1 1-4z"/></svg>	<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 1 1 3 3L7 19l-4 1 1-4z"/></svg>	<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 1 1 3 3L7 19l-4 1 1-4z"/></svg>
+<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>	<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>	<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5"/></svg>	<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5"/></svg>	<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5"/></svg>
+<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>	<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>	<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8z"/></svg>	<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8z"/></svg>	<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8z"/></svg>
+<svg viewBox="0 0 48 48" width="34" height="34"><rect x="9" y="14" width="30" height="22" rx="9" fill="#073d32"/><circle cx="18.5" cy="25" r="3" fill="#a4f05a"/><circle cx="29.5" cy="25" r="3" fill="#a4f05a"/><path d="M24 14V9" stroke="#073d32" stroke-width="2.5"/><circle cx="24" cy="8" r="2.5" fill="#269b45"/></svg>	<svg viewBox="0 0 48 48" width="34" height="34"><rect x="9" y="14" width="30" height="22" rx="9" fill="#073d32"/><circle cx="18.5" cy="25" r="3" fill="#a4f05a"/><circle cx="29.5" cy="25" r="3" fill="#a4f05a"/><path d="M24 14V9" stroke="#073d32" stroke-width="2.5"/><circle cx="24" cy="8" r="2.5" fill="#269b45"/></svg>	<svg viewBox="0 0 48 48" width="34" height="34"><rect x="9" y="14" width="30" height="22" rx="9" fill="#073d32"/><circle cx="18.5" cy="25" r="3" fill="#a4f05a"/><circle cx="29.5" cy="25" r="3" fill="#a4f05a"/><path d="M24 14V9" stroke="#073d32" stroke-width="2.5"/><circle cx="24" cy="8" r="2.5" fill="#269b45"/></svg>
+1 hour	1 घंटा	1 ghanta
+15 minutes	15 मिनट	15 minute
+2FA status	2FA स्थिति	2FA status
+30 minutes	30 मिनट	30 minute
+4 hours	4 घंटे	4 ghante
+A copy of your account data as a file.	आपके खाते के डेटा की एक फ़ाइल।	Aapke account data ki ek file.
+A second address, not your sign-in email.	दूसरा पता, साइन-इन ईमेल नहीं।	Doosra address, sign-in email nahi.
+Access level	पहुँच स्तर	Access level
+Account & Verification	खाता और सत्यापन	Account aur Verification
+Account Activity	खाते की गतिविधि	Account activity
+Account ID	खाता आईडी	Account ID
+Account locked	खाता लॉक	Account lock
+Account Recovery	खाता रिकवरी	Account recovery
+Account safety	खाते की सुरक्षा	Account safety
+Account Security	खाते की सुरक्षा	Account security
+Account Security Summary	खाता सुरक्षा सारांश	Account security summary
+Actions after confirmation	पुष्टि के बाद कार्य	Confirmation ke baad actions
+Active Devices	सक्रिय डिवाइस	Active devices
+Active Sessions	सक्रिय सत्र	Active sessions
+Active Sessions & Devices	सक्रिय सत्र और डिवाइस	Active sessions aur devices
+Add a phone number first	पहले फ़ोन नंबर जोड़ें	Pehle phone number add karein
+Add in My profile	मेरी प्रोफ़ाइल में जोड़ें	My profile me add karein
+Administrator account	एडमिन खाता	Admin account
+AI action audit log	AI कार्य ऑडिट लॉग	AI action audit log
+AI Assistant	AI सहायक	AI Assistant
+AI can answer general questions and guide you. For account-specific help, please	AI सामान्य प्रश्नों के उत्तर देकर मार्गदर्शन कर सकता है। खाते से जुड़ी मदद के लिए कृपया	AI general sawalon ke jawab dekar guide kar sakta hai. Account wali help ke liye please
+AI control center	AI नियंत्रण केंद्र	AI control center
+AI provider	AI प्रदाता	AI provider
+All Notifications	सभी सूचनाएँ	All notifications
+always on	हमेशा चालू	hamesha on
+An extra code from an authenticator app at sign-in.	साइन-इन पर ऑथेंटिकेटर ऐप से एक अतिरिक्त कोड।	Sign-in par authenticator app se ek extra code.
+Answers use the connected AI provider and your real records.	उत्तर जुड़े AI प्रदाता और आपके असली रिकॉर्ड से बनते हैं।	Jawab connected AI provider aur aapke asli records se bante hain.
+Any organisations waiting for verification?	क्या कोई संगठन सत्यापन के इंतज़ार में है?	Koi organisation verification ke intezaar me hai?
+Any time	कभी भी	Kabhi bhi
+Anything expiring today?	आज कुछ समाप्त हो रहा है?	Aaj kuchh expire ho raha hai?
+Ask me about forecasts, waste, donations, pickups, reports or how to get started. I only use your own organisation’s records.	मुझसे पूर्वानुमान, बर्बादी, दान, पिकअप, रिपोर्ट या शुरुआत के बारे में पूछें। मैं केवल आपके संगठन के रिकॉर्ड इस्तेमाल करता हूँ।	Mujhse forecast, waste, donation, pickup, report ya shuruaat ke baare me poochhein. Main sirf aapke organisation ke records use karta hoon.
+asks first	पहले पूछता है	pehle poochhta hai
+Assistant actions are turned off	सहायक के कार्य बंद हैं	Assistant actions band hain
+Assistant on	सहायक चालू	Assistant on
+Assistant settings	सहायक सेटिंग	Assistant settings
+At least 8 characters	कम से कम 8 अक्षर	Kam se kam 8 characters
+Attach a file	फ़ाइल जोड़ें	File attach karein
+Attach a file to analyse (CSV, Excel, PDF, text, photo)	जाँच के लिए फ़ाइल जोड़ें (CSV, Excel, PDF, टेक्स्ट, फ़ोटो)	Analyse karne ke liye file attach karein (CSV, Excel, PDF, text, photo)
+Attach a photo or video to edit with AI Studio	AI स्टूडियो से बदलने के लिए फ़ोटो या वीडियो जोड़ें	AI Studio se edit karne ke liye photo ya video attach karein
+Authenticator app connected	ऑथेंटिकेटर ऐप जुड़ा	Authenticator app connected
+Available AI tools	उपलब्ध AI टूल	Available AI tools
+average {n} ms	औसत {n} ms	average {n} ms
+Backup codes	बैकअप कोड	Backup codes
+Based on	आधार	Iske aadhar par
+Built-in answers are used	बिल्ट-इन उत्तर इस्तेमाल होते हैं	Built-in jawab use hote hain
+by AI provider	AI प्रदाता से	AI provider se
+Canteen	कैंटीन	Canteen
+Change email	ईमेल बदलें	Email badlein
+Change Password	पासवर्ड बदलें	Password badlein
+Change sign-in email	साइन-इन ईमेल बदलें	Sign-in email badlein
+Changing it removes the “verified” mark until you verify again.	बदलने पर “सत्यापित” निशान फिर से सत्यापन तक हट जाता है।	Badalne par “verified” mark dobara verify karne tak hat jata hai.
+Characters are counted instead of tokens: the exact token count and cost come from your AI provider’s own dashboard.	टोकन की जगह अक्षर गिने जाते हैं: सही टोकन संख्या और लागत आपके AI प्रदाता के डैशबोर्ड से मिलती है।	Tokens ki jagah characters gine jaate hain: sahi token count aur cost aapke AI provider ke dashboard se milti hai.
+Characters sent / received · 30 days	भेजे / मिले अक्षर · 30 दिन	Bheje / mile characters · 30 din
+Check my verification status	मेरी सत्यापन स्थिति देखें	Meri verification status check karo
+Choose at least 5 minutes	कम से कम 5 मिनट चुनें	Kam se kam 5 minute chunein
+Choose helpful or not helpful	उपयोगी या अनुपयोगी चुनें	Helpful ya not helpful chunein
+Choose how and what you want to receive.	चुनें कि आप क्या और कैसे पाना चाहते हैं।	Chunein ki aap kya aur kaise paana chahte hain.
+City, state and country	शहर, राज्य और देश	City, state aur country
+Clear all	सब साफ़ करें	Sab clear karein
+Clear all notifications?	सभी सूचनाएँ साफ़ करें?	Sabhi notifications clear karein?
+Clear this chat?	यह चैट साफ़ करें?	Ye chat clear karein?
+Cleared	साफ़ हुआ	Clear ho gaya
+Compare this month with last month	इस महीने की तुलना पिछले महीने से करें	Is mahine ko pichhle mahine se compare karo
+Confirm new password	नया पासवर्ड दोबारा लिखें	Naya password confirm karein
+Confirm with your password	अपने पासवर्ड से पुष्टि करें	Apne password se confirm karein
+Conversation history	बातचीत का इतिहास	Conversation history
+Conversation not found	बातचीत नहीं मिली	Conversation nahi mili
+Conversations kept	रखी गई बातचीत	Rakhi gayi conversations
+Could not copy	कॉपी नहीं हो सका	Copy nahi ho saka
+Could not hear you. Check microphone permission.	आवाज़ नहीं सुनाई दी। माइक्रोफ़ोन की अनुमति देखें।	Awaaz nahi suni. Microphone permission check karein.
+Could not load your preferences.	आपकी पसंद लोड नहीं हो सकी।	Aapki preferences load nahi ho saki.
+Critical alerts on your phone.	आपके फ़ोन पर ज़रूरी अलर्ट।	Aapke phone par critical alerts.
+Ctrl + and Ctrl − change only this panel.	Ctrl + और Ctrl − केवल यह पैनल बदलते हैं।	Ctrl + aur Ctrl − sirf ye panel badalte hain.
+Current device	यह डिवाइस	Current device
+Danger Zone	खतरे का क्षेत्र	Danger zone
+Date range	तारीख सीमा	Date range
+Deeper questions about a file need an AI provider; the administrator can connect one in Integrations.	फ़ाइल पर गहरे प्रश्नों के लिए AI प्रदाता चाहिए; एडमिन इंटीग्रेशन में जोड़ सकते हैं।	File par deep sawalon ke liye AI provider chahiye; admin Integrations me connect kar sakte hain.
+Delete {n} notification(s)?	{n} सूचनाएँ हटाएँ?	{n} notifications delete karein?
+Delete account	खाता हटाएँ	Account delete karein
+Delete conversation	बातचीत हटाएँ	Conversation delete karein
+Delete selected	चुनी हुई हटाएँ	Selected delete karein
+Delete this conversation?	यह बातचीत हटाएँ?	Ye conversation delete karein?
+Delete your account?	अपना खाता हटाएँ?	Apna account delete karein?
+Device & browser	डिवाइस और ब्राउज़र	Device aur browser
+Device signed out	डिवाइस साइन आउट हुआ	Device sign out ho gaya
+Devices that are signed in to your account.	आपके खाते में साइन-इन डिवाइस।	Aapke account me signed-in devices.
+Disable 2FA	2FA बंद करें	2FA band karein
+Do this now?	अभी करें?	Abhi karein?
+Edit a photo or video	फ़ोटो या वीडियो बदलें	Photo ya video edit karein
+Edit in Organisation profile	संगठन प्रोफ़ाइल में बदलें	Organisation profile me edit karein
+Edit Profile	प्रोफ़ाइल बदलें	Profile edit karein
+Email address	ईमेल पता	Email address
+Email and SMS alerts need the administrator to connect email or SMS in Integrations.	ईमेल और SMS अलर्ट के लिए एडमिन को इंटीग्रेशन में ईमेल या SMS जोड़ना होगा।	Email aur SMS alerts ke liye admin ko Integrations me email ya SMS connect karna hoga.
+Email is not connected yet	ईमेल अभी जुड़ा नहीं है	Email abhi connected nahi hai
+Email is not connected yet. The administrator can set it up in Integrations.	ईमेल अभी जुड़ा नहीं है। एडमिन इसे इंटीग्रेशन में सेट कर सकते हैं।	Email abhi connected nahi hai. Admin ise Integrations me set kar sakte hain.
+Email is not set up by the administrator yet.	एडमिन ने अभी ईमेल सेट नहीं किया है।	Admin ne abhi email set nahi kiya hai.
+Email or SMS verification works once the administrator connects email or SMS in Integrations.	ईमेल या SMS सत्यापन तभी चलेगा जब एडमिन इंटीग्रेशन में ईमेल या SMS जोड़ें।	Email ya SMS verification tabhi chalega jab admin Integrations me email ya SMS connect karein.
+Enter a valid email address	सही ईमेल पता लिखें	Sahi email address likhein
+Enter the 6 digits	6 अंक लिखें	6 digits likhein
+Enter the 6-digit code	6 अंकों का कोड लिखें	6-digit code likhein
+Enter the 6-digit code the app shows	ऐप में दिखा 6 अंकों का कोड लिखें	App me dikha 6-digit code likhein
+Error log	त्रुटि लॉग	Error log
+Errors · 30 days	त्रुटियाँ · 30 दिन	Errors · 30 din
+Errors today	आज की त्रुटियाँ	Aaj ke errors
+Even if your password leaks, nobody can sign in without the code from your phone.	पासवर्ड लीक होने पर भी आपके फ़ोन के कोड के बिना कोई साइन-इन नहीं कर सकता।	Password leak ho jaye tab bhi aapke phone ke code ke bina koi sign in nahi kar sakta.
+Every device including this one is signed out.	यह डिवाइस समेत हर डिवाइस साइन आउट होगा।	Is device samet har device sign out hoga.
+Every notification is removed from your list. This cannot be undone.	हर सूचना आपकी सूची से हटेगी। यह वापस नहीं होगा।	Har notification aapki list se hat jayega. Ye wapas nahi hoga.
+Explain my current plan	मेरा मौजूदा प्लान समझाएँ	Mera current plan samjhao
+Explain this pickup request	यह पिकअप अनुरोध समझाएँ	Ye pickup request samjhao
+Explain tomorrow’s forecast	कल का पूर्वानुमान समझाएँ	Kal ka forecast samjhao
+Failed login attempt	असफल लॉगिन प्रयास	Failed login koshish
+Feedback · 30 days	प्रतिक्रिया · 30 दिन	Feedback · 30 din
+Files (CSV, Excel, PDF, text, photo)	फ़ाइलें (CSV, Excel, PDF, टेक्स्ट, फ़ोटो)	Files (CSV, Excel, PDF, text, photo)
+Files are turned off for the assistant	सहायक के लिए फ़ाइलें बंद हैं	Assistant ke liye files band hain
+Files up to 5 MB can be read here	यहाँ 5 MB तक की फ़ाइलें पढ़ी जा सकती हैं	Yahan 5 MB tak ki files padhi ja sakti hain
+Food Donation	भोजन दान	Food donation
+Food providers and NGOs see the pages of their own organisation only. Data of other organisations is never shown.	खाद्य प्रदाता और NGO केवल अपने संगठन के पेज देखते हैं। दूसरे संगठनों का डेटा कभी नहीं दिखता।	Food providers aur NGOs sirf apne organisation ke pages dekhte hain. Doosre organisations ka data kabhi nahi dikhta.
+Food Safety & Recalls	खाद्य सुरक्षा और रिकॉल	Food safety aur recalls
+Full name	पूरा नाम	Poora naam
+Full platform access	पूरे प्लेटफ़ॉर्म की पहुँच	Poore platform ka access
+Google account not linked	Google खाता जुड़ा नहीं	Google account linked nahi
+Google Authenticator, Microsoft Authenticator or similar	Google Authenticator, Microsoft Authenticator या ऐसा ही	Google Authenticator, Microsoft Authenticator ya waisa hi
+Google sign-in is not set up	Google साइन-इन सेट नहीं है	Google sign-in set nahi hai
+Helpful	उपयोगी	Helpful
+helpful / not helpful	उपयोगी / अनुपयोगी	helpful / not helpful
+Hi! I’m WasteLess AI Assistant	नमस्ते! मैं WasteLess AI सहायक हूँ	Namaste! Main WasteLess AI Assistant hoon
+Hi! I'm WasteLess AI Assistant. Ask me anything about food waste reduction, demand forecasting, donations or joining our network.	नमस्ते! मैं WasteLess AI सहायक हूँ। भोजन की बर्बादी कम करने, माँग के पूर्वानुमान, दान या हमारे नेटवर्क से जुड़ने के बारे में कुछ भी पूछें।	Namaste! Main WasteLess AI Assistant hoon. Food waste kam karne, demand forecasting, donation ya hamare network se judne ke baare me kuchh bhi poochhein.
+How accurate is the model?	मॉडल कितना सटीक है?	Model kitna accurate hai?
+How can I join as an NGO?	मैं NGO के रूप में कैसे जुड़ूँ?	Main NGO ke roop me kaise judoon?
+How do I reset my password?	पासवर्ड कैसे रीसेट करूँ?	Password kaise reset karoon?
+How do I upload my FSSAI licence?	FSSAI लाइसेंस कैसे अपलोड करूँ?	FSSAI licence kaise upload karoon?
+How does food forecasting work?	भोजन पूर्वानुमान कैसे काम करता है?	Food forecasting kaise kaam karta hai?
+How long does verification take?	सत्यापन में कितना समय लगता है?	Verification me kitna time lagta hai?
+How many meals did we receive this month?	इस महीने हमें कितने भोजन मिले?	Is mahine humein kitne meals mile?
+How much should I cook today?	आज कितना पकाऊँ?	Aaj kitna pakaoon?
+How the app looks and talks to you.	ऐप कैसा दिखे और कैसे बात करे।	App kaisa dikhe aur kaise baat kare.
+I have extra food to donate.	मेरे पास दान के लिए अतिरिक्त भोजन है।	Mere paas donate karne ke liye extra khana hai.
+I saved them	मैंने सहेज लिए	Maine save kar liye
+If this was not you, change your password and turn on two-step verification.	अगर यह आप नहीं थे, तो पासवर्ड बदलें और दो-चरणीय सत्यापन चालू करें।	Agar ye aap nahi the, to password badlein aur two-step verification on karein.
+Important	महत्वपूर्ण	Important
+Important updates by email.	ज़रूरी अपडेट ईमेल से।	Zaroori updates email se.
+IP address	IP पता	IP address
+Is my waste going up or down?	मेरी बर्बादी बढ़ रही है या घट रही है?	Mera waste badh raha hai ya ghat raha hai?
+It did not work: {e}	यह नहीं हुआ: {e}	Ye nahi hua: {e}
+Keep chats for (days, 0 = keep)	चैट कितने दिन रखें (0 = रखें)	Chats kitne din rakhein (0 = rakho)
+Key permissions	मुख्य अनुमतियाँ	Key permissions
+Kitchen / organisation details	रसोई / संगठन विवरण	Kitchen / organisation details
+Larger	बड़ा	Bada
+Last Successful Login	आख़िरी सफल लॉगिन	Last successful login
+Last updated	आख़िरी अपडेट	Last updated
+Limited admin access	सीमित एडमिन पहुँच	Limited admin access
+List 30 meals as surplus for 3 hours	30 भोजन 3 घंटे के लिए अतिरिक्त सूचीबद्ध करें	30 meals 3 ghante ke liye surplus list karo
+Locked after 5 tries	5 प्रयासों के बाद लॉक	5 koshish ke baad lock
+Log out everywhere	हर जगह से लॉग आउट	Har jagah se log out
+Log out from all devices, including this one	इस डिवाइस समेत सभी से लॉग आउट	Is device samet sabse log out
+login	लॉगिन	login
+Login Activity	लॉगिन गतिविधि	Login activity
+Logout from all devices	सभी डिवाइस से लॉग आउट	Sabhi devices se logout
+Logout from other devices	दूसरे डिवाइस से लॉग आउट	Doosre devices se logout
+Made when two-step verification is turned on	दो-चरणीय सत्यापन चालू करने पर बनते हैं	Two-step verification on karne par bante hain
+Main	मुख्य	Main
+Make a waste report PDF	बर्बादी रिपोर्ट PDF बनाओ	Waste report PDF banao
+Make new backup codes?	नए बैकअप कोड बनाएँ?	Naye backup codes banayein?
+Make new codes	नए कोड बनाएँ	Naye codes banayein
+Manage category preferences	श्रेणी पसंद प्रबंधित करें	Category preferences manage karein
+Manage security	सुरक्षा प्रबंधित करें	Security manage karein
+Manage your profile, account details, role, activity and preferences.	अपनी प्रोफ़ाइल, खाता विवरण, भूमिका, गतिविधि और पसंद प्रबंधित करें।	Apni profile, account details, role, activity aur preferences manage karein.
+Manager — can change organisation settings and staff	मैनेजर — संगठन सेटिंग और स्टाफ़ बदल सकते हैं	Manager — organisation settings aur staff badal sakte hain
+Mark all as read	सभी को पढ़ा हुआ करें	Sab ko read mark karein
+Mark as important	महत्वपूर्ण चिह्नित करें	Important mark karein
+Mark as read	पढ़ा हुआ करें	Read mark karein
+Mark as unread	अपठित करें	Unread mark karein
+Mark important	महत्वपूर्ण करें	Important karein
+Member since	सदस्य बने	Member since
+Messages & Support	संदेश और सहायता	Messages aur support
+Messages per signed-in user per day	साइन-इन उपयोगकर्ता प्रति दिन संदेश	Signed-in user ke roz ke messages
+Messages per website visitor per day	वेबसाइट आगंतुक प्रति दिन संदेश	Website visitor ke roz ke messages
+More actions	और विकल्प	Aur actions
+My profile	मेरी प्रोफ़ाइल	My profile
+Needs attention	ध्यान चाहिए	Dhyaan chahiye
+Needs your password and typing DELETE.	आपका पासवर्ड और DELETE लिखना ज़रूरी है।	Aapka password aur DELETE likhna zaroori hai.
+Never	कभी नहीं	Kabhi nahi
+New backup codes	नए बैकअप कोड	Naye backup codes
+New conversation	नई बातचीत	Nayi conversation
+New email address	नया ईमेल पता	Naya email address
+New notification	नई सूचना	Naya notification
+New updates about your account, food and pickups appear here.	आपके खाते, भोजन और पिकअप के नए अपडेट यहाँ दिखेंगे।	Aapke account, khane aur pickups ke naye updates yahan dikhenge.
+NGO / organisation details	NGO / संगठन विवरण	NGO / organisation details
+NGO / organisation name	NGO / संगठन का नाम	NGO / organisation ka naam
+No actions yet	अभी कोई कार्य नहीं	Abhi koi action nahi
+No activity recorded yet.	अभी कोई गतिविधि दर्ज नहीं।	Abhi koi activity record nahi.
+No AI provider is connected. Built-in answers use your real records.	कोई AI प्रदाता नहीं जुड़ा। बिल्ट-इन उत्तर आपके असली रिकॉर्ड से बनते हैं।	Koi AI provider connected nahi. Built-in jawab aapke asli records se bante hain.
+No documents uploaded yet.	अभी कोई दस्तावेज़ अपलोड नहीं।	Abhi koi document upload nahi.
+No errors	कोई त्रुटि नहीं	Koi error nahi
+No notifications here	यहाँ कोई सूचना नहीं	Yahan koi notification nahi
+No photo	कोई फ़ोटो नहीं	Koi photo nahi
+No saved conversations yet.	अभी कोई सहेजी बातचीत नहीं।	Abhi koi saved conversation nahi.
+No sign-ins recorded yet	अभी कोई साइन-इन दर्ज नहीं	Abhi koi sign-in record nahi
+No text could be read from this PDF. It may be a scanned image; a photo-reading (OCR) service is needed for that.	इस PDF से कोई टेक्स्ट नहीं पढ़ा जा सका। यह स्कैन की गई इमेज हो सकती है; उसके लिए फ़ोटो-पढ़ने (OCR) की सेवा चाहिए।	Is PDF se koi text nahi padha ja saka. Ye scanned image ho sakti hai; uske liye photo-reading (OCR) service chahiye.
+No use yet	अभी उपयोग नहीं	Abhi use nahi
+Not helpful	उपयोगी नहीं	Not helpful
+Not verified yet	अभी सत्यापित नहीं	Abhi verified nahi
+Nothing here.	यहाँ कुछ नहीं।	Yahan kuchh nahi.
+Nothing to answer again	फिर से उत्तर देने को कुछ नहीं	Dobara jawab dene ko kuchh nahi
+Notification	सूचना	Notification
+Notification categories	सूचना श्रेणियाँ	Notification categories
+Notification not found	सूचना नहीं मिली	Notification nahi mila
+Notification preferences	सूचना पसंद	Notification preferences
+Notification settings	सूचना सेटिंग	Notification settings
+Noto Sans Devanagari	Noto Sans Devanagari	Noto Sans Devanagari
+Numbers come from your real records. Forecasts are AI estimates. Changes happen only after you confirm.	आँकड़े आपके असली रिकॉर्ड से आते हैं। पूर्वानुमान AI के अनुमान हैं। बदलाव आपकी पुष्टि के बाद ही होते हैं।	Numbers aapke asli records se aate hain. Forecast AI ke andaaze hain. Badlav aapke confirm karne ke baad hi hote hain.
+One lowercase letter (a–z)	एक छोटा अक्षर (a–z)	Ek chhota letter (a–z)
+One number (0–9)	एक अंक (0–9)	Ek number (0–9)
+One uppercase letter (A–Z)	एक बड़ा अक्षर (A–Z)	Ek bada letter (A–Z)
+Only a manager of your organisation can change these details.	ये विवरण केवल आपके संगठन के मैनेजर बदल सकते हैं।	Ye details sirf aapke organisation ka manager badal sakta hai.
+Only administrators with settings permission can change these.	इन्हें केवल सेटिंग अनुमति वाले एडमिन बदल सकते हैं।	Inhe sirf settings permission wale admin badal sakte hain.
+Only an administrator can change a role or account status.	भूमिका या खाता स्थिति केवल एडमिन बदल सकते हैं।	Role ya account status sirf admin badal sakta hai.
+Only for this panel.	केवल इस पैनल के लिए।	Sirf is panel ke liye.
+Open Integrations	इंटीग्रेशन खोलें	Integrations kholein
+Organisation type	संगठन का प्रकार	Organisation type
+Organisation verification	संगठन सत्यापन	Organisation verification
+Other devices are signed out after a change.	बदलाव के बाद दूसरे डिवाइस साइन आउट हो जाते हैं।	Badlav ke baad doosre devices sign out ho jaate hain.
+Page	पेज	Page
+Pages where it is used · 30 days	जिन पेजों पर उपयोग हुआ · 30 दिन	Jin pages par use hua · 30 din
+Password must have:	पासवर्ड में होना चाहिए:	Password me hona chahiye:
+Payments & Billing	भुगतान और बिलिंग	Payments aur billing
+Personal Information	व्यक्तिगत जानकारी	Personal information
+Phone number	फ़ोन नंबर	Phone number
+Photo must be 2 MB or smaller	फ़ोटो 2 MB या छोटी होनी चाहिए	Photo 2 MB ya chhoti honi chahiye
+Pickup & Delivery	पिकअप और डिलीवरी	Pickup aur delivery
+Plan my pickups for today	आज के मेरे पिकअप की योजना बनाओ	Aaj ke mere pickups plan karo
+Please confirm to clear all notifications	सभी सूचनाएँ साफ़ करने के लिए पुष्टि करें	Sab notifications clear karne ke liye confirm karein
+Please log in to share files with the assistant	सहायक को फ़ाइल देने के लिए लॉग इन करें	Assistant ko file dene ke liye log in karein
+Powered by WasteLess AI	WasteLess AI द्वारा संचालित	Powered by WasteLess AI
+Privacy & Preferences	गोपनीयता और पसंद	Privacy aur preferences
+Profile Overview	प्रोफ़ाइल सारांश	Profile overview
+Provider, model and API key are set in Integrations → AI. Keys are kept on the server and are never sent to browsers.	प्रदाता, मॉडल और API कुंजी इंटीग्रेशन → AI में सेट होते हैं। कुंजियाँ सर्वर पर रहती हैं और ब्राउज़र को कभी नहीं भेजी जातीं।	Provider, model aur API key Integrations → AI me set hote hain. Keys server par rehti hain aur browser ko kabhi nahi bheji jaati.
+Quick Actions	त्वरित कार्य	Quick actions
+Recovery email	रिकवरी ईमेल	Recovery email
+Recovery phone	रिकवरी फ़ोन	Recovery phone
+Registered address	पंजीकृत पता	Registered address
+Registration / 80G	पंजीकरण / 80G	Registration / 80G
+Remove from important	महत्वपूर्ण से हटाएँ	Important se hatayein
+Remove your photo?	अपनी फ़ोटो हटाएँ?	Apni photo hatayein?
+Report a problem with a pickup	पिकअप की समस्या बताएँ	Pickup ki problem report karo
+Reports & analytics	रिपोर्ट और विश्लेषण	Reports aur analytics
+Requests · 30 days	अनुरोध · 30 दिन	Requests · 30 din
+Requests today	आज के अनुरोध	Aaj ki requests
+Restaurant / kitchen name	रेस्तरां / रसोई का नाम	Restaurant / kitchen ka naam
+Role & Permissions	भूमिका और अनुमतियाँ	Role aur permissions
+Same as my country	मेरे देश जैसा	Mere desh jaisa
+Save Changes	बदलाव सहेजें	Changes save karein
+Save these backup codes now	ये बैकअप कोड अभी सहेजें	Ye backup codes abhi save karein
+Scan this QR code with Google Authenticator or Microsoft Authenticator, or type the key:	यह QR कोड Google Authenticator या Microsoft Authenticator से स्कैन करें, या कुंजी लिखें:	Ye QR code Google Authenticator ya Microsoft Authenticator se scan karein, ya key likhein:
+Screen size	स्क्रीन आकार	Screen size
+Search IP or device…	IP या डिवाइस खोजें…	IP ya device search karein…
+Search notifications	सूचनाएँ खोजें	Notifications search karein
+Security email alerts	सुरक्षा ईमेल अलर्ट	Security email alerts
+Security sections	सुरक्षा भाग	Security sections
+Select all on this page	इस पेज के सभी चुनें	Is page ke sab select karein
+Send code	कोड भेजें	Code bhejein
+Service area	सेवा क्षेत्र	Service area
+Session timeout	सत्र समय सीमा	Session timeout
+Several failed sign-in attempts on your account. If this was not you, change your password.	आपके खाते पर कई असफल साइन-इन प्रयास हुए। अगर यह आप नहीं थे, तो पासवर्ड बदलें।	Aapke account par kai failed sign-in koshish hui. Agar ye aap nahi the, to password badlein.
+Show new registrations	नए पंजीकरण दिखाओ	Naye registrations dikhao
+Show today’s pickups	आज के पिकअप दिखाओ	Aaj ke pickups dikhao
+Showing {a}–{b} of {n} notifications	{n} में से {a}–{b} सूचनाएँ	{n} me se {a}–{b} notifications
+Sign out after this long with no activity.	इतनी देर कोई गतिविधि न होने पर साइन आउट।	Itni der koi activity na ho to sign out.
+Sign out this device?	इस डिवाइस को साइन आउट करें?	Is device ko sign out karein?
+Sign-in alerts, password changes and locked account.	साइन-इन अलर्ट, पासवर्ड बदलाव और लॉक खाता।	Sign-in alerts, password badlav aur locked account.
+Sign-ins are recorded from this version onwards.	साइन-इन इस संस्करण से दर्ज होते हैं।	Sign-ins is version se record hote hain.
+Smaller	छोटा	Chhota
+SMS is not connected yet	SMS अभी जुड़ा नहीं है	SMS abhi connected nahi hai
+SMS is not connected yet. The administrator can set it up in Integrations.	SMS अभी जुड़ा नहीं है। एडमिन इसे इंटीग्रेशन में सेट कर सकते हैं।	SMS abhi connected nahi hai. Admin ise Integrations me set kar sakte hain.
+SMS is not set up by the administrator yet.	एडमिन ने अभी SMS सेट नहीं किया है।	Admin ne abhi SMS set nahi kiya hai.
+Sound, email, SMS and categories.	आवाज़, ईमेल, SMS और श्रेणियाँ।	Sound, email, SMS aur categories.
+Sound: OFF	आवाज़: बंद	Sound: OFF
+Sound: ON	आवाज़: चालू	Sound: ON
+Staff — daily work, no settings	स्टाफ़ — रोज़ का काम, सेटिंग नहीं	Staff — roz ka kaam, settings nahi
+Successful	सफल	Successful
+Successful login	सफल लॉगिन	Successful login
+Suggest a donation from expiring stock	समाप्त होते स्टॉक से दान सुझाओ	Expire hote stock se donation suggest karo
+Summarise food waste this month	इस महीने की भोजन बर्बादी का सारांश दो	Is mahine ke food waste ka summary do
+Summarise last week	पिछले हफ़्ते का सारांश दो	Pichhle hafte ka summary do
+Summarise this file and point out anything important.	इस फ़ाइल का सारांश दो और ज़रूरी बातें बताओ।	Is file ka summary do aur zaroori baatein batao.
+Switch to dark	डार्क पर बदलें	Dark par badlein
+Switch to light	लाइट पर बदलें	Light par badlein
+System Updates	सिस्टम अपडेट	System updates
+Tap a category to filter	छाँटने के लिए श्रेणी चुनें	Filter ke liye category chunein
+Temple / langar	मंदिर / लंगर	Temple / langar
+Thanks for the feedback	प्रतिक्रिया के लिए धन्यवाद	Feedback ke liye shukriya
+The AI provider did not answer, so this is a built-in answer.	AI प्रदाता ने उत्तर नहीं दिया, इसलिए यह बिल्ट-इन उत्तर है।	AI provider ne jawab nahi diya, isliye ye built-in jawab hai.
+The assistant is turned off for your account type	आपके खाते के प्रकार के लिए सहायक बंद है	Aapke account type ke liye assistant band hai
+The browser did not allow desktop notifications.	ब्राउज़र ने डेस्कटॉप सूचनाओं की अनुमति नहीं दी।	Browser ne desktop notifications allow nahi kiye.
+The chart fills in as people use the assistant.	लोग सहायक इस्तेमाल करेंगे तो चार्ट भरेगा।	Log assistant use karenge to chart bharega.
+The messages of this conversation are removed.	इस बातचीत के संदेश हटा दिए जाएँगे।	Is conversation ke messages hata diye jayenge.
+The place of a sign-in is not looked up; only the IP address is shown.	साइन-इन की जगह नहीं खोजी जाती; केवल IP पता दिखता है।	Sign-in ki jagah nahi dhoondi jaati; sirf IP address dikhta hai.
+They are removed from your list only.	ये केवल आपकी सूची से हटेंगी।	Ye sirf aapki list se hatenge.
+This changes your real data. You can see the result on the page after it is done.	इससे आपका असली डेटा बदलेगा। होने के बाद नतीजा पेज पर दिखेगा।	Isse aapka asli data badlega. Hone ke baad result page par dikhega.
+This device is already signed out	यह डिवाइस पहले ही साइन आउट है	Ye device pehle hi sign out hai
+This email is already used by another account	यह ईमेल दूसरे खाते में इस्तेमाल हो रहा है	Ye email doosre account me use ho raha hai
+This needs your confirmation	इसके लिए आपकी पुष्टि चाहिए	Iske liye aapka confirmation chahiye
+Tools only read or change the signed-in person’s own organisation, with the same checks as the pages. Tools that change data always ask for confirmation first.	टूल केवल साइन-इन व्यक्ति के अपने संगठन का डेटा पढ़ते या बदलते हैं, पेजों जैसी ही जाँच के साथ। डेटा बदलने वाले टूल पहले पुष्टि माँगते हैं।	Tools sirf signed-in vyakti ke apne organisation ka data padhte ya badalte hain, pages jaisi jaanch ke saath. Data badalne wale tools pehle confirmation maangte hain.
+Try again	फिर कोशिश करें	Dobara koshish karein
+Try asking:	पूछकर देखें:	Ye poochh kar dekhein:
+Turn on two-step verification first	पहले दो-चरणीय सत्यापन चालू करें	Pehle two-step verification on karein
+Turn the assistant on or off, set limits and see real usage, feedback, errors and actions.	सहायक चालू या बंद करें, सीमाएँ तय करें और असली उपयोग, प्रतिक्रिया, त्रुटियाँ और कार्य देखें।	Assistant on ya off karein, limits set karein aur asli usage, feedback, errors aur actions dekhein.
+Two-Factor Authentication	दो-चरणीय सत्यापन	Two-factor authentication
+Two-Factor Authentication (2FA)	दो-चरणीय सत्यापन (2FA)	Two-factor authentication (2FA)
+Type DELETE to confirm	पुष्टि के लिए DELETE लिखें	Confirm karne ke liye DELETE likhein
+unknown address	अनजान पता	anjaan address
+Unknown email	अनजान ईमेल	Anjaan email
+Unknown time zone	अनजान समय क्षेत्र	Anjaan time zone
+Unticked categories still appear here, but are not sent by email, SMS or push.	बिना टिक वाली श्रेणियाँ यहाँ दिखेंगी, पर ईमेल, SMS या पुश से नहीं भेजी जाएँगी।	Bina tick wali categories yahan dikhengi, par email, SMS ya push se nahi bheji jayengi.
+Upload in Verification & support	सत्यापन और सहायता में अपलोड करें	Verification aur support me upload karein
+Usage · last 14 days	उपयोग · पिछले 14 दिन	Usage · pichhle 14 din
+Use a different address from your sign-in email	साइन-इन ईमेल से अलग पता इस्तेमाल करें	Sign-in email se alag address use karein
+Use a PNG, JPG or WEBP photo	PNG, JPG या WEBP फ़ोटो इस्तेमाल करें	PNG, JPG ya WEBP photo use karein
+Use by account type · 30 days	खाते के प्रकार से उपयोग · 30 दिन	Account type ke hisaab se use · 30 din
+Use Log out to sign out of this device	इस डिवाइस से बाहर निकलने के लिए लॉग आउट दबाएँ	Is device se bahar nikalne ke liye Log out dabayein
+User management	उपयोगकर्ता प्रबंधन	User management
+Verification pending	सत्यापन बाकी	Verification pending
+Verified organisation	सत्यापित संगठन	Verified organisation
+View all notifications	सभी सूचनाएँ देखें	Sab notifications dekhein
+Ways to get back in if you forget your password.	पासवर्ड भूलने पर वापस आने के तरीके।	Password bhoolne par wapas aane ke tareeke.
+We send a 6-digit code to the new address. The email changes only after you enter it.	हम नए पते पर 6 अंकों का कोड भेजते हैं। कोड डालने के बाद ही ईमेल बदलता है।	Hum naye address par 6-digit code bhejte hain. Code daalne ke baad hi email badalta hai.
+We sent a code by SMS to your phone.	हमने आपके फ़ोन पर SMS से कोड भेजा है।	Humne aapke phone par SMS se code bheja hai.
+Weak	कमज़ोर	Kamzor
+Website visitors	वेबसाइट आगंतुक	Website visitors
+Website visitors can chat	वेबसाइट आगंतुक चैट कर सकते हैं	Website visitors chat kar sakte hain
+What does the Pro plan add?	Pro प्लान में क्या अतिरिक्त है?	Pro plan me kya extra hai?
+What expires in the next 24 hours?	अगले 24 घंटों में क्या समाप्त होगा?	Agle 24 ghante me kya expire hoga?
+What if I cook 20% less dal?	अगर मैं 20% कम दाल बनाऊँ तो?	Agar main 20% kam dal banaoon to?
+What impact has WasteLess AI created?	WasteLess AI ने क्या असर बनाया है?	WasteLess AI ne kya impact banaya hai?
+What is still pending in the kitchen?	रसोई में अभी क्या बाकी है?	Kitchen me abhi kya baaki hai?
+When is my renewal?	मेरा नवीनीकरण कब है?	Mera renewal kab hai?
+When was it last trained?	इसे आख़िरी बार कब प्रशिक्षित किया गया?	Ise last time kab train kiya gaya?
+Which documents are missing?	कौन से दस्तावेज़ बाकी हैं?	Kaun se documents baaki hain?
+Which donation is best for 50 people?	50 लोगों के लिए कौन सा दान सबसे अच्छा है?	50 logon ke liye kaun sa donation best hai?
+Which items have too little data?	किन आइटम का डेटा बहुत कम है?	Kin items ka data bahut kam hai?
+Which items will be wasted most?	कौन से आइटम सबसे ज़्यादा बर्बाद होंगे?	Kaun se items sabse zyada waste honge?
+Which listings are still open?	कौन सी लिस्टिंग अभी खुली हैं?	Kaun si listings abhi open hain?
+Which menu items were wasted most this month?	इस महीने कौन से मेन्यू आइटम सबसे ज़्यादा बर्बाद हुए?	Is mahine kaun se menu items sabse zyada waste hue?
+Which pickup is next?	अगला पिकअप कौन सा है?	Agla pickup kaun sa hai?
+Which pickups need my answer?	किन पिकअप पर मेरा जवाब चाहिए?	Kin pickups par mera jawab chahiye?
+Which stock is running low?	कौन सा स्टॉक कम हो रहा है?	Kaun sa stock kam ho raha hai?
+Who	कौन	Kaun
+Why was my last listing not picked up?	मेरी पिछली लिस्टिंग पिकअप क्यों नहीं हुई?	Meri pichhli listing pickup kyon nahi hui?
+Wrong 6-digit code	गलत 6 अंकों का कोड	Galat 6-digit code
+Wrong password	गलत पासवर्ड	Galat password
+Wrong sign-in page	गलत साइन-इन पेज	Galat sign-in page
+You are asked for a 6-digit code at sign-in.	साइन-इन पर 6 अंकों का कोड पूछा जाता है।	Sign-in par 6-digit code poochha jata hai.
+Your account is protected	आपका खाता सुरक्षित है	Aapka account surakshit hai
+Your account was locked for 15 minutes after 5 wrong passwords.	5 गलत पासवर्ड के बाद आपका खाता 15 मिनट के लिए लॉक हुआ।	5 galat password ke baad aapka account 15 minute ke liye lock hua.
+Your account, alerts and how the app looks.	आपका खाता, अलर्ट और ऐप कैसा दिखे।	Aapka account, alerts aur app kaisa dikhe.
+Your basic profile and contact details.	आपकी मूल प्रोफ़ाइल और संपर्क विवरण।	Aapki basic profile aur contact details.
+Your name, email, phone, chats and notifications are removed. Records needed for food-safety tracing stay without your name. This cannot be undone.	आपका नाम, ईमेल, फ़ोन, चैट और सूचनाएँ हटेंगी। खाद्य-सुरक्षा ट्रेसिंग के रिकॉर्ड बिना नाम के रहेंगे। यह वापस नहीं होगा।	Aapka naam, email, phone, chats aur notifications hatenge. Food-safety tracing ke records bina naam ke rahenge. Ye wapas nahi hoga.
+Your old backup codes stop working at once.	आपके पुराने बैकअप कोड तुरंत काम करना बंद कर देंगे।	Aapke purane backup codes turant kaam karna band kar denge.
+Your recent sign-ins and failed attempts.	आपके हाल के साइन-इन और असफल प्रयास।	Aapke haal ke sign-ins aur failed koshish.
+Your role and account status are set by the administrator and cannot be changed here.	आपकी भूमिका और खाता स्थिति एडमिन तय करते हैं, यहाँ नहीं बदल सकते।	Aapka role aur account status admin set karta hai, yahan nahi badal sakte.
+Your role, access level and what you can do.	आपकी भूमिका, पहुँच स्तर और आप क्या कर सकते हैं।	Aapka role, access level aur aap kya kar sakte hain.
+Your sign-in email was changed.	आपका साइन-इन ईमेल बदल दिया गया।	Aapka sign-in email badal diya gaya.
+Predict • Rescue • Redistribute	पूर्वानुमान • बचाव • पुनर्वितरण	Predict • Rescue • Redistribute
+Portal	पोर्टल	Portal
+Manage organisations, verification, donations, AI insights and platform operations.	संगठन, सत्यापन, दान, AI जानकारी और प्लेटफ़ॉर्म संचालन प्रबंधित करें।	Organisations, verification, donations, AI insights aur platform operations manage karein.
+Platform Operations	प्लेटफ़ॉर्म संचालन	Platform operations
+Monitor usage, partners and impact	उपयोग, साझेदार और असर देखें	Usage, partners aur impact dekhein
+Verification & Access	सत्यापन और पहुँच	Verification aur access
+Verify organisations and manage roles	संगठन सत्यापित करें और भूमिकाएँ प्रबंधित करें	Organisations verify karein aur roles manage karein
+AI & Impact Insights	AI और असर की जानकारी	AI aur impact insights
+Track food rescue, forecasts and outcomes	भोजन बचाव, पूर्वानुमान और नतीजे देखें	Food rescue, forecasts aur results track karein
+ADMIN PORTAL	एडमिन पोर्टल	ADMIN PORTAL
+Admin Sign In	एडमिन साइन इन	Admin sign in
+Only authorised administrators can access this area.	इस क्षेत्र में केवल अधिकृत एडमिन आ सकते हैं।	Is area me sirf authorised admin aa sakte hain.
+Remember me	मुझे याद रखें	Mujhe yaad rakho
+Sign In	साइन इन	Sign in
+or continue with	या इससे जारी रखें	ya isse continue karein
+Sign in with Google (Admin)	Google से साइन इन (एडमिन)	Google se sign in (Admin)
+Verify Your Login	अपना लॉगिन सत्यापित करें	Apna login verify karein
+Enter the 6-digit code from your authenticator app. You can also use one of your backup codes.	ऑथेंटिकेटर ऐप का 6 अंकों का कोड लिखें। आप बैकअप कोड भी इस्तेमाल कर सकते हैं।	Authenticator app ka 6-digit code likhein. Aap backup code bhi use kar sakte hain.
+Use a backup code instead	इसकी जगह बैकअप कोड इस्तेमाल करें	Iski jagah backup code use karein
+Forgot Password?	पासवर्ड भूल गए?	Password bhool gaye?
+Admin email	एडमिन ईमेल	Admin email
+I already have a code	मेरे पास पहले से कोड है	Mere paas pehle se code hai
+Back to Sign In	साइन इन पर वापस	Sign in par wapas
+Reset Password	पासवर्ड रीसेट करें	Password reset karein
+Create a new password for your admin account.	अपने एडमिन खाते के लिए नया पासवर्ड बनाएँ।	Apne admin account ke liye naya password banayein.
+6-digit code from your email	ईमेल से आया 6 अंकों का कोड	Email se aaya 6-digit code
+One special character (!@#$%)	एक विशेष चिह्न (!@#$%)	Ek special character (!@#$%)
+Update Password	पासवर्ड अपडेट करें	Password update karein
+Account Locked	खाता लॉक है	Account locked hai
+Login Successful!	लॉगिन सफल!	Login successful!
+Redirecting to Admin Dashboard…	एडमिन डैशबोर्ड पर ले जा रहे हैं…	Admin dashboard par le ja rahe hain…
+Sign-in attempts are recorded (time, IP address and browser) to protect this portal.	इस पोर्टल की सुरक्षा के लिए साइन-इन प्रयास (समय, IP पता और ब्राउज़र) दर्ज होते हैं।	Is portal ki suraksha ke liye sign-in koshish (time, IP address aur browser) record hoti hai.
+Something went wrong. Please try again.	कुछ गड़बड़ हुई। कृपया फिर कोशिश करें।	Kuchh gadbad hui. Please dobara koshish karein.
+Enter your password	अपना पासवर्ड लिखें	Apna password likhein
+Invalid credentials. Check your email and password.	गलत जानकारी। अपना ईमेल और पासवर्ड जाँचें।	Galat credentials. Apna email aur password check karein.
+{n} attempt(s) left before the account is locked for 15 minutes.	खाता 15 मिनट लॉक होने से पहले {n} प्रयास बाकी।	Account 15 minute lock hone se pehle {n} koshish baaki.
+Too many failed attempts. For your security this account is locked for 15 minutes. You can try again later or reset your password.	बहुत सारे असफल प्रयास। आपकी सुरक्षा के लिए यह खाता 15 मिनट के लिए लॉक है। बाद में कोशिश करें या पासवर्ड रीसेट करें।	Bahut saari failed koshish. Aapki suraksha ke liye ye account 15 minute ke liye lock hai. Baad me koshish karein ya password reset karein.
+Try again in {m}:{s}	{m}:{s} में फिर कोशिश करें	{m}:{s} me dobara koshish karein
+You can try again now.	अब आप फिर कोशिश कर सकते हैं।	Ab aap dobara koshish kar sakte hain.
+The sign-in step expired. Please sign in again.	साइन-इन का चरण समाप्त हो गया। कृपया फिर से साइन इन करें।	Sign-in step expire ho gaya. Please dobara sign in karein.
+Enter your admin email and we will send a 6-digit code to reset your password.	अपना एडमिन ईमेल लिखें, हम पासवर्ड रीसेट के लिए 6 अंकों का कोड भेजेंगे।	Apna admin email likhein, hum password reset ke liye 6-digit code bhejenge.
+Email is not connected yet, so a code cannot be sent. Your request goes to the other administrators, who can send you a reset link.	ईमेल अभी जुड़ा नहीं है, इसलिए कोड नहीं भेजा जा सकता। आपका अनुरोध दूसरे एडमिन को जाएगा, जो रीसेट लिंक भेज सकते हैं।	Email abhi connected nahi hai, isliye code nahi bheja ja sakta. Aapki request doosre admins ko jayegi, jo reset link bhej sakte hain.
+Send Reset Code	रीसेट कोड भेजें	Reset code bhejein
+Ask for a reset link	रीसेट लिंक माँगें	Reset link maangein
+If this email belongs to an active account, a code is on its way.	अगर यह ईमेल किसी सक्रिय खाते का है, तो कोड भेजा जा रहा है।	Agar ye email kisi active account ka hai, to code aa raha hai.
+The new password does not meet all the rules below.	नया पासवर्ड नीचे के सभी नियम पूरे नहीं करता।	Naya password neeche ke sab rules poore nahi karta.
+The two passwords do not match	दोनों पासवर्ड मेल नहीं खाते	Dono password match nahi karte
+Password updated. You can sign in now.	पासवर्ड अपडेट हुआ। अब आप साइन इन कर सकते हैं।	Password update ho gaya. Ab aap sign in kar sakte hain.
+This Google account is not an active administrator here.	यह Google खाता यहाँ सक्रिय एडमिन नहीं है।	Ye Google account yahan active admin nahi hai.
+Google sign-in did not work. Please try again or use your password.	Google साइन-इन नहीं हुआ। फिर कोशिश करें या पासवर्ड इस्तेमाल करें।	Google sign-in nahi hua. Dobara koshish karein ya password use karein.
+“{n}”: {r} rows and {c} columns.	“{n}”: {r} पंक्तियाँ और {c} कॉलम।	“{n}”: {r} rows aur {c} columns.
+total {s}, average {a}, lowest {mi}, highest {ma}	कुल {s}, औसत {a}, सबसे कम {mi}, सबसे ज़्यादा {ma}	total {s}, average {a}, sabse kam {mi}, sabse zyada {ma}
+{d} different values; most common “{v}” ({k} times)	{d} अलग मान; सबसे आम “{v}” ({k} बार)	{d} alag values; sabse common “{v}” ({k} baar)
+Waste rate in this file: {p}% ({w} ÷ {pr}).	इस फ़ाइल में बर्बादी दर: {p}% ({w} ÷ {pr})।	Is file me waste rate: {p}% ({w} ÷ {pr}).
+“{n}”: about {w} words read. Ask me a question about it.	“{n}”: लगभग {w} शब्द पढ़े। इसके बारे में सवाल पूछें।	“{n}”: lagbhag {w} words padhe. Iske baare me sawal poochhein.
+No text found.	कोई टेक्स्ट नहीं मिला।	Koi text nahi mila.
+Reading photos needs the AI service (OCR), which is not running. Try a CSV, Excel, PDF or text file.	फ़ोटो पढ़ने के लिए AI सेवा (OCR) चाहिए, जो चल नहीं रही। CSV, Excel, PDF या टेक्स्ट फ़ाइल आज़माएँ।	Photo padhne ke liye AI service (OCR) chahiye, jo chal nahi rahi. CSV, Excel, PDF ya text file try karein.

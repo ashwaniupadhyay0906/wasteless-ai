@@ -1,0 +1,22 @@
+# docker compose up -d   →  website + dashboards on http://localhost:3000
+services:
+  web:
+    build: .
+    ports: ["3000:3000"]
+    env_file: .env
+    environment:
+      AI_SERVICE_URL: http://ai:8001
+      DB_FILE: /data/wasteless.db
+      UPLOAD_DIR: /data/uploads
+      DOCUMENT_DIR: /data/documents
+    volumes: ["wasteless-data:/data"]
+    depends_on: [ai]
+    restart: unless-stopped
+  ai:
+    build: ./ai-service
+    environment:
+      AI_ALLOWED_HOSTS: "ai,localhost,127.0.0.1"
+    expose: ["8001"]          # internal only
+    restart: unless-stopped
+volumes:
+  wasteless-data:

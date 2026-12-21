@@ -1,0 +1,197 @@
+# WAI v.1.02 — part 9
+The AI forecast tells you how much to prepare tomorrow, and the what-if tool shows the waste for any quantity.	AI पूर्वानुमान बताता है कि कल कितना बनाना है, और क्या-होगा-अगर टूल किसी भी मात्रा पर बर्बादी दिखाता है।	AI forecast batata hai kal kitna banana hai, aur what-if tool kisi bhi quantity par waste dikhata hai.
+The assistant is available after you log in.	सहायक लॉगिन के बाद उपलब्ध है।	Assistant login ke baad available hai.
+The assistant is turned off	सहायक बंद है	Assistant band hai
+The children loved the kheer!	बच्चों को खीर बहुत पसंद आई!	Bachchon ko kheer bahut pasand aayi!
+The collector has not shared a location yet	लेने वाले ने अभी लोकेशन साझा नहीं की	Lene wale ne abhi location share nahi ki
+The donor cancelled the offer "{x1}".	दानकर्ता ने पेशकश "{x1}" रद्द कर दी।	Donor ne offer "{x1}" cancel kar diya.
+the festival	त्योहार	tyohaar
+The file has no rows	फ़ाइल में कोई पंक्ति नहीं	File mein koi row nahi
+the kitchen sees it on their pickup request	रसोई इसे अपने पिकअप अनुरोध पर देखती है	kitchen ise apni pickup request par dekhti hai
+The ledger was changed at entry #{id} — investigate the database.	लेजर प्रविष्टि #{id} पर बदला गया — डेटाबेस की जाँच करें।	Ledger entry #{id} par badla gaya — database check karein.
+The old link stops working.	पुराना लिंक काम करना बंद कर देगा।	Purana link kaam karna band kar dega.
+The photo must be a JPEG, PNG or WebP image	फ़ोटो JPEG, PNG या WebP होनी चाहिए	Photo JPEG, PNG ya WebP honi chahiye
+The Python AI service is needed for {x1}. Start it with: npm run ai	{x1} के लिए Python AI सेवा चाहिए। इसे शुरू करें: npm run ai	{x1} ke liye Python AI service chahiye. Start karein: npm run ai
+The score appears after partners check your food at pickup.	साझेदारों के पिकअप पर खाना जाँचने के बाद स्कोर दिखता है।	Partners ke pickup par khana check karne ke baad score dikhta hai.
+The time has passed and nobody could collect it. Sorry!	समय निकल गया और कोई इसे नहीं ले सका। क्षमा करें!	Time nikal gaya aur koi ise nahi le saka. Sorry!
+The value of food donated in kind is stated by the receiving organisation. Check with your tax adviser whether it qualifies for a deduction.	वस्तु के रूप में दान किए खाने का मूल्य पाने वाली संस्था बताती है। कर छूट मिलेगी या नहीं, अपने कर सलाहकार से पूछें।	Donation in kind ki value receiving organisation batati hai. Tax deduction milega ya nahi, apne tax adviser se poochhein.
+There is no forecast yet. Log at least 14 days of data per item and ask the admin to train the model.	अभी कोई पूर्वानुमान नहीं। हर आइटम का कम से कम 14 दिन का डेटा दर्ज करें और एडमिन से मॉडल ट्रेन करने को कहें।	Abhi koi forecast nahi. Har item ka kam se kam 14 din ka data log karein aur admin se model train karne ko kahein.
+Thermometer (fridge / hot box)	थर्मामीटर (फ़्रिज / हॉट बॉक्स)	Thermometer (fridge / hot box)
+This action was already done	यह काम पहले ही हो चुका है	Yeh kaam pehle hi ho chuka hai
+This API key cannot change data	यह API कुंजी डेटा नहीं बदल सकती	Yeh API key data nahi badal sakti
+This browser does not support push notifications	यह ब्राउज़र पुश सूचनाएँ नहीं चलाता	Yeh browser push notifications support nahi karta
+This campaign has not been launched	यह अभियान शुरू नहीं हुआ है	Yeh campaign launch nahi hua hai
+This certifies that {name} volunteered with {org} to rescue surplus food and deliver it to people in need.	प्रमाणित किया जाता है कि {name} ने {org} के साथ अतिरिक्त खाना बचाने और ज़रूरतमंदों तक पहुँचाने में स्वयंसेवा की।	Pramanit kiya jata hai ki {name} ne {org} ke saath surplus khana bachane aur zarooratmandon tak pahunchane mein volunteering ki.
+This city is outside your area	यह शहर आपके क्षेत्र से बाहर है	Yeh city aapke area se bahar hai
+This code is not in the ledger	यह कोड लेजर में नहीं है	Yeh code ledger mein nahi hai
+This country is not available yet	यह देश अभी उपलब्ध नहीं	Yeh country abhi available nahi
+This country is outside your area	यह देश आपके क्षेत्र से बाहर है	Yeh country aapke area se bahar hai
+This email already has an account	इस ईमेल का खाता पहले से है	Is email ka account pehle se hai
+This emergency is closed	यह आपातकाल बंद है	Yeh emergency band hai
+This feature is turned off	यह फ़ीचर बंद है	Yeh feature band hai
+This file is used by a scheduled post	यह फ़ाइल एक शेड्यूल पोस्ट में इस्तेमाल हो रही है	Yeh file ek scheduled post mein use ho rahi hai
+This file was uploaded, not made in the Studio, so it cannot be edited by prompt	यह फ़ाइल अपलोड की गई है, स्टूडियो में नहीं बनी, इसलिए प्रॉम्प्ट से नहीं बदली जा सकती	Yeh file upload ki gayi hai, Studio mein nahi bani, isliye prompt se edit nahi ho sakti
+This is a rule of thumb, not a lab test.	यह अनुभव का नियम है, लैब टेस्ट नहीं।	Yeh rule of thumb hai, lab test nahi.
+This language already exists	यह भाषा पहले से है	Yeh language pehle se hai
+This offer can no longer be cancelled	यह पेशकश अब रद्द नहीं हो सकती	Yeh offer ab cancel nahi ho sakta
+This pickup is not assigned to you	यह पिकअप आपको नहीं दिया गया	Yeh pickup aapko assign nahi hai
+This platform needs the page / account / channel ID	इस प्लेटफ़ॉर्म को पेज / खाता / चैनल ID चाहिए	Is platform ko page / account / channel ID chahiye
+This record or the chain was changed	यह रिकॉर्ड या चेन बदली गई	Yeh record ya chain badli gayi
+This RSVP link is not valid	यह RSVP लिंक मान्य नहीं है	Yeh RSVP link valid nahi hai
+This type of file cannot be edited by prompt	इस तरह की फ़ाइल प्रॉम्प्ट से नहीं बदली जा सकती	Is type ki file prompt se edit nahi ho sakti
+This volunteer already has a login	इस स्वयंसेवक का लॉगिन पहले से है	Is volunteer ka login pehle se hai
+Threads user ID and token	Threads यूज़र ID और टोकन	Threads user ID aur token
+Time zone	समय क्षेत्र	Time zone
+Time zone (e.g. Asia/Dubai)	समय क्षेत्र (जैसे Asia/Dubai)	Time zone (jaise Asia/Dubai)
+Title (for YouTube / Pinterest, optional)	शीर्षक (YouTube / Pinterest के लिए, वैकल्पिक)	Title (YouTube / Pinterest ke liye, optional)
+To run Facebook / Instagram ads: add the Meta app and your ad account ID in Integrations, then “Connect with Facebook” in Accounts.	Facebook / Instagram विज्ञापन चलाने के लिए: Integrations में Meta ऐप और विज्ञापन खाता ID जोड़ें, फिर Accounts में “Connect with Facebook” करें।	Facebook / Instagram ads chalane ke liye: Integrations mein Meta app aur ad account ID add karein, phir Accounts mein “Connect with Facebook” karein.
+Tokens are stored encrypted and are never shown again.	टोकन एन्क्रिप्ट होकर सहेजे जाते हैं और फिर कभी नहीं दिखते।	Tokens encrypted save hote hain aur phir kabhi nahi dikhte.
+Tomorrow	कल	Kal
+Top kitchens	शीर्ष रसोइयाँ	Top kitchens
+Top kitchens · 30 days	शीर्ष रसोइयाँ · 30 दिन	Top kitchens · 30 din
+Top NGOs	शीर्ष NGO	Top NGOs
+Top NGOs · 30 days	शीर्ष NGO · 30 दिन	Top NGOs · 30 din
+Track	ट्रैक करें	Track karein
+Tracked links	ट्रैक लिंक	Tracked links
+Traffic and speed	ट्रैफ़िक और गति	Traffic aur speed
+Translate to Hindi	हिंदी में अनुवाद करो	Hindi mein translate karo
+Transparency page	पारदर्शिता पेज	Transparency page
+Transparency report	पारदर्शिता रिपोर्ट	Transparency report
+Trend	रुझान	Trend
+Trim to 10 seconds and add our logo	10 सेकंड का करो और हमारा लोगो जोड़ो	10 second ka karo aur hamara logo lagao
+Trim to the first 15 seconds, make it 9:16, add the title "Zero Hunger"	पहले 15 सेकंड रखो, 9:16 करो, शीर्षक "Zero Hunger" जोड़ो	Pehle 15 second rakho, 9:16 karo, title "Zero Hunger" add karo
+Trust	भरोसा	Trust
+Try it	आज़माएँ	Try karein
+Try the AI	AI आज़माएँ	AI try karein
+Turn features on or off for everyone, only some roles, or only some cities — without changing code.	फ़ीचर सबके लिए, कुछ भूमिकाओं या कुछ शहरों के लिए चालू या बंद करें — कोड बदले बिना।	Features sabke liye, kuchh roles ya kuchh cities ke liye on ya off karein — code badle bina.
+Twilio, Fast2SMS, MSG91 or your own webhook.	Twilio, Fast2SMS, MSG91 या आपका अपना वेबहुक।	Twilio, Fast2SMS, MSG91 ya aapka apna webhook.
+Type of food	खाने का प्रकार	Khane ka type
+Type your question…	अपना सवाल लिखें…	Apna sawaal likhein…
+typical	सामान्य	typical
+typical range	सामान्य सीमा	typical range
+Under the DPDP Act 2023 you can see, correct and delete your personal data at any time.	DPDP अधिनियम 2023 के तहत आप कभी भी अपना निजी डेटा देख, सुधार और हटा सकते हैं।	DPDP Act 2023 ke tahat aap kabhi bhi apna personal data dekh, sudhaar aur delete kar sakte hain.
+Units	इकाइयाँ	Units
+Unknown action	अज्ञात कार्य	Unknown action
+Unknown channel	अज्ञात चैनल	Unknown channel
+Unknown device	अज्ञात डिवाइस	Unknown device
+Unknown plan	अज्ञात प्लान	Unknown plan
+Unknown platform	अज्ञात प्लेटफ़ॉर्म	Unknown platform
+Unknown time zone (use e.g. Asia/Dubai)	अज्ञात समय क्षेत्र (जैसे Asia/Dubai इस्तेमाल करें)	Unknown time zone (jaise Asia/Dubai use karein)
+Untick the meals you will skip.	जो भोजन नहीं खाएँगे, उनका निशान हटाएँ।	Jo meals skip karenge unka tick hatayein.
+Unusual entries	असामान्य प्रविष्टियाँ	Unusual entries
+Update	अपडेट	Update
+Upload a photo (PNG, JPG, WEBP), a video (MP4, MOV, WEBM) or music (MP3, M4A, WAV)	फ़ोटो (PNG, JPG, WEBP), वीडियो (MP4, MOV, WEBM) या संगीत (MP3, M4A, WAV) अपलोड करें	Photo (PNG, JPG, WEBP), video (MP4, MOV, WEBM) ya music (MP3, M4A, WAV) upload karein
+Upload a photo, video or music to edit	बदलने के लिए फ़ोटो, वीडियो या संगीत अपलोड करें	Edit karne ke liye photo, video ya music upload karein
+Upload an Excel (.xlsx) or CSV file with columns: date, item, prepared, sold (and optionally wasted). Dates like 2025-03-14 or 14/03/2025 both work. More history = better forecasts.	date, item, prepared, sold (और चाहें तो wasted) कॉलम वाली Excel (.xlsx) या CSV फ़ाइल अपलोड करें। 2025-03-14 या 14/03/2025 दोनों तारीखें चलती हैं। ज़्यादा इतिहास = बेहतर पूर्वानुमान।	date, item, prepared, sold (aur chahein to wasted) columns wali Excel (.xlsx) ya CSV file upload karein. 2025-03-14 ya 14/03/2025 dono dates chalti hain. Zyada history = behtar forecast.
+URL	URL	URL
+Use this post (picture + caption)	यह पोस्ट इस्तेमाल करें (फ़ोटो + कैप्शन)	Yeh post use karein (photo + caption)
+Use this secret to check the X-WasteLess-Signature header. It is shown only once.	X-WasteLess-Signature हेडर जाँचने के लिए यह सीक्रेट इस्तेमाल करें। यह केवल एक बार दिखता है।	X-WasteLess-Signature header check karne ke liye yeh secret use karein. Yeh sirf ek baar dikhta hai.
+Valid until	कब तक मान्य	Kab tak valid
+Value of one meal	एक भोजन का मूल्य	Ek meal ki value
+Value of the food ({c})	खाने का मूल्य ({c})	Khane ki value ({c})
+veg	शाकाहारी	veg
+Vegan	वीगन	Vegan
+Verification	सत्यापन	Verification
+Verify a delivery or certificate	डिलीवरी या प्रमाणपत्र सत्यापित करें	Delivery ya certificate verify karein
+Verify a record	रिकॉर्ड सत्यापित करें	Record verify karein
+video	वीडियो	video
+Videos	वीडियो	Videos
+view	देखें	dekhein
+View as	के रूप में देखें	View as
+views	व्यू	views
+Voice / missed call (Twilio)	आवाज़ / मिस्ड कॉल (Twilio)	Voice / missed call (Twilio)
+Voice input is not supported in this browser	इस ब्राउज़र में आवाज़ से लिखना नहीं चलता	Is browser mein voice input support nahi hai
+Volunteer accounts can use only the volunteer panel	स्वयंसेवक खाते केवल स्वयंसेवक पैनल इस्तेमाल कर सकते हैं	Volunteer accounts sirf volunteer panel use kar sakte hain
+Volunteer hours	स्वयंसेवा के घंटे	Volunteer hours
+volunteering, restaurants, charity	स्वयंसेवा, रेस्टोरेंट, दान	volunteering, restaurants, charity
+Volunteers needed in {city}	{city} में स्वयंसेवकों की ज़रूरत	{city} mein volunteers chahiye
+Volunteers see only their own tasks, can share live location and mark pickups done.	स्वयंसेवक केवल अपने काम देखते हैं, लाइव लोकेशन साझा कर सकते हैं और पिकअप पूरा कर सकते हैं।	Volunteers sirf apne tasks dekhte hain, live location share kar sakte hain aur pickups done mark kar sakte hain.
+Volunteers, hours and certificates	स्वयंसेवक, घंटे और प्रमाणपत्र	Volunteers, hours aur certificates
+Waiting	प्रतीक्षा में	Waiting
+Waiting for an NGO to accept…	NGO के स्वीकार करने का इंतज़ार…	NGO ke accept karne ka intezaar…
+Waiting list	प्रतीक्षा सूची	Waiting list
+Walk-in fridge	वॉक-इन फ़्रिज	Walk-in fridge
+Waste rate last 30 days: {r}	पिछले 30 दिनों की बर्बादी दर: {r}	Pichhle 30 dinon ka waste rate: {r}
+Waste scale	बर्बादी तराज़ू	Waste scale
+wasted	बर्बाद	waste
+WasteLess AI is now live in {city}	WasteLess AI अब {city} में शुरू	WasteLess AI ab {city} mein live
+Water footprint saved	बचा पानी फ़ुटप्रिंट	Bacha water footprint
+We use only essential cookies (login, language). No tracking or ads.	हम केवल ज़रूरी कुकी (लॉगिन, भाषा) इस्तेमाल करते हैं। कोई ट्रैकिंग या विज्ञापन नहीं।	Hum sirf zaroori cookies (login, language) use karte hain. Koi tracking ya ads nahi.
+Weather: {t} °C, rain {r} mm	मौसम: {t} °C, बारिश {r} mm	Mausam: {t} °C, baarish {r} mm
+Webhook events	वेबहुक इवेंट	Webhook events
+Webhook not found	वेबहुक नहीं मिला	Webhook nahi mila
+Webhook secret	वेबहुक सीक्रेट	Webhook secret
+Webhook URL cannot point to a private network	वेबहुक URL निजी नेटवर्क की ओर नहीं हो सकता	Webhook URL private network ki taraf nahi ho sakta
+Webhook URL must start with https://	वेबहुक URL https:// से शुरू होना चाहिए	Webhook URL https:// se shuru hona chahiye
+Webhooks	वेबहुक	Webhooks
+Website must start with http:// or https://	वेबसाइट http:// या https:// से शुरू होनी चाहिए	Website http:// ya https:// se shuru honi chahiye
+wedding	शादी	shaadi
+Wedding	शादी	Shaadi
+Weddings and homes	शादियाँ और घर	Shaadiyan aur ghar
+Weekdays after 6 pm, Sundays	कामकाजी दिनों में शाम 6 बजे के बाद, रविवार	Weekdays shaam 6 baje ke baad, Sunday
+Weight	भार	Weight
+Welcome to {s}	{s} में स्वागत है	{s} mein swagat hai
+Went to	कहाँ गया	Kahan gaya
+What	क्या	Kya
+What do you want?	आपको क्या चाहिए?	Aapko kya chahiye?
+What food?	कौन-सा खाना?	Kaunsa khana?
+What happened	क्या हुआ	Kya hua
+What if I cook a different amount?	अगर मैं अलग मात्रा में पकाऊँ तो?	Agar main alag quantity mein pakaun to?
+What they support	वे क्या सहयोग करते हैं	Woh kya support karte hain
+WhatsApp does not allow posting to Status or Channels from other apps — share the poster from your phone instead.	WhatsApp दूसरे ऐप से स्टेटस या चैनल पर पोस्ट नहीं करने देता — पोस्टर अपने फ़ोन से साझा करें।	WhatsApp doosre apps se Status ya Channels par post nahi karne deta — poster apne phone se share karein.
+When available	कब उपलब्ध	Kab available
+When can you help?	आप कब मदद कर सकते हैं?	Aap kab madad kar sakte hain?
+Where	कहाँ	Kahan
+Where we stand	हम कहाँ हैं	Hum kahan hain
+Where you will share it	आप इसे कहाँ साझा करेंगे	Aap ise kahan share karenge
+Which alerts	कौन-से अलर्ट	Kaunse alerts
+White-label	व्हाइट-लेबल	White-label
+White-label is part of the Pro and Enterprise plans	व्हाइट-लेबल Pro और Enterprise प्लान में है	White-label Pro aur Enterprise plans mein hai
+Why food is wasted	खाना क्यों बर्बाद होता है	Khana kyun waste hota hai
+Why this number? ({n} for {d})	यह संख्या क्यों? ({d} के लिए {n})	Yeh number kyun? ({d} ke liye {n})
+Why was waste high this week?	इस हफ़्ते बर्बादी ज़्यादा क्यों थी?	Is hafte waste zyada kyun tha?
+Will you eat at {org}?	क्या आप {org} में खाएँगे?	Kya aap {org} mein khayenge?
+With partners	साझेदारों के पास	Partners ke paas
+Word document	Word दस्तावेज़	Word document
+Working…	काम हो रहा है…	Kaam ho raha hai…
+Write a prompt above and press Generate.	ऊपर प्रॉम्प्ट लिखें और Generate दबाएँ।	Upar prompt likhein aur Generate dabayein.
+Write caption with AI	AI से कैप्शन लिखें	AI se caption likhein
+Wrong handover code — ask the donor for the 4-digit code	गलत हैंडओवर कोड — दानकर्ता से 4 अंकों का कोड पूछें	Galat handover code — donor se 4-digit code poochhein
+Wrong handover code — ask the kitchen for the 4-digit code	गलत हैंडओवर कोड — रसोई से 4 अंकों का कोड पूछें	Galat handover code — kitchen se 4-digit code poochhein
+X (Twitter)	X (Twitter)	X (Twitter)
+X (Twitter) needs a paid API plan to post.	X (Twitter) पर पोस्ट करने के लिए सशुल्क API प्लान चाहिए।	X (Twitter) par post karne ke liye paid API plan chahiye.
+X allows 280 characters	X में 280 अक्षर ही चलते हैं	X mein 280 characters hi chalte hain
+X app	X ऐप	X app
+X-Device-Key header missing	X-Device-Key हेडर नहीं है	X-Device-Key header missing
+yes	हाँ	haan
+Yes, do it	हाँ, कर दो	Haan, kar do
+You are not viewing as another user	आप किसी और उपयोगकर्ता के रूप में नहीं देख रहे	Aap kisi aur user ki tarah nahi dekh rahe
+You are the last super admin — add another one first	आप अंतिम सुपर एडमिन हैं — पहले कोई और जोड़ें	Aap aakhri super admin hain — pehle koi aur add karein
+You are viewing as {n} (read-only). Opened by {a}.	आप {n} के रूप में देख रहे हैं (केवल पढ़ने के लिए)। {a} ने खोला।	Aap {n} ki tarah dekh rahe hain (read-only). {a} ne khola.
+You are viewing as another user — this view is read-only	आप किसी और उपयोगकर्ता के रूप में देख रहे हैं — यह दृश्य केवल पढ़ने के लिए है	Aap kisi aur user ki tarah dekh rahe hain — yeh view read-only hai
+You can answer for today and the next 7 days	आप आज और अगले 7 दिनों के लिए जवाब दे सकते हैं	Aap aaj aur agle 7 dinon ke liye jawab de sakte hain
+You can only mark a borrowed container as returned	आप उधार लिए कंटेनर को केवल लौटाया चिह्नित कर सकते हैं	Aap udhaar liye container ko sirf return mark kar sakte hain
+You can start an emergency only in your city	आप केवल अपने शहर में आपातकाल शुरू कर सकते हैं	Aap sirf apni city mein emergency shuru kar sakte hain
+You cannot view as another admin	आप किसी दूसरे एडमिन के रूप में नहीं देख सकते	Aap kisi doosre admin ki tarah nahi dekh sakte
+You have no active pickups.	आपके कोई सक्रिय पिकअप नहीं हैं।	Aapke koi active pickups nahi hain.
+You have reached today's assistant limit. Please try again tomorrow.	आज की सहायक सीमा पूरी हो गई। कृपया कल फिर कोशिश करें।	Aaj ki assistant limit poori ho gayi. Kal phir try karein.
+You have reached today's limit for AI-generated media. Please try again tomorrow.	AI से बनने वाले मीडिया की आज की सीमा पूरी हो गई। कृपया कल फिर कोशिश करें।	AI-generated media ki aaj ki limit poori ho gayi. Kal phir try karein.
+Your {x1} plan has ended. Renew it in Billing to keep its features.	आपका {x1} प्लान खत्म हो गया। इसकी सुविधाएँ रखने के लिए Billing में नवीनीकरण करें।	Aapka {x1} plan khatam ho gaya. Iske features rakhne ke liye Billing mein renew karein.
+Your account is not linked to a volunteer profile	आपका खाता किसी स्वयंसेवक प्रोफ़ाइल से नहीं जुड़ा	Aapka account kisi volunteer profile se linked nahi
+Your active pickups:	आपके सक्रिय पिकअप:	Aapke active pickups:
+your city	आपका शहर	aapki city
+Your city	आपका शहर	Aapki city
+Your city is not on WasteLess AI yet — join the waiting list and we will tell you when it opens	आपका शहर अभी WasteLess AI पर नहीं है — प्रतीक्षा सूची में जुड़ें, शुरू होने पर हम बताएँगे	Aapki city abhi WasteLess AI par nahi hai — waiting list mein judein, shuru hone par hum batayenge
+Your city is not open yet — you are on the waiting list. We will email you when it opens.	आपका शहर अभी शुरू नहीं हुआ — आप प्रतीक्षा सूची में हैं। शुरू होने पर हम ईमेल करेंगे।	Aapki city abhi open nahi hui — aap waiting list mein hain. Open hone par hum email karenge.
+Your food donation	आपका खाद्य दान	Aapka food donation
+Your name, email, phone, chats and notifications are removed. Food-safety records stay without your name. This cannot be undone.	आपका नाम, ईमेल, फ़ोन, चैट और सूचनाएँ हटा दी जाएँगी। खाद्य-सुरक्षा रिकॉर्ड बिना नाम के रहेंगे। इसे वापस नहीं किया जा सकता।	Aapka naam, email, phone, chats aur notifications hata diye jayenge. Food-safety records bina naam ke rahenge. Ise undo nahi kiya ja sakta.
+Your new API key	आपकी नई API कुंजी	Aapki nayi API key
+Your NGO	आपका NGO	Aapka NGO
+Your NGO will assign pickups to you.	आपका NGO आपको पिकअप देगा।	Aapka NGO aapko pickups assign karega.
+Your POS can send each day's sales here. Sold quantities fill the daily food log automatically, so staff only enter what was prepared and wasted.	आपका POS हर दिन की बिक्री यहाँ भेज सकता है। बिकी मात्रा दैनिक लॉग में अपने-आप भरती है, कर्मचारी केवल बना और बर्बाद हुआ दर्ज करते हैं।	Aapka POS har din ki sales yahan bhej sakta hai. Biki quantity daily log mein apne-aap bharti hai, staff sirf bana aur waste hua daalta hai.
+Your record	आपका रिकॉर्ड	Aapka record
+Your surplus food reached people in need through verified partners.	आपका अतिरिक्त खाना सत्यापित साझेदारों से ज़रूरतमंदों तक पहुँचा।	Aapka surplus khana verified partners se zarooratmandon tak pahuncha.
+Your tasks	आपके काम	Aapke tasks
+YouTube channel	YouTube चैनल	YouTube channel
+Zero-waste chain	शून्य-बर्बादी श्रृंखला	Zero-waste chain
+Zero-waste chain · 30 days	शून्य-बर्बादी श्रृंखला · 30 दिन	Zero-waste chain · 30 din

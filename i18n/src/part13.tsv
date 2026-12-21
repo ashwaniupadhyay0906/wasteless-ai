@@ -1,0 +1,188 @@
+# WAI v1.11: forgot password, support tickets, appearance, location, login
+{n} total	कुल {n}	Kul {n}
+{o} has no document	{o} का कोई दस्तावेज़ नहीं है	{o} ka koi document nahi hai
+6-digit code	6 अंकों का कोड	6-digit code
+6-digit code to your registered email	पंजीकृत ईमेल पर 6 अंकों का कोड	Registered email par 6-digit code
+6-digit code to your registered mobile	पंजीकृत मोबाइल पर 6 अंकों का कोड	Registered mobile par 6-digit code
+A reset link is sent to your registered email	पंजीकृत ईमेल पर रीसेट लिंक भेजा जाता है	Registered email par reset link bheja jata hai
+About panel	परिचय पैनल	About panel
+Add a reply	जवाब जोड़ें	Reply jodein
+All cities and towns	सभी शहर और कस्बे	Sabhi shahar aur kasbe
+Answer 1	उत्तर 1	Jawab 1
+Answer 2	उत्तर 2	Jawab 2
+Answer the two questions you set	अपने सेट किए दो प्रश्नों के उत्तर दें	Apne set kiye do sawalon ke jawab dein
+Answers must have at least 2 letters or numbers	उत्तर में कम से कम 2 अक्षर या अंक होने चाहिए	Jawab me kam se kam 2 letters ya numbers hone chahiye
+Appearance	रूप-रंग	Appearance
+Appearance saved for everyone	रूप-रंग सभी के लिए सहेजा गया	Appearance sabke liye save ho gaya
+Approve only	केवल स्वीकृत करें	Sirf approve karein
+Ask for help	सहायता माँगें	Help maangein
+Ask the administrator	एडमिन से पूछें	Admin se poochhein
+Automatic help	स्वचालित सहायता	Automatic help
+Before you write	लिखने से पहले	Likhne se pehle
+Change questions	प्रश्न बदलें	Sawal badlein
+Charcoal and gold with serif headings. Calm and upmarket.	चारकोल और सुनहरा, सेरिफ़ शीर्षकों के साथ। शांत और प्रीमियम।	Charcoal aur gold, serif headings ke saath. Shant aur premium.
+Check first that the request is genuine (for example by phone). The link works once and expires in 24 hours.	पहले जाँचें कि अनुरोध असली है (जैसे फ़ोन करके)। लिंक एक बार चलता है और 24 घंटे में समाप्त हो जाता है।	Pehle check karein ki request asli hai (jaise phone karke). Link ek baar chalta hai aur 24 ghante me expire ho jata hai.
+choose	चुनें	chunein
+Choose city / town	शहर / कस्बा चुनें	Shahar / kasba chunein
+Choose country	देश चुनें	Desh chunein
+Choose state	राज्य चुनें	Rajya chunein
+Choose two different questions	दो अलग-अलग प्रश्न चुनें	Do alag-alag sawal chunein
+Choose what the problem is about, write a short subject and the details. The administrator gets it at once and replies here and to your registered email ({e}).	समस्या किस बारे में है चुनें, छोटा विषय और विवरण लिखें। एडमिन को यह तुरंत मिलता है और वे यहाँ तथा आपके पंजीकृत ईमेल ({e}) पर जवाब देते हैं।	Problem kis baare me hai chunein, chhota subject aur details likhein. Admin ko ye turant milta hai aur woh yahan aur aapke registered email ({e}) par jawab dete hain.
+Choose…	चुनें…	Chunein…
+City / town	शहर / कस्बा	Shahar / kasba
+Classic Green	क्लासिक हरा	Classic Green
+Clean Corporate	साफ़ कॉर्पोरेट	Clean Corporate
+Code by email	ईमेल से कोड	Email se code
+Code by SMS	एसएमएस से कोड	SMS se code
+Comfortable	आरामदायक	Comfortable
+Compact	सघन	Compact
+Continue	आगे बढ़ें	Aage badhein
+Create link	लिंक बनाएँ	Link banayein
+Current password is wrong	मौजूदा पासवर्ड गलत है	Current password galat hai
+Customer support	ग्राहक सहायता	Customer support
+Dense	अधिक सघन	Dense
+Documents and verification	दस्तावेज़ और सत्यापन	Documents aur verification
+Email a reset link to {e}?	{e} को रीसेट लिंक ईमेल करें?	{e} ko reset link email karein?
+Email is not connected (Integrations → Email). Replies are saved and shown in the person’s panel, but cannot be emailed. Website visitors (no account) can only be answered by email.	ईमेल जुड़ा नहीं है (इंटीग्रेशन → ईमेल)। जवाब सहेजे जाते हैं और व्यक्ति के पैनल में दिखते हैं, पर ईमेल नहीं हो सकते। वेबसाइट आगंतुकों (बिना खाते) को केवल ईमेल से जवाब दिया जा सकता है।	Email connected nahi hai (Integrations → Email). Reply save hote hain aur unke panel me dikhte hain, par email nahi ho sakte. Website visitors (bina account) ko sirf email se jawab diya ja sakta hai.
+Email is not connected (Integrations → Email). Use “Create link” and send it yourself.	ईमेल जुड़ा नहीं है (इंटीग्रेशन → ईमेल)। “लिंक बनाएँ” इस्तेमाल करें और खुद भेजें।	Email connected nahi hai (Integrations → Email). “Create link” use karein aur khud bhejein.
+Email is not connected on this website yet, so replies show only here. You get a notification in the bell.	इस वेबसाइट पर अभी ईमेल जुड़ा नहीं है, इसलिए जवाब केवल यहीं दिखेंगे। आपको घंटी में सूचना मिलेगी।	Is website par abhi email connected nahi hai, isliye reply sirf yahin dikhenge. Aapko bell me notification milegi.
+Email the link	लिंक ईमेल करें	Link email karein
+emailed to {e}	{e} को ईमेल किया जाएगा	{e} ko email hoga
+Enter your account email	अपने खाते का ईमेल लिखें	Apne account ka email likhein
+Enter your account email, then choose how to get back in.	अपने खाते का ईमेल लिखें, फिर चुनें कि वापस कैसे आना है।	Apne account ka email likhein, phir chunein ki wapas kaise aana hai.
+Every handover confirmed with a one-time code	हर सौंपना एक बार के कोड से पक्का होता है	Har handover ek-baar wale code se pakka hota hai
+Every page load	हर बार पेज खुलने पर	Har baar page khulne par
+Everything at full size (100%).	सब कुछ पूरे आकार में (100%)।	Sab kuch poore size me (100%).
+Feed more.	अधिक खिलाएँ।	Feed more.
+Fills country, state, city and address for you. Location helps match surplus with nearby partners.	देश, राज्य, शहर और पता अपने आप भरता है। स्थान से अतिरिक्त भोजन पास के साझेदारों से मिलाया जाता है।	Desh, rajya, shahar aur address apne aap bharta hai. Location se surplus paas ke partners se match hota hai.
+Food log and forecast	भोजन लॉग और पूर्वानुमान	Food log aur forecast
+Food-safety tickets go to the top of the administrator’s list. If someone is ill, call a doctor or 108 first.	खाद्य-सुरक्षा टिकट एडमिन की सूची में सबसे ऊपर जाते हैं। कोई बीमार हो तो पहले डॉक्टर या 108 को कॉल करें।	Food-safety tickets admin ki list me sabse upar jaate hain. Koi beemar ho to pehle doctor ya 108 ko call karein.
+For example: pickup marked late but we were on time	उदाहरण: पिकअप देर से दिखाया गया पर हम समय पर थे	Jaise: pickup late dikhaya gaya par hum time par the
+Forecast tomorrow’s cooking from your own food logs	अपने भोजन लॉग से कल के खाने का पूर्वानुमान	Apne food logs se kal ki cooking ka forecast
+Frosted, see-through cards on a soft colour field.	हल्के रंगीन पृष्ठभूमि पर धुंधले, पारदर्शी कार्ड।	Halke rang ke background par frosted, see-through cards.
+Glass	ग्लास	Glass
+Hand extra food to verified NGOs nearby	अतिरिक्त भोजन पास के सत्यापित एनजीओ को दें	Extra khana paas ke verified NGOs ko dein
+How much fits on a wide screen (1100 px and wider). Phones and tablets always use full size, and each person can still enlarge text in Security & preferences.	चौड़ी स्क्रीन (1100 px और अधिक) पर कितना दिखे। फ़ोन और टैबलेट हमेशा पूरे आकार में रहते हैं, और हर व्यक्ति सुरक्षा और पसंद में टेक्स्ट बड़ा कर सकता है।	Wide screen (1100 px aur zyada) par kitna dikhe. Phone aur tablet hamesha full size me rehte hain, aur har koi Security & preferences me text bada kar sakta hai.
+in progress	प्रगति में	in progress
+Keep (open → in progress)	वैसा ही रखें (खुला → प्रगति में)	Waisa hi rakhein (open → in progress)
+Like 80% browser zoom: more fits on the screen.	80% ब्राउज़र ज़ूम जैसा: स्क्रीन पर ज़्यादा दिखता है।	80% browser zoom jaisa: screen par zyada dikhta hai.
+Like 90% browser zoom.	90% ब्राउज़र ज़ूम जैसा।	90% browser zoom jaisa.
+Location & matching	स्थान और मिलान	Location aur matching
+Location permission was refused. Allow location for this website in the browser (lock icon in the address bar) and try again, or choose your city above.	स्थान की अनुमति नहीं मिली। ब्राउज़र में इस वेबसाइट के लिए स्थान की अनुमति दें (एड्रेस बार का ताला आइकन) और फिर कोशिश करें, या ऊपर अपना शहर चुनें।	Location ki permission nahi mili. Browser me is website ke liye location allow karein (address bar ka lock icon) aur dobara try karein, ya upar apna shahar chunein.
+Location saved ({lat}, {lng}). We could not find your city in the list: choose it above.	स्थान सहेजा गया ({lat}, {lng})। सूची में आपका शहर नहीं मिला: ऊपर चुनें।	Location save ho gaya ({lat}, {lng}). List me aapka shahar nahi mila: upar chunein.
+Location saved: near {c} (±{m} m). Check the address and add your street or building.	स्थान सहेजा गया: {c} के पास (±{m} मी)। पता जाँचें और अपनी गली या भवन जोड़ें।	Location save ho gaya: {c} ke paas (±{m} m). Address check karein aur apni gali ya building jodein.
+Location saved. Partners are matched by distance from here.	स्थान सहेजा गया। साझेदार यहाँ से दूरी के अनुसार मिलाए जाते हैं।	Location save hai. Partners yahan se doori ke hisaab se match hote hain.
+Login or password	लॉगिन या पासवर्ड	Login ya password
+Lots of white space, round cards, a light sidebar in light mode.	खुली जगह, गोल कार्ड, लाइट मोड में हल्की साइडबार।	Khuli jagah, gol cards, light mode me halki sidebar.
+Many questions are answered in the Help center. When your ticket matches a help article, it is added to the ticket automatically; the ticket still stays open for the administrator.	कई सवालों के जवाब सहायता केंद्र में हैं। जब आपका टिकट किसी सहायता लेख से मेल खाता है, तो वह टिकट में अपने आप जुड़ जाता है; टिकट फिर भी एडमिन के लिए खुला रहता है।	Kai sawalon ke jawab Help center me hain. Jab aapka ticket kisi help article se match karta hai, to woh ticket me apne aap jud jata hai; ticket phir bhi admin ke liye khula rehta hai.
+Marking a ticket solved sends a short automatic email even without a written answer.	टिकट हल चिह्नित करने पर बिना लिखे जवाब के भी एक छोटा स्वचालित ईमेल जाता है।	Ticket solved mark karne par bina likhe jawab ke bhi ek chhota automatic email jata hai.
+My account and data	मेरा खाता और डेटा	Mera account aur data
+My tickets	मेरे टिकट	Mere tickets
+Navy and blue, square corners, compact headings. Formal.	नेवी और नीला, चौकोर कोने, सघन शीर्षक। औपचारिक।	Navy aur blue, square corners, compact headings. Formal.
+New support ticket #{x1} ({x2}): {x3}	नया सहायता टिकट #{x1} ({x2}): {x3}	Naya support ticket #{x1} ({x2}): {x3}
+No licence or registration document has been uploaded. Verified organisations rank higher in matching. Verify anyway?	कोई लाइसेंस या पंजीकरण दस्तावेज़ अपलोड नहीं हुआ है। सत्यापित संगठन मिलान में ऊपर आते हैं। फिर भी सत्यापित करें?	Koi licence ya registration document upload nahi hua hai. Verified organisations matching me upar aate hain. Phir bhi verify karein?
+No licence or registration document has been uploaded. Verify anyway? You can also approve the account now and verify after a document arrives.	कोई लाइसेंस या पंजीकरण दस्तावेज़ अपलोड नहीं हुआ है। फिर भी सत्यापित करें? आप अभी खाता स्वीकृत करके दस्तावेज़ आने के बाद सत्यापित भी कर सकते हैं।	Koi licence ya registration document upload nahi hua hai. Phir bhi verify karein? Aap abhi account approve karke document aane ke baad verify bhi kar sakte hain.
+No location yet. Without it, partners cannot be matched by distance and route planning does not work. Use “Use my current location” or type the latitude and longitude, then Save.	अभी स्थान नहीं है। इसके बिना साझेदार दूरी से नहीं मिलाए जा सकते और रूट योजना काम नहीं करती। “मेरा वर्तमान स्थान” इस्तेमाल करें या अक्षांश-देशांतर लिखें, फिर सहेजें।	Abhi location nahi hai. Iske bina partners doori se match nahi ho sakte aur route plan kaam nahi karta. “Use my current location” use karein ya latitude-longitude likhein, phir Save karein.
+No preloader.	कोई प्रीलोडर नहीं।	Koi preloader nahi.
+No states listed	कोई राज्य सूचीबद्ध नहीं	Koi state list me nahi
+No tickets	कोई टिकट नहीं	Koi ticket nahi
+No tickets yet	अभी कोई टिकट नहीं	Abhi koi ticket nahi
+normal	सामान्य	normal
+Not available yet — the administrator has not connected it	अभी उपलब्ध नहीं — एडमिन ने इसे नहीं जोड़ा है	Abhi available nahi — admin ne ise connect nahi kiya
+not connected yet	अभी जुड़ा नहीं	abhi connected nahi
+Not in the list — type it	सूची में नहीं — खुद लिखें	List me nahi — khud likhein
+Not verified	सत्यापित नहीं	Verified nahi
+Once per visit	हर विज़िट में एक बार	Har visit me ek baar
+One style changes every panel (admin, food provider, NGO) and the website together. Click to preview on this screen; nothing changes for others until you save. Pages, buttons and forms stay where they are, and every style works in Light, Dark and Night, on phones, and in every language. High contrast mode always keeps its own colours.	एक स्टाइल हर पैनल (एडमिन, खाद्य प्रदाता, एनजीओ) और वेबसाइट को एक साथ बदलती है। इस स्क्रीन पर पूर्वावलोकन के लिए क्लिक करें; सहेजने तक दूसरों के लिए कुछ नहीं बदलता। पेज, बटन और फ़ॉर्म अपनी जगह रहते हैं, और हर स्टाइल लाइट, डार्क और नाइट में, फ़ोन पर और हर भाषा में चलती है। हाई कॉन्ट्रास्ट मोड हमेशा अपने रंग रखता है।	Ek style har panel (admin, food provider, NGO) aur website ko ek saath badalti hai. Is screen par preview ke liye click karein; save karne tak doosron ke liye kuch nahi badalta. Pages, buttons aur forms apni jagah rehte hain, aur har style Light, Dark aur Night me, phone par aur har bhasha me chalti hai. High contrast mode hamesha apne rang rakhta hai.
+Open	खोलें	Kholein
+Open Help center	सहायता केंद्र खोलें	Help center kholein
+Open on WasteLess	WasteLess पर खुले	WasteLess par open
+Open Share a story	कहानी साझा करें खोलें	Share a story kholein
+Payments, documents, food safety and account questions are always answered by a person, never automatically.	भुगतान, दस्तावेज़, खाद्य सुरक्षा और खाते के सवालों का जवाब हमेशा एक व्यक्ति देता है, कभी अपने आप नहीं।	Payment, documents, food safety aur account ke sawalon ka jawab hamesha ek insaan deta hai, kabhi automatic nahi.
+People who could not reset their password with security questions or a code ask here. Check that the request is genuine (for example by phone), then email them a one-time link (valid 24 hours), or create the link and send it yourself.	जो लोग सुरक्षा प्रश्नों या कोड से पासवर्ड रीसेट नहीं कर पाए, वे यहाँ अनुरोध करते हैं। जाँचें कि अनुरोध असली है (जैसे फ़ोन करके), फिर उन्हें एक बार का लिंक ईमेल करें (24 घंटे मान्य), या लिंक बनाकर खुद भेजें।	Jo log security questions ya code se password reset nahi kar paaye, woh yahan request karte hain. Check karein ki request asli hai (jaise phone karke), phir unhe ek-baar ka link email karein (24 ghante valid), ya link banakar khud bhejein.
+Pickups and deliveries	पिकअप और डिलीवरी	Pickups aur deliveries
+Plan and billing	प्लान और बिलिंग	Plan aur billing
+Predict.	पूर्वानुमान।	Predict.
+Preloader	प्रीलोडर	Preloader
+Preloaders could not be loaded. Reload the page.	प्रीलोडर लोड नहीं हो सके। पेज दोबारा लोड करें।	Preloaders load nahi ho sake. Page reload karein.
+Premium Gold	प्रीमियम गोल्ड	Premium Gold
+Problem	समस्या	Problem
+Question 1	प्रश्न 1	Sawal 1
+Question 2	प्रश्न 2	Sawal 2
+Receipts and certificates	रसीदें और प्रमाणपत्र	Receipts aur certificates
+Remove security questions?	सुरक्षा प्रश्न हटाएँ?	Security questions hatayein?
+Replies are also emailed to you.	जवाब आपको ईमेल भी किए जाते हैं।	Reply aapko email bhi kiye jaate hain.
+Reply on ticket #{x1}: {x2}	टिकट #{x1} पर जवाब: {x2}	Ticket #{x1} par reply: {x2}
+Reply sent	जवाब भेजा गया	Reply bhej diya
+Rescue.	बचाएँ।	Rescue.
+Reset password	पासवर्ड रीसेट करें	Password reset karein
+Route cannot be planned yet	अभी रूट नहीं बन सकता	Abhi route nahi ban sakta
+Save for everyone	सभी के लिए सहेजें	Sabke liye save karein
+Save questions	प्रश्न सहेजें	Sawal save karein
+Screen density	स्क्रीन घनत्व	Screen density
+Security questions	सुरक्षा प्रश्न	Security questions
+Security questions are not set up for this account (or the email is not registered). Choose another way below.	इस खाते के लिए सुरक्षा प्रश्न सेट नहीं हैं (या ईमेल पंजीकृत नहीं है)। नीचे कोई और तरीका चुनें।	Is account ke liye security questions set nahi hain (ya email registered nahi hai). Neeche koi aur tarika chunein.
+Security questions saved	सुरक्षा प्रश्न सहेजे गए	Security questions save ho gaye
+Send a new code	नया कोड भेजें	Naya code bhejein
+Send answer	जवाब भेजें	Jawab bhejein
+Send reply	जवाब भेजें	Reply bhejein
+Send ticket	टिकट भेजें	Ticket bhejein
+Set	सेट है	Set hai
+shown in their panel (email not connected)	उनके पैनल में दिखेगा (ईमेल जुड़ा नहीं)	unke panel me dikhega (email connected nahi)
+Shown on every full page load (not on moving between panel pages).	हर बार पूरा पेज लोड होने पर दिखता है (पैनल के पेज बदलने पर नहीं)।	Har full page load par dikhta hai (panel ke pages badalne par nahi).
+Shown when the website or panel is first opened in a browser tab session. Recommended.	ब्राउज़र टैब सत्र में वेबसाइट या पैनल पहली बार खुलने पर दिखता है। सुझाया गया।	Browser tab session me website ya panel pehli baar khulne par dikhta hai. Recommended.
+Soft Minimal	सॉफ़्ट मिनिमल	Soft Minimal
+solved	हल हुआ	solved
+Something else	कुछ और	Kuch aur
+Something is not working	कुछ काम नहीं कर रहा	Kuch kaam nahi kar raha
+State	राज्य	Rajya
+Status after sending	भेजने के बाद स्थिति	Bhejne ke baad status
+Style	स्टाइल	Style
+Support	सहायता	Support
+Support inbox	सहायता इनबॉक्स	Support inbox
+Support team	सहायता टीम	Support team
+The answers do not match.	उत्तर मेल नहीं खाते।	Jawab match nahi karte.
+The browser allows location only on https:// websites (or localhost).	ब्राउज़र स्थान केवल https:// वेबसाइटों (या localhost) पर देता है।	Browser location sirf https:// websites (ya localhost) par deta hai.
+The email could not be sent. Check Integrations → Email, or use “Create link”.	ईमेल नहीं भेजा जा सका। इंटीग्रेशन → ईमेल जाँचें, या “लिंक बनाएँ” इस्तेमाल करें।	Email nahi bheja ja saka. Integrations → Email check karein, ya “Create link” use karein.
+The original WasteLess look. Uses your brand colours from Logo & branding.	मूल WasteLess रूप। लोगो और ब्रांडिंग के आपके ब्रांड रंग इस्तेमाल करता है।	Original WasteLess look. Logo & branding ke aapke brand colours use karta hai.
+The preloader has no text and no fake percentage. It disappears as soon as the page is ready (at most 3.5 seconds), and people who turned off animations on their device see a still picture.	प्रीलोडर में न कोई टेक्स्ट है न नकली प्रतिशत। पेज तैयार होते ही यह गायब हो जाता है (अधिकतम 3.5 सेकंड), और जिन्होंने डिवाइस पर एनिमेशन बंद किए हैं उन्हें स्थिर चित्र दिखता है।	Preloader me na koi text hai na fake percentage. Page ready hote hi gayab ho jata hai (zyada se zyada 3.5 second), aur jinhone device par animation band kiye hain unhe still picture dikhta hai.
+This code is wrong or has expired. Ask for a new one.	यह कोड गलत है या समाप्त हो गया है। नया कोड माँगें।	Ye code galat hai ya expire ho gaya hai. Naya code maangein.
+This link uses “localhost”, so phones and other computers cannot open it. Ask the administrator to set PUBLIC_URL in the .env file to the website address (for example https://yourdomain.in, or http://192.168.1.20:3000 on the same Wi-Fi) and restart.	यह लिंक “localhost” इस्तेमाल करता है, इसलिए फ़ोन और दूसरे कंप्यूटर इसे नहीं खोल सकते। एडमिन से .env फ़ाइल में PUBLIC_URL को वेबसाइट के पते पर सेट करने (जैसे https://yourdomain.in, या उसी वाई-फ़ाई पर http://192.168.1.20:3000) और रीस्टार्ट करने को कहें।	Ye link “localhost” use karta hai, isliye phone aur doosre computer ise nahi khol sakte. Admin se .env file me PUBLIC_URL ko website ke address par set karne (jaise https://yourdomain.in, ya usi Wi-Fi par http://192.168.1.20:3000) aur restart karne ko kahein.
+This organisation has not uploaded any licence or registration document. Verified organisations rank higher in matching, so check a document first.	इस संगठन ने कोई लाइसेंस या पंजीकरण दस्तावेज़ अपलोड नहीं किया है। सत्यापित संगठन मिलान में ऊपर आते हैं, इसलिए पहले दस्तावेज़ जाँचें।	Is organisation ne koi licence ya registration document upload nahi kiya hai. Verified organisations matching me upar aate hain, isliye pehle document check karein.
+Ticket #{n} sent.	टिकट #{n} भेजा गया।	Ticket #{n} bhej diya.
+Ticket not found	टिकट नहीं मिला	Ticket nahi mila
+To tell people about food that reached someone, use the Share a story page.	किसी तक पहुँचे भोजन के बारे में बताने के लिए “कहानी साझा करें” पेज इस्तेमाल करें।	Kisi tak pahunche khane ke baare me batane ke liye Share a story page use karein.
+Too many wrong answers. Try again after 30 minutes or choose another way.	बहुत सारे गलत उत्तर। 30 मिनट बाद फिर कोशिश करें या कोई और तरीका चुनें।	Bahut saare galat jawab. 30 minute baad dobara try karein ya koi aur tarika chunein.
+Undo changes	बदलाव वापस लें	Changes wapas lein
+Update status	स्थिति बदलें	Status update karein
+Updated	अपडेट हुआ	Updated
+urgent	तत्काल	urgent
+Use where I am now	अभी जहाँ हूँ वहाँ से	Abhi jahan hoon wahan se
+Used on “Forgot password”: answer both to choose a new password. Pick answers that only you know and that do not change. Answers are stored only in scrambled (hashed) form; capital letters and extra spaces do not matter.	“पासवर्ड भूल गए” पर काम आते हैं: नया पासवर्ड चुनने के लिए दोनों के उत्तर दें। ऐसे उत्तर चुनें जो केवल आप जानते हों और न बदलें। उत्तर केवल बदले हुए (हैश) रूप में सहेजे जाते हैं; बड़े अक्षर और अतिरिक्त स्पेस से फ़र्क नहीं पड़ता।	“Forgot password” par kaam aate hain: naya password chunne ke liye dono ke jawab dein. Aise jawab chunein jo sirf aap jaante hon aur na badlein. Jawab sirf scrambled (hashed) form me save hote hain; capital letters aur extra space se farak nahi padta.
+Verify anyway	फिर भी सत्यापित करें	Phir bhi verify karein
+Warm Saffron	गर्म केसरिया	Warm Saffron
+Warm saffron and maroon. Festive and friendly.	गर्म केसरिया और मैरून। त्योहारी और दोस्ताना।	Garm kesariya aur maroon. Tyohari aur friendly.
+Website visitor	वेबसाइट आगंतुक	Website visitor
+what happened, when, which pickup or page	क्या हुआ, कब, कौन सा पिकअप या पेज	kya hua, kab, kaun sa pickup ya page
+When to show the preloader	प्रीलोडर कब दिखे	Preloader kab dikhe
+When you send one, it appears here with every reply.	जब आप भेजेंगे, यह हर जवाब के साथ यहाँ दिखेगा।	Jab aap bhejenge, ye har reply ke saath yahan dikhega.
+Write a reply or change the status	जवाब लिखें या स्थिति बदलें	Reply likhein ya status badlein
+You	आप	Aap
+You are previewing unsaved changes.	आप बिना सहेजे बदलावों का पूर्वावलोकन देख रहे हैं।	Aap bina save kiye changes ka preview dekh rahe hain.
+You will not be able to use them on “Forgot password”.	आप इन्हें “पासवर्ड भूल गए” पर इस्तेमाल नहीं कर पाएँगे।	Aap inhe “Forgot password” par use nahi kar payenge.
+Your answer	आपका जवाब	Aapka jawab
+Your city / town / district	आपका शहर / कस्बा / ज़िला	Aapka shahar / kasba / zila
+Your data stays in your account. Admin sign-in is separate.	आपका डेटा आपके खाते में रहता है। एडमिन साइन-इन अलग है।	Aapka data aapke account me rehta hai. Admin sign-in alag hai.
+Your organisation was verified by the administrator, but no document is on file yet. Please upload your licence or registration certificate so the verification stays valid.	आपके संगठन को एडमिन ने सत्यापित किया है, पर अभी कोई दस्तावेज़ जमा नहीं है। कृपया अपना लाइसेंस या पंजीकरण प्रमाणपत्र अपलोड करें ताकि सत्यापन मान्य रहे।	Aapki organisation ko admin ne verify kiya hai, par abhi koi document file par nahi hai. Kripya apna licence ya registration certificate upload karein taaki verification valid rahe.
+Your password was changed. If this was not you, contact the administrator at once.	आपका पासवर्ड बदला गया। अगर यह आपने नहीं किया, तो तुरंत एडमिन से संपर्क करें।	Aapka password badal gaya. Agar ye aapne nahi kiya, to turant admin se contact karein.
+Your questions	आपके प्रश्न	Aapke sawal
+Food rescue network	भोजन बचाव नेटवर्क	Food rescue network
+Use my current location	मेरा वर्तमान स्थान इस्तेमाल करें	Meri current location use karein
+In which town or village was your mother born?	आपकी माँ का जन्म किस कस्बे या गाँव में हुआ था?	Aapki maa ka janm kis kasbe ya gaon me hua tha?
+What was the name of your first school?	आपके पहले स्कूल का नाम क्या था?	Aapke pehle school ka naam kya tha?
+What was the first dish you learnt to cook?	आपने सबसे पहले कौन सा व्यंजन बनाना सीखा?	Aapne sabse pehle kaun si dish banana seekha?
+What is the name of the street you grew up on?	जिस गली में आप बड़े हुए उसका नाम क्या है?	Jis gali me aap bade hue uska naam kya hai?
+What was the make of your first bicycle or scooter?	आपकी पहली साइकिल या स्कूटर किस कंपनी की थी?	Aapki pehli cycle ya scooter kis company ki thi?
+What is your oldest cousin’s first name?	आपके सबसे बड़े चचेरे/ममेरे भाई-बहन का पहला नाम क्या है?	Aapke sabse bade cousin ka pehla naam kya hai?
+In which city did you get your first job?	आपको पहली नौकरी किस शहर में मिली?	Aapko pehli naukri kis shahar me mili?
+What was the name of your childhood best friend?	आपके बचपन के सबसे अच्छे दोस्त का नाम क्या था?	Aapke bachpan ke sabse achhe dost ka naam kya tha?

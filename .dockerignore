@@ -1,0 +1,6 @@
+data
+.env
+tests
+node_modules
+ai-service
+**/__pycache__

@@ -1,0 +1,433 @@
+# WAI v.1.02 — part 8
+Message from the people you fed via {x1}: “{x2}”	{x1} के ज़रिए जिन्हें आपने खिलाया, उनका संदेश: “{x2}”	{x1} ke zariye jinhe aapne khilaya unka message: “{x2}”
+Messages sent	भेजे गए संदेश	Bheje gaye messages
+Meta app (Facebook, Instagram, Threads, ads)	Meta ऐप (Facebook, Instagram, Threads, विज्ञापन)	Meta app (Facebook, Instagram, Threads, ads)
+Meta rejected the campaign:	Meta ने अभियान अस्वीकार किया:	Meta ne campaign reject kiya:
+Meta WhatsApp Business: phone number ID, token and an approved template.	Meta WhatsApp Business: फ़ोन नंबर ID, टोकन और स्वीकृत टेम्पलेट।	Meta WhatsApp Business: phone number ID, token aur approved template.
+Meta will charge your ad account up to {b} {c} per day.	Meta आपके विज्ञापन खाते से प्रतिदिन अधिकतम {b} {c} लेगा।	Meta aapke ad account se roz maximum {b} {c} lega.
+Method	तरीका	Method
+metric	मीट्रिक	metric
+Minutes between rounds	राउंड के बीच मिनट	Rounds ke beech minute
+Minutes to accept	स्वीकार करने में मिनट	Accept karne mein minute
+Missed call / IVR (Twilio Voice)	मिस्ड कॉल / IVR (Twilio Voice)	Missed call / IVR (Twilio Voice)
+Mobile number for SMS / WhatsApp	SMS / WhatsApp के लिए मोबाइल नंबर	SMS / WhatsApp ke liye mobile number
+Model comparison (lower error is better)	मॉडल तुलना (कम त्रुटि बेहतर)	Model comparison (kam error behtar)
+monitoring	निगरानी	monitoring
+Monitoring	निगरानी	Monitoring
+month	महीना	mahina
+Morning briefing · {d}	सुबह की ब्रीफ़िंग · {d}	Morning briefing · {d}
+Music (optional)	संगीत (वैकल्पिक)	Music (optional)
+Mute it, add music, fade in and out	आवाज़ बंद करो, संगीत जोड़ो, फ़ेड इन और आउट	Mute karo, music add karo, fade in aur out
+My donor pickups	मेरे दान पिकअप	Mere donor pickups
+My files	मेरी फ़ाइलें	Meri files
+My tasks	मेरे काम	Mere tasks
+Namaste! I am the WasteLess assistant. Ask me about forecasts, waste, surplus, pickups or how the platform works.	नमस्ते! मैं WasteLess सहायक हूँ। पूर्वानुमान, बर्बादी, अतिरिक्त खाना, पिकअप या प्लेटफ़ॉर्म कैसे काम करता है, इस बारे में पूछें।	Namaste! Main WasteLess assistant hoon. Forecast, waste, surplus, pickups ya platform kaise kaam karta hai, iske baare mein poochhein.
+Name shown here	यहाँ दिखने वाला नाम	Yahan dikhne wala naam
+Name shown to your team	आपकी टीम को दिखने वाला नाम	Aapki team ko dikhne wala naam
+Nearby surplus shows listings that match your capacity and diet, best first.	Nearby surplus आपकी क्षमता और आहार से मेल खाती लिस्टिंग दिखाता है, सबसे अच्छी पहले।	Nearby surplus aapki capacity aur diet se match karti listings dikhata hai, best pehle.
+Need	ज़रूरत	Zaroorat
+Needed	ज़रूरी	Zaroori
+New ad campaign	नया विज्ञापन अभियान	Naya ad campaign
+New API key	नई API कुंजी	Nayi API key
+New campaign	नया अभियान	Naya campaign
+New items	नए आइटम	Naye items
+New key	नई कुंजी	Nayi key
+New kitchens and NGOs wait for approval and document checks.	नई रसोइयाँ और NGO स्वीकृति और दस्तावेज़ जाँच का इंतज़ार करते हैं।	Nayi kitchens aur NGOs approval aur document check ka intezaar karte hain.
+New post	नई पोस्ट	Nayi post
+New tracked link	नया ट्रैक लिंक	Naya tracked link
+New version created	नया संस्करण बना	Naya version bana
+New webhook	नया वेबहुक	Naya webhook
+Next	आगे	Aage
+Next steps	अगले कदम	Next steps
+NGOs	NGO	NGOs
+No accepted pickups with a location	स्थान वाले कोई स्वीकृत पिकअप नहीं	Location wale koi accepted pickups nahi
+No accounts connected yet	अभी कोई खाता नहीं जुड़ा	Abhi koi account connect nahi
+No answers yet	अभी कोई जवाब नहीं	Abhi koi jawab nahi
+No articles found	कोई लेख नहीं मिला	Koi article nahi mila
+No backups yet	अभी कोई बैकअप नहीं	Abhi koi backup nahi
+No campaigns yet	अभी कोई अभियान नहीं	Abhi koi campaign nahi
+No checks yet	अभी कोई जाँच नहीं	Abhi koi check nahi
+No containers yet	अभी कोई कंटेनर नहीं	Abhi koi container nahi
+No devices yet	अभी कोई डिवाइस नहीं	Abhi koi device nahi
+No documents uploaded	कोई दस्तावेज़ अपलोड नहीं	Koi document upload nahi
+No donor offers yet	अभी कोई दान पेशकश नहीं	Abhi koi donor offer nahi
+No emergencies	कोई आपातकाल नहीं	Koi emergency nahi
+No errors 🎉	कोई त्रुटि नहीं 🎉	Koi error nahi 🎉
+No food logs in the last 30 days yet.	पिछले 30 दिनों में अभी कोई खाद्य लॉग नहीं।	Pichhle 30 dinon mein abhi koi food log nahi.
+No food that was already served on a plate	थाली में परोसा जा चुका खाना नहीं	Thaali mein parosa ja chuka khana nahi
+No food-safety complaints (6 months)	कोई खाद्य-सुरक्षा शिकायत नहीं (6 महीने)	Koi food-safety complaint nahi (6 mahine)
+No forecast for this item yet — train the model and refresh forecasts first	इस आइटम का अभी पूर्वानुमान नहीं — पहले मॉडल ट्रेन करें और पूर्वानुमान ताज़ा करें	Is item ka abhi forecast nahi — pehle model train karein aur forecasts refresh karein
+No fridges yet	अभी कोई फ़्रिज नहीं	Abhi koi fridge nahi
+No holidays yet	अभी कोई छुट्टी नहीं	Abhi koi chhutti nahi
+No hotspots marked by NGOs yet	NGO ने अभी कोई हॉटस्पॉट नहीं चिह्नित किया	NGOs ne abhi koi hotspot mark nahi kiya
+No hotspots yet	अभी कोई हॉटस्पॉट नहीं	Abhi koi hotspot nahi
+No hours yet	अभी कोई घंटे नहीं	Abhi koi hours nahi
+No items in the sale	बिक्री में कोई आइटम नहीं	Sale mein koi item nahi
+No keys yet	अभी कोई कुंजी नहीं	Abhi koi key nahi
+No media (text only)	कोई मीडिया नहीं (केवल टेक्स्ट)	Koi media nahi (sirf text)
+No model has been trained yet.	अभी कोई मॉडल ट्रेन नहीं हुआ।	Abhi koi model train nahi hua.
+no noise — no formal privacy guarantee	शोर नहीं — कोई औपचारिक निजता गारंटी नहीं	no noise — koi formal privacy guarantee nahi
+No offers near you right now	अभी आपके पास कोई पेशकश नहीं	Abhi aapke paas koi offer nahi
+No payments yet	अभी कोई भुगतान नहीं	Abhi koi payment nahi
+No photo for this pickup	इस पिकअप की कोई फ़ोटो नहीं	Is pickup ki koi photo nahi
+no pickups matched	कोई पिकअप मेल नहीं खाया	koi pickup match nahi hua
+No posts yet	अभी कोई पोस्ट नहीं	Abhi koi post nahi
+No recalls	कोई रिकॉल नहीं	Koi recall nahi
+No receipts yet	अभी कोई रसीद नहीं	Abhi koi receipt nahi
+No registrations are waiting.	कोई पंजीकरण इंतज़ार में नहीं है।	Koi registration intezaar mein nahi hai.
+No sponsors yet	अभी कोई प्रायोजक नहीं	Abhi koi sponsor nahi
+No tasks right now	अभी कोई काम नहीं	Abhi koi task nahi
+No trained model or not enough history for this item yet	अभी कोई ट्रेन मॉडल नहीं या इस आइटम का पर्याप्त इतिहास नहीं	Abhi koi trained model nahi ya is item ki kaafi history nahi
+No volunteer hours recorded yet	अभी स्वयंसेवा के घंटे दर्ज नहीं	Abhi volunteer hours record nahi
+No weather data	मौसम डेटा नहीं	Mausam data nahi
+No webhooks yet	अभी कोई वेबहुक नहीं	Abhi koi webhook nahi
+No.	क्रमांक	No.
+Nobody yet	अभी कोई नहीं	Abhi koi nahi
+Noise	शोर	Noise
+non-veg	मांसाहारी	non-veg
+None	कोई नहीं	Koi nahi
+none yet	अभी कोई नहीं	abhi koi nahi
+None yet	अभी कोई नहीं	Abhi koi nahi
+Not a valid code	मान्य कोड नहीं	Valid code nahi
+Not eating	नहीं खाएँगे	Nahi khayenge
+Not enough data yet.	अभी पर्याप्त डेटा नहीं।	Abhi kaafi data nahi.
+Not enough kitchen data on the platform yet for this day ({n} logs). Register your kitchen and the AI learns from your own records.	इस दिन के लिए प्लेटफ़ॉर्म पर अभी पर्याप्त रसोई डेटा नहीं ({n} लॉग)। अपनी रसोई पंजीकृत करें और AI आपके अपने रिकॉर्ड से सीखेगा।	Is din ke liye platform par abhi kaafi kitchen data nahi ({n} logs). Apni kitchen register karein aur AI aapke apne records se seekhega.
+Not enough kitchen data yet — at least two kitchens with a few weeks of logs are needed	अभी पर्याप्त रसोई डेटा नहीं — कुछ हफ़्तों के लॉग वाली कम से कम दो रसोइयाँ चाहिए	Abhi kaafi kitchen data nahi — kuchh hafton ke logs wali kam se kam do kitchens chahiye
+Not enough pickups yet	अभी पर्याप्त पिकअप नहीं	Abhi kaafi pickups nahi
+Not possible while viewing as a user	उपयोगकर्ता के रूप में देखते समय संभव नहीं	User ki tarah dekhte waqt possible nahi
+Not your certificate	यह आपका प्रमाणपत्र नहीं	Yeh aapka certificate nahi
+Not your pickup	यह आपका पिकअप नहीं	Yeh aapka pickup nahi
+Notes	नोट्स	Notes
+Nothing created yet	अभी कुछ नहीं बनाया	Abhi kuchh nahi banaya
+Nothing expires in the next 24 hours.	अगले 24 घंटे में कुछ समाप्त नहीं होगा।	Agle 24 ghante mein kuchh expire nahi hoga.
+Nothing open near you right now. You will be notified when food is listed.	अभी आपके पास कुछ खुला नहीं। खाना सूचीबद्ध होने पर आपको सूचना मिलेगी।	Abhi aapke paas kuchh open nahi. Khana list hone par aapko notification milega.
+Nothing ticked = all events.	कुछ न चुना = सभी इवेंट।	Kuchh tick nahi = sabhi events.
+Nothing to confirm	पुष्टि के लिए कुछ नहीं	Confirm karne ko kuchh nahi
+Nothing unusual	कुछ असामान्य नहीं	Kuchh unusual nahi
+Notifications are blocked for this site in the browser settings	ब्राउज़र सेटिंग में इस साइट की सूचनाएँ बंद हैं	Browser settings mein is site ke notifications blocked hain
+Notifications turned on for this device	इस डिवाइस के लिए सूचनाएँ चालू हुईं	Is device ke liye notifications on ho gaye
+Numbers in posters and reports come from your real records. Hindi, Hinglish and English are supported — write “in Hindi” in the prompt.	पोस्टर और रिपोर्ट की संख्याएँ आपके असली रिकॉर्ड से आती हैं। हिंदी, हिंग्लिश और अंग्रेज़ी चलती है — प्रॉम्प्ट में “in Hindi” लिखें।	Posters aur reports ke numbers aapke asli records se aate hain. Hindi, Hinglish aur English chalti hai — prompt mein “in Hindi” likhein.
+Nutrition uses the kcal/protein you set on menu items; for {p} of meals the default per meal ({k} kcal, {g} g protein) was used.	पोषण मेनू आइटम पर दिए kcal/प्रोटीन से है; {p} भोजन के लिए प्रति भोजन डिफ़ॉल्ट ({k} kcal, {g} g प्रोटीन) लिया गया।	Nutrition menu items par diye kcal/protein se hai; {p} meals ke liye har meal default ({k} kcal, {g} g protein) liya gaya.
+OAuth 2.0 user token (use “Connect with X”)	OAuth 2.0 यूज़र टोकन (“Connect with X” इस्तेमाल करें)	OAuth 2.0 user token (“Connect with X” use karein)
+OAuth redirect (Google)	OAuth रीडायरेक्ट (Google)	OAuth redirect (Google)
+OAuth redirect (LinkedIn)	OAuth रीडायरेक्ट (LinkedIn)	OAuth redirect (LinkedIn)
+OAuth redirect (Meta)	OAuth रीडायरेक्ट (Meta)	OAuth redirect (Meta)
+OAuth token (use “Connect with Google”)	OAuth टोकन (“Connect with Google” इस्तेमाल करें)	OAuth token (“Connect with Google” use karein)
+Occasion	अवसर	Mauka
+Offer not found	पेशकश नहीं मिली	Offer nahi mila
+Office event	दफ़्तर का कार्यक्रम	Office event
+OK	ठीक है	OK
+Old-age home	वृद्धाश्रम	Old-age home
+Older versions stay.	पुराने संस्करण बने रहेंगे।	Purane versions rahenge.
+On days with rain in the forecast, reduce preparation by about 10–15%.	जिन दिनों बारिश का अनुमान हो, तैयारी लगभग 10–15% कम करें।	Jin dinon baarish ka forecast ho, preparation lagbhag 10–15% kam karein.
+On the waiting list	प्रतीक्षा सूची में	Waiting list mein
+One listing	एक लिस्टिंग	Ek listing
+Online payment is not set up yet — contact the admin	ऑनलाइन भुगतान अभी सेट नहीं — एडमिन से संपर्क करें	Online payment abhi set nahi — admin se contact karein
+Online payment is not set up yet — contact the admin.	ऑनलाइन भुगतान अभी सेट नहीं — एडमिन से संपर्क करें।	Online payment abhi set nahi — admin se contact karein.
+Only a super admin can add countries	केवल सुपर एडमिन देश जोड़ सकता है	Sirf super admin countries add kar sakta hai
+Only a super admin or country admin can add cities	केवल सुपर एडमिन या देश एडमिन शहर जोड़ सकता है	Sirf super admin ya country admin cities add kar sakta hai
+Only a super admin or marketing admin can approve posts	केवल सुपर एडमिन या मार्केटिंग एडमिन पोस्ट स्वीकृत कर सकता है	Sirf super admin ya marketing admin posts approve kar sakta hai
+Only for roles	केवल इन भूमिकाओं के लिए	Sirf in roles ke liye
+Only important (new food, pickups, emergencies, recalls)	केवल ज़रूरी (नया खाना, पिकअप, आपातकाल, रिकॉल)	Sirf zaroori (naya khana, pickups, emergencies, recalls)
+Only in cities	केवल इन शहरों में	Sirf in cities mein
+Only managers	केवल मैनेजर	Sirf managers
+Only managers can add webhooks	केवल मैनेजर वेबहुक जोड़ सकते हैं	Sirf managers webhooks add kar sakte hain
+Only managers can create API keys	केवल मैनेजर API कुंजियाँ बना सकते हैं	Sirf managers API keys bana sakte hain
+Only managers can revoke API keys	केवल मैनेजर API कुंजियाँ रद्द कर सकते हैं	Sirf managers API keys revoke kar sakte hain
+Only NGO managers and admins can add a fridge	केवल NGO मैनेजर और एडमिन फ़्रिज जोड़ सकते हैं	Sirf NGO managers aur admins fridge add kar sakte hain
+Only the host or an admin can remove it	केवल मेज़बान या एडमिन इसे हटा सकता है	Sirf host ya admin ise hata sakta hai
+Only videos have thumbnails	केवल वीडियो के थंबनेल होते हैं	Sirf videos ke thumbnails hote hain
+Open in Google Maps	Google Maps में खोलें	Google Maps mein kholein
+Open page	पेज खोलें	Page kholein
+Open surplus near you:	आपके पास खुला अतिरिक्त खाना:	Aapke paas open surplus:
+Open the Donate food page — no account is needed. Tell us the food, how many people it can feed, the address and until when it stays good. A nearby NGO will collect it.	Donate food पेज खोलें — खाते की ज़रूरत नहीं। बताएँ कौन-सा खाना है, कितने लोगों के लिए, पता और कब तक ठीक रहेगा। पास का NGO ले जाएगा।	Donate food page kholein — account ki zaroorat nahi. Batayein kaunsa khana hai, kitne logon ke liye, address aur kab tak theek rahega. Paas ka NGO le jayega.
+Open the panel exactly as this user sees it (read-only)	पैनल ठीक वैसे खोलें जैसे यह उपयोगकर्ता देखता है (केवल पढ़ने के लिए)	Panel bilkul waise kholein jaise yeh user dekhta hai (read-only)
+Open this page	यह पेज खोलें	Yeh page kholein
+Order not found	ऑर्डर नहीं मिला	Order nahi mila
+Organisation URN (urn:li:organization:123) and token	संस्था URN (urn:li:organization:123) और टोकन	Organisation URN (urn:li:organization:123) aur token
+organisations	संस्थाएँ	organisations
+Other city…	दूसरा शहर…	Doosri city…
+Outside your area	आपके क्षेत्र से बाहर	Aapke area se bahar
+Outside your city	आपके शहर से बाहर	Aapki city se bahar
+Owner	मालिक	Owner
+p95 ms	p95 ms	p95 ms
+packaged	पैकेट वाला	packaged
+Packaged	पैकेट वाला	Packaged
+Packed in clean, food-grade containers with a label: name, time cooked, veg / non-veg	साफ़, फ़ूड-ग्रेड डिब्बों में लेबल के साथ पैक: नाम, पकाने का समय, शाकाहारी / मांसाहारी	Saaf, food-grade dabbon mein label ke saath pack: naam, pakane ka time, veg / non-veg
+Page / account / channel ID	पेज / खाता / चैनल ID	Page / account / channel ID
+Page ID and a Page access token	पेज ID और पेज एक्सेस टोकन	Page ID aur Page access token
+Paid ads	सशुल्क विज्ञापन	Paid ads
+Part	भाग	Part
+partly published	आंशिक रूप से प्रकाशित	partly published
+Partner checks look, smell, packing and temperature	साझेदार रूप, गंध, पैकिंग और तापमान जाँचता है	Partner look, smell, packing aur temperature check karta hai
+Partner ratings	साझेदार रेटिंग	Partner ratings
+Partners told per round	हर राउंड में बताए गए साझेदार	Har round mein bataye gaye partners
+party	पार्टी	party
+Party / function	पार्टी / समारोह	Party / function
+passed	पास	pass
+Password is incorrect	पासवर्ड गलत है	Password galat hai
+Paste the access token, or use “Connect with login”	एक्सेस टोकन डालें, या “Connect with login” इस्तेमाल करें	Access token paste karein, ya “Connect with login” use karein
+Pause	रोकें	Pause karein
+paused	रुका हुआ	paused
+Payment could not be verified	भुगतान सत्यापित नहीं हो सका	Payment verify nahi ho saka
+Payment gateway error:	भुगतान गेटवे त्रुटि:	Payment gateway error:
+Payment received — plan active	भुगतान मिला — प्लान सक्रिय	Payment mila — plan active
+Payment received — your {x1} plan is active until {x2}.	भुगतान मिला — आपका {x1} प्लान {x2} तक सक्रिय है।	Payment mila — aapka {x1} plan {x2} tak active hai.
+Payment window could not load	भुगतान विंडो नहीं खुल सकी	Payment window load nahi ho saki
+Payments	भुगतान	Payments
+Payments (Razorpay)	भुगतान (Razorpay)	Payments (Razorpay)
+PDF document	PDF दस्तावेज़	PDF document
+pending approval	स्वीकृति बाकी	pending approval
+People (NGOs, shelters)	लोग (NGO, आश्रय)	Log (NGOs, shelters)
+people served	लोगों को खिलाया	logon ko khilaya
+People waiting for their city	अपने शहर का इंतज़ार कर रहे लोग	Apni city ka intezaar kar rahe log
+Personalised	व्यक्तिगत	Personalised
+Personalised model per kitchen	हर रसोई का व्यक्तिगत मॉडल	Har kitchen ka personalised model
+Petpooja POS	Petpooja POS	Petpooja POS
+Phone / browser notification	फ़ोन / ब्राउज़र सूचना	Phone / browser notification
+Phone code	फ़ोन कोड	Phone code
+Phone push notifications	फ़ोन पुश सूचनाएँ	Phone push notifications
+Photo file missing	फ़ोटो फ़ाइल नहीं मिली	Photo file missing
+Photo is too large (max 4 MB)	फ़ोटो बहुत बड़ी है (अधिकतम 4 MB)	Photo bahut badi hai (max 4 MB)
+Photo of the handover (proof)	सौंपने की फ़ोटो (सबूत)	Handover ki photo (proof)
+Pick a menu item to see waste, shortage and stock-out chance for every quantity.	हर मात्रा पर बर्बादी, कमी और खत्म होने की संभावना देखने के लिए मेनू आइटम चुनें।	Har quantity par waste, kami aur stock-out chance dekhne ke liye menu item chunein.
+Pick from my prompt	मेरे प्रॉम्प्ट से चुनें	Mere prompt se chunein
+Picked up	उठा लिया	Utha liya
+Pickup address	पिकअप पता	Pickup address
+Pickup checks passed	पिकअप जाँच पास	Pickup checks pass
+Pickup not found	पिकअप नहीं मिला	Pickup nahi mila
+Pickup safety checks	पिकअप सुरक्षा जाँच	Pickup safety checks
+Pickups	पिकअप	Pickups
+Pickups assigned to you appear here with directions.	आपको दिए गए पिकअप रास्ते के साथ यहाँ दिखते हैं।	Aapko diye gaye pickups directions ke saath yahan dikhte hain.
+Picture or video from AI Studio	AI स्टूडियो से फ़ोटो या वीडियो	AI Studio se photo ya video
+Pinterest	Pinterest	Pinterest
+Pinterest app	Pinterest ऐप	Pinterest app
+Place	जगह	Jagah
+Places where people need food. Listings near your hotspots rank higher for you. Only your NGO and admins see them.	वे जगहें जहाँ लोगों को खाने की ज़रूरत है। आपके हॉटस्पॉट के पास की लिस्टिंग आपके लिए ऊपर आती हैं। इन्हें केवल आपका NGO और एडमिन देखते हैं।	Woh jagahein jahan logon ko khane ki zaroorat hai. Aapke hotspots ke paas ki listings aapke liye upar aati hain. Inhe sirf aapka NGO aur admins dekhte hain.
+Plan	प्लान	Plan
+Plan & billing	प्लान और बिलिंग	Plan & billing
+Plan for tomorrow:	कल की योजना:	Kal ka plan:
+Planned quantity: {n} (AI suggests {r})	योजनाबद्ध मात्रा: {n} (AI सुझाव {r})	Planned quantity: {n} (AI suggest karta hai {r})
+Plans must be a JSON list like [{"id":"pro","name":"Pro","amount":999}]	प्लान ऐसी JSON सूची होनी चाहिए [{"id":"pro","name":"Pro","amount":999}]	Plans aisi JSON list honi chahiye [{"id":"pro","name":"Pro","amount":999}]
+Platform impact this month	इस महीने प्लेटफ़ॉर्म का प्रभाव	Is mahine platform ka impact
+Please share only food that was kept covered and safe. Do not share food that smells or looks spoiled.	केवल ढका और सुरक्षित रखा खाना ही दें। बदबू वाला या खराब दिखने वाला खाना न दें।	Sirf dhaka aur safe rakha khana hi dein. Badboo wala ya kharab dikhne wala khana na dein.
+Point your Twilio number to the voice URL below.	अपने Twilio नंबर को नीचे दिए voice URL पर सेट करें।	Apne Twilio number ko neeche diye voice URL par set karein.
+Portrait 4:5	पोर्ट्रेट 4:5	Portrait 4:5
+POS / billing	POS / बिलिंग	POS / billing
+Post	पोस्ट	Post
+Post not found	पोस्ट नहीं मिली	Post nahi mili
+Post to	कहाँ पोस्ट करें	Kahan post karein
+Post to social media	सोशल मीडिया पर पोस्ट करें	Social media par post karein
+Poster / social post	पोस्टर / सोशल पोस्ट	Poster / social post
+Posts	पोस्ट	Posts
+Posts by non-marketing admins wait for approval when approval is turned on in Platform settings.	Platform settings में स्वीकृति चालू हो तो गैर-मार्केटिंग एडमिन की पोस्ट स्वीकृति का इंतज़ार करती हैं।	Platform settings mein approval on ho to non-marketing admins ki posts approval ka intezaar karti hain.
+prepare {n} {unit} (expected {e})	{n} {unit} बनाएँ (अनुमान {e})	{n} {unit} banayein (expected {e})
+Prepare today	आज बनाएँ	Aaj banayein
+prepared	बनाया	banaya
+Prepared more than the AI recommended	AI के सुझाव से ज़्यादा बनाया	AI ke suggestion se zyada banaya
+Press ✦ at the bottom right — ask questions, or say “make a thank-you poster in Hindi”.	नीचे दाएँ ✦ दबाएँ — सवाल पूछें, या कहें “हिंदी में धन्यवाद पोस्टर बनाओ”।	Neeche right ✦ dabayein — sawaal poochhein, ya kahein “Hindi mein thank-you poster banao”.
+Press ✦ at the bottom right for help at any time.	मदद के लिए कभी भी नीचे दाएँ ✦ दबाएँ।	Madad ke liye kabhi bhi neeche right ✦ dabayein.
+Press ✦ to ask about approvals, impact or to make a report.	स्वीकृतियों, प्रभाव या रिपोर्ट बनाने के लिए ✦ दबाएँ।	Approvals, impact ya report banane ke liye ✦ dabayein.
+Previous 30 days: {r}	पिछले 30 दिन: {r}	Pichhle 30 din: {r}
+Privacy budget (ε) for {n} rounds	{n} राउंड का निजता बजट (ε)	{n} rounds ka privacy budget (ε)
+Privacy law	निजता कानून	Privacy law
+Privacy vs accuracy	निजता बनाम सटीकता	Privacy vs accuracy
+problem	समस्या	problem
+Programme	कार्यक्रम	Programme
+Programme: {p}	कार्यक्रम: {p}	Programme: {p}
+Prompt	प्रॉम्प्ट	Prompt
+Protein g per unit (optional)	प्रति यूनिट प्रोटीन g (वैकल्पिक)	Har unit protein g (optional)
+Publish now	अभी प्रकाशित करें	Abhi publish karein
+Published	प्रकाशित	Published
+Published posts stay in the history — delete them on the platform itself	प्रकाशित पोस्ट इतिहास में रहती हैं — उन्हें प्लेटफ़ॉर्म पर ही हटाएँ	Published posts history mein rehti hain — unhe platform par hi delete karein
+publishing	प्रकाशित हो रही है	publish ho rahi hai
+Put this key in the device. It is shown only once.	यह कुंजी डिवाइस में डालें। यह केवल एक बार दिखती है।	Yeh key device mein daalein. Yeh sirf ek baar dikhti hai.
+Quick start	जल्दी शुरुआत	Quick start
+Radius (km)	दायरा (km)	Radius (km)
+Railway station gate 2	रेलवे स्टेशन गेट 2	Railway station gate 2
+Rainy days bring fewer customers	बारिश के दिनों में ग्राहक कम आते हैं	Baarish ke dinon mein customers kam aate hain
+Raw vegetables	कच्ची सब्ज़ियाँ	Kachchi sabziyan
+Razorpay webhook	Razorpay वेबहुक	Razorpay webhook
+reach	पहुँच	reach
+Reach more people	ज़्यादा लोगों तक पहुँचें	Zyada logon tak pahunchein
+Reached	पहुँचा	Pahuncha
+Read aloud	पढ़कर सुनाएँ	Padhkar sunayein
+Read data	डेटा पढ़ें	Data padhein
+Read text (OCR)	टेक्स्ट पढ़ें (OCR)	Text padhein (OCR)
+Read-only view for Food Safety Officers: safety checks at pickup, complaints, recalls, storage temperature and licences.	खाद्य सुरक्षा अधिकारियों के लिए केवल पढ़ने का दृश्य: पिकअप पर सुरक्षा जाँच, शिकायतें, रिकॉल, भंडारण तापमान और लाइसेंस।	Food Safety Officers ke liye read-only view: pickup par safety checks, complaints, recalls, storage temperature aur licences.
+Reading and your data	पढ़ना और आपका डेटा	Reading aur aapka data
+Reading Excel files needs the Python AI service. Save the sheet as CSV, or start the service with: npm run ai	Excel फ़ाइल पढ़ने के लिए Python AI सेवा चाहिए। शीट को CSV में सहेजें, या सेवा शुरू करें: npm run ai	Excel files padhne ke liye Python AI service chahiye. Sheet ko CSV mein save karein, ya service start karein: npm run ai
+Readings · 48 hours	रीडिंग · 48 घंटे	Readings · 48 ghante
+recall	रिकॉल	recall
+Recall food	खाना वापस मँगाएँ	Food recall karein
+Recalls	रिकॉल	Recalls
+Recalls & tracing	रिकॉल और ट्रेसिंग	Recalls & tracing
+receipt	रसीद	receipt
+Receipt	रसीद	Receipt
+Receipt made	रसीद बन गई	Receipt ban gayi
+Receipt no.	रसीद संख्या	Receipt no.
+Receipt not found	रसीद नहीं मिली	Receipt nahi mili
+Receipts	रसीदें	Receipts
+Receipts can be made only for delivered pickups	रसीद केवल डिलीवर हुए पिकअप की बन सकती है	Receipt sirf delivered pickups ki ban sakti hai
+received	प्राप्त	received
+Received by	प्राप्तकर्ता	Received by
+Record	रिकॉर्ड	Record
+Reference	संदर्भ	Reference
+referral	रेफ़रल	referral
+Refresh stats	आँकड़े ताज़ा करें	Stats refresh karein
+Refuse food that is not safe and record the reason	असुरक्षित खाना न लें और कारण दर्ज करें	Unsafe khana na lein aur kaaran record karein
+Regions	क्षेत्र	Regions
+Regions & reach	क्षेत्र और पहुँच	Regions & reach
+Register	पंजीकरण करें	Register karein
+Register a kitchen	रसोई पंजीकृत करें	Kitchen register karein
+Register an NGO	NGO पंजीकृत करें	NGO register karein
+religious	धार्मिक	religious
+Remove the background colour, add our logo top right	बैकग्राउंड रंग हटाओ, ऊपर दाएँ हमारा लोगो जोड़ो	Background colour hatao, upar right hamara logo lagao
+Remove this device?	यह डिवाइस हटाएँ?	Yeh device hatayein?
+Reopen	फिर खोलें	Phir kholein
+Reporting dashboard	रिपोर्टिंग डैशबोर्ड	Reporting dashboard
+requests / min	अनुरोध / मिनट	requests / min
+research	शोध	research
+Research	शोध	Research
+Research export is turned off	शोध निर्यात बंद है	Research export band hai
+Result	परिणाम	Result
+Retry	फिर कोशिश करें	Retry
+Returned	लौटा दिया	Return kiya
+Reusable containers	दोबारा इस्तेमाल होने वाले कंटेनर	Reusable containers
+Review the waste report with each kitchen every month	हर महीने हर रसोई के साथ बर्बादी रिपोर्ट की समीक्षा करें	Har mahine har kitchen ke saath waste report review karein
+Revoke	रद्द करें	Revoke karein
+Revoke this key?	यह कुंजी रद्द करें?	Yeh key revoke karein?
+revoked	रद्द	revoked
+Rice	चावल	Chawal
+right to left (Arabic, Urdu)	दाएँ से बाएँ (अरबी, उर्दू)	right to left (Arabic, Urdu)
+Road distance is estimated as 1.3 × straight-line distance.	सड़क की दूरी सीधी दूरी × 1.3 मानी गई है।	Road distance seedhi doori × 1.3 maani gayi hai.
+Roll number / room number	रोल नंबर / कमरा नंबर	Roll number / room number
+Route plan	रूट प्लान	Route plan
+Safe	सुरक्षित	Safe
+safe until {w}	{w} तक सुरक्षित	{w} tak safe
+Safety score	सुरक्षा स्कोर	Safety score
+same day last week	पिछले हफ़्ते का वही दिन	pichhle hafte ka wahi din
+Satvik	सात्विक	Satvik
+Save draft	ड्राफ़्ट सहेजें	Draft save karein
+saved	सहेजा	saved
+Saved as draft	ड्राफ़्ट के रूप में सहेजा	Draft ki tarah save hua
+scale	तराज़ू	scale
+Scan the code or open the link to check this certificate in the tamper-proof ledger.	छेड़छाड़-रोधी लेजर में यह प्रमाणपत्र जाँचने के लिए कोड स्कैन करें या लिंक खोलें।	Tamper-proof ledger mein yeh certificate check karne ke liye code scan karein ya link kholein.
+Scan this QR code with your authenticator app, or type the key below.	यह QR कोड अपने ऑथेंटिकेटर ऐप से स्कैन करें, या नीचे की कुंजी टाइप करें।	Yeh QR code apne authenticator app se scan karein, ya neeche ki key type karein.
+Schedule	शेड्यूल करें	Schedule karein
+scheduled	शेड्यूल्ड	scheduled
+Scheduled	शेड्यूल हो गया	Schedule ho gaya
+Search by name	नाम से खोजें	Naam se search karein
+Search help	सहायता खोजें	Help search karein
+Secure aggregation error	सुरक्षित एग्रीगेशन त्रुटि	Secure aggregation error
+security	सुरक्षा	security
+Send a photo	फ़ोटो भेजें	Photo bhejein
+Send a test to (email / phone / chat ID):	टेस्ट यहाँ भेजें (ईमेल / फ़ोन / चैट ID):	Test yahan bhejein (email / phone / chat ID):
+Send device readings	डिवाइस रीडिंग भेजें	Device readings bhejein
+Send POS sales	POS बिक्री भेजें	POS sales bhejein
+Send recall	रिकॉल भेजें	Recall bhejein
+Send test	टेस्ट भेजें	Test bhejein
+Send the key in the X-API-Key header.	कुंजी X-API-Key हेडर में भेजें।	Key X-API-Key header mein bhejein.
+sent	भेजा गया	sent
+Sent for approval	स्वीकृति के लिए भेजा	Approval ke liye bheja
+Server errors are high: {x1}% of requests failed in the last minute. Open Monitoring to see which pages.	सर्वर त्रुटियाँ ज़्यादा हैं: पिछले मिनट में {x1}% अनुरोध विफल। कौन-से पेज, यह देखने के लिए Monitoring खोलें।	Server errors zyada hain: pichhle minute mein {x1}% requests fail. Kaunse pages, dekhne ke liye Monitoring kholein.
+Set PUBLIC_URL (your https:// address) in the server settings — logins with Facebook/Google, webhooks and links in messages need it.	सर्वर सेटिंग में PUBLIC_URL (आपका https:// पता) सेट करें — Facebook/Google लॉगिन, वेबहुक और संदेशों के लिंक को इसकी ज़रूरत है।	Server settings mein PUBLIC_URL (aapka https:// address) set karein — Facebook/Google login, webhooks aur messages ke links ko iski zaroorat hai.
+Set PUBLIC_URL first — the platform sends you back to it after login	पहले PUBLIC_URL सेट करें — लॉगिन के बाद प्लेटफ़ॉर्म आपको वहीं वापस भेजता है	Pehle PUBLIC_URL set karein — login ke baad platform aapko wahin wapas bhejta hai
+Settings for {c}	{c} की सेटिंग	{c} ki settings
+Share	साझा करें	Share karein
+Share live location so the kitchen sees when you will arrive.	लाइव लोकेशन साझा करें ताकि रसोई देख सके कि आप कब पहुँचेंगे।	Live location share karein taaki kitchen dekh sake aap kab pahunchenge.
+Share location	लोकेशन साझा करें	Location share karein
+Share surplus in one tap	एक टैप में अतिरिक्त खाना बाँटें	Ek tap mein surplus share karein
+Share your link. When someone registers with it, you both get credit.	अपना लिंक साझा करें। कोई इससे पंजीकरण करे तो दोनों को श्रेय मिलेगा।	Apna link share karein. Koi isse register kare to dono ko credit milega.
+Shared model	साझा मॉडल	Shared model
+shares	शेयर	shares
+shortage	कमी	kami
+Show my pickups	मेरे पिकअप दिखाओ	Mere pickups dikhao
+Show the welcome tour again	स्वागत टूर फिर दिखाएँ	Welcome tour phir dikhayein
+Shown	दिखाया	Dikhaya
+sign-ups	रजिस्ट्रेशन	sign-ups
+Sign-ups	रजिस्ट्रेशन	Sign-ups
+Sign-ups from links	लिंक से रजिस्ट्रेशन	Links se sign-ups
+Size	आकार	Size
+Skip	छोड़ें	Skip
+Slide deck (PPT)	स्लाइड डेक (PPT)	Slide deck (PPT)
+Slowest pages	सबसे धीमे पेज	Sabse slow pages
+Smaller ε means stronger privacy. Computed with the Rényi DP accountant for the Gaussian mechanism, δ = {d}.	छोटा ε यानी मज़बूत निजता। गॉसियन मैकेनिज़्म के लिए Rényi DP अकाउंटेंट से गणना, δ = {d}।	Chhota ε matlab strong privacy. Gaussian mechanism ke liye Rényi DP accountant se calculate, δ = {d}.
+Smallest listing (meals)	सबसे छोटी लिस्टिंग (भोजन)	Sabse chhoti listing (meals)
+Smart bin	स्मार्ट बिन	Smart bin
+Smart scale & sensors	स्मार्ट तराज़ू और सेंसर	Smart scale & sensors
+SMS inbound (other providers)	आने वाले SMS (अन्य प्रदाता)	SMS inbound (other providers)
+SMS inbound (Twilio)	आने वाले SMS (Twilio)	SMS inbound (Twilio)
+SMS, WhatsApp and Telegram work once the administrator connects them. Your number is also used for SMS commands like “SURPLUS 20 dal chawal”.	SMS, WhatsApp और Telegram एडमिन के जोड़ने पर चलते हैं। आपका नंबर “SURPLUS 20 dal chawal” जैसी SMS कमांड के लिए भी इस्तेमाल होता है।	SMS, WhatsApp aur Telegram admin ke connect karne par chalte hain. Aapka number “SURPLUS 20 dal chawal” jaisi SMS commands ke liye bhi use hota hai.
+snacks	नाश्ता-पानी	snacks
+So far {m} meals have reached people through {r} completed rescues.	अब तक {r} पूरे बचावों से {m} भोजन लोगों तक पहुँचे हैं।	Ab tak {r} complete rescues se {m} meals logon tak pahunche hain.
+social	सोशल	social
+Social impact	सामाजिक प्रभाव	Social impact
+Social media	सोशल मीडिया	Social media
+Social media & ads	सोशल मीडिया और विज्ञापन	Social media & ads
+Social post "{x1}" could not be published everywhere — open Social media to see why.	सोशल पोस्ट "{x1}" हर जगह प्रकाशित नहीं हो सकी — कारण देखने के लिए Social media खोलें।	Social post "{x1}" har jagah publish nahi ho saki — kaaran dekhne ke liye Social media kholein.
+sold	बिका	bika
+Some platforms failed — see the post below	कुछ प्लेटफ़ॉर्म विफल रहे — नीचे पोस्ट देखें	Kuchh platforms fail hue — neeche post dekhein
+Someone else claimed this offer, or it has expired	किसी और ने यह पेशकश ले ली, या यह समाप्त हो गई	Kisi aur ne yeh offer le liya, ya yeh expire ho gaya
+Source	स्रोत	Source
+Speak	बोलें	Bolein
+Special day: {n}	खास दिन: {n}	Khaas din: {n}
+Speed up 1.5x and compress for WhatsApp	1.5x तेज़ करो और WhatsApp के लिए छोटा करो	1.5x speed karo aur WhatsApp ke liye compress karo
+spend	खर्च	spend
+spent	खर्च हुआ	kharch hua
+spike	उछाल	spike
+Sponsor	प्रायोजक	Sponsor
+Sponsors	प्रायोजक	Sponsors
+Square 1:1 (Instagram)	चौकोर 1:1 (Instagram)	Square 1:1 (Instagram)
+Start	शुरू करें	Shuru karein
+Start and alert everyone	शुरू करें और सबको सूचित करें	Shuru karein aur sabko alert karein
+Start emergency	आपातकाल शुरू करें	Emergency shuru karein
+Start emergency mode	आपातकालीन मोड शुरू करें	Emergency mode shuru karein
+Start spending on this campaign?	इस अभियान पर खर्च शुरू करें?	Is campaign par kharch shuru karein?
+State / region	राज्य / क्षेत्र	State / region
+Stock expiring in 24 h	24 घंटे में समाप्त होने वाला स्टॉक	24 ghante mein expire hone wala stock
+Stop editing	बदलना बंद करें	Editing band karein
+Stop sharing location	लोकेशन साझा करना बंद करें	Location share karna band karein
+Stops	पड़ाव	Stops
+Storage temperature · 7 days	भंडारण तापमान · 7 दिन	Storage temperature · 7 din
+Storage temperature in range	भंडारण तापमान सीमा में	Storage temperature range mein
+Story / Reel 9:16	स्टोरी / रील 9:16	Story / Reel 9:16
+Students or staff tap this link and say which meals they will eat. No names are stored — roll numbers are hashed. The forecast uses the answers.	छात्र या कर्मचारी यह लिंक खोलकर बताते हैं कि कौन-से भोजन खाएँगे। नाम नहीं सहेजे जाते — रोल नंबर हैश होते हैं। पूर्वानुमान इन जवाबों का उपयोग करता है।	Students ya staff yeh link kholkar batate hain kaunse meals khayenge. Naam save nahi hote — roll numbers hash hote hain. Forecast in jawabon ka use karta hai.
+suggested to prepare	बनाने का सुझाव	banane ka suggestion
+Suggestion	सुझाव	Suggestion
+Summary	सारांश	Summary
+Supplier told us the paneer batch was spoiled	सप्लायर ने बताया कि पनीर का बैच खराब था	Supplier ne bataya ki paneer ka batch kharab tha
+Supported by	सहयोग से	Supported by
+Surplus food	अतिरिक्त खाना	Surplus khana
+Surplus food rescued and delivered through WasteLess AI	WasteLess AI से बचाया और पहुँचाया गया अतिरिक्त खाना	WasteLess AI se bachaya aur pahunchaya gaya surplus khana
+Sustainability (SDG / ESG) report	स्थिरता (SDG / ESG) रिपोर्ट	Sustainability (SDG / ESG) report
+Tamper-proof ledger	छेड़छाड़-रोधी लेजर	Tamper-proof ledger
+Targeting	लक्ष्यीकरण	Targeting
+Telegram	Telegram	Telegram
+Telegram bot	Telegram बॉट	Telegram bot
+Telegram bot webhook	Telegram बॉट वेबहुक	Telegram bot webhook
+Telegram channel	Telegram चैनल	Telegram channel
+Telegram is not set up by the admin yet	एडमिन ने अभी Telegram सेट नहीं किया	Admin ne abhi Telegram set nahi kiya
+Tell the editor what to change	एडिटर को बताएँ क्या बदलना है	Editor ko batayein kya badalna hai
+Tell the kitchen which meals you will eat, so less food is wasted. Your roll number is not stored — only a code made from it.	रसोई को बताएँ कौन-से भोजन खाएँगे, ताकि कम खाना बर्बाद हो। आपका रोल नंबर नहीं सहेजा जाता — केवल उससे बना कोड।	Kitchen ko batayein kaunse meals khayenge, taaki kam khana waste ho. Aapka roll number save nahi hota — sirf usse bana code.
+Tell the mess if you will eat tomorrow:	मेस को बताएँ कि आप कल खाएँगे या नहीं:	Mess ko batayein ki aap kal khayenge ya nahi:
+Tell us how much your kitchen cooks. The AI looks at real kitchens on WasteLess and estimates how much is usually left over.	बताएँ आपकी रसोई कितना पकाती है। AI WasteLess की असली रसोइयों को देखकर अनुमान लगाता है कि आमतौर पर कितना बचता है।	Batayein aapki kitchen kitna pakati hai. AI WasteLess ki asli kitchens dekhkar estimate karta hai ki aamtaur par kitna bachta hai.
+Tell us your city	अपना शहर बताएँ	Apni city batayein
+temperature	तापमान	temperature
+Temperature °C (optional)	तापमान °C (वैकल्पिक)	Temperature °C (optional)
+Temperature alert: {x1} reads {x2} °C (allowed {x3} to {x4} °C). Check the food.	तापमान अलर्ट: {x1} पर {x2} °C (अनुमत {x3} से {x4} °C)। खाना जाँचें।	Temperature alert: {x1} par {x2} °C (allowed {x3} se {x4} °C). Khana check karein.
+Temperature now °C (optional)	अभी का तापमान °C (वैकल्पिक)	Abhi ka temperature °C (optional)
+Template	टेम्पलेट	Template
+Test	टेस्ट	Test
+Test from WasteLess AI	WasteLess AI से टेस्ट	WasteLess AI se test
+Test sent	टेस्ट भेजा गया	Test bheja gaya
+Text copied: {n} characters	टेक्स्ट कॉपी हुआ: {n} अक्षर	Text copy hua: {n} characters
+Text is too long for a QR code	QR कोड के लिए टेक्स्ट बहुत लंबा है	QR code ke liye text bahut lamba hai
+Text size	अक्षरों का आकार	Text size
+Thank you	धन्यवाद	Thank you
+Thank you for {n} meals!	{n} भोजन के लिए धन्यवाद!	{n} meals ke liye dhanyavaad!
+Thank you for sharing food with us!	हमारे साथ खाना बाँटने के लिए धन्यवाद!	Humare saath khana baantne ke liye dhanyavaad!
+Thank you! Nearby NGOs have been told. Keep this page to see who is coming.	धन्यवाद! पास के NGO को बता दिया गया है। कौन आ रहा है, यह देखने के लिए यह पेज रखें।	Dhanyavaad! Paas ke NGOs ko bata diya gaya hai. Kaun aa raha hai, dekhne ke liye yeh page rakhein.
+Thank you! We will email you when WasteLess AI opens in your city.	धन्यवाद! आपके शहर में WasteLess AI शुरू होने पर हम आपको ईमेल करेंगे।	Dhanyavaad! Aapki city mein WasteLess AI shuru hone par hum aapko email karenge.
+thanks	धन्यवाद	thanks
+Thanks! The kitchen will cook the right amount.	धन्यवाद! रसोई सही मात्रा में पकाएगी।	Dhanyavaad! Kitchen sahi quantity mein pakayegi.

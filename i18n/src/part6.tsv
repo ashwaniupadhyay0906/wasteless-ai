@@ -1,0 +1,399 @@
+# WAI v.1.02 — part 6 (English <TAB> Hindi <TAB> Hinglish)
+"{x1}" expired without a pickup. If it is still fit for animals, list it for an animal shelter — otherwise send it to compost.	"{x1}" बिना पिकअप के समाप्त हो गया। अगर यह पशुओं के लिए ठीक है तो पशु आश्रय के लिए सूचीबद्ध करें — वरना कम्पोस्ट में भेजें।	"{x1}" bina pickup ke expire ho gaya. Agar yeh janwaron ke liye theek hai to animal shelter ke liye list karein — warna compost mein bhejein.
+“Kal khaunga?” — meal RSVP	“कल खाऊँगा?” — भोजन RSVP	“Kal khaunga?” — meal RSVP
+{a} empty · {b} broken	{a} खाली · {b} ख़राब	{a} khaali · {b} kharab
+{a} of {b} meals	{b} में से {a} भोजन	{b} mein se {a} meals
+{c} clicks · {j} joined	{c} क्लिक · {j} जुड़े	{c} clicks · {j} jude
+{h} hours between {a} and {b}	{a} से {b} के बीच {h} घंटे	{a} se {b} ke beech {h} ghante
+{n} — {h} hours	{n} — {h} घंटे	{n} — {h} ghante
+{n} account(s)	{n} खाते	{n} account
+{n} account(s) connected	{n} खाते जुड़ गए	{n} account connect ho gaye
+{n} errors	{n} त्रुटियाँ	{n} errors
+{n} holidays imported	{n} छुट्टियाँ आयात हुईं	{n} chhuttiyan import hui
+{n} kg CO₂e avoided	{n} kg CO₂e बचा	{n} kg CO₂e bacha
+{n} kg food rescued	{n} kg खाना बचाया	{n} kg khana bachaya
+{n} listings expired without pickup	{n} लिस्टिंग बिना पिकअप के समाप्त हुईं	{n} listings bina pickup ke expire hui
+{n} listings open now	अभी {n} लिस्टिंग खुली हैं	Abhi {n} listings khuli hain
+{n} meals delivered in {r} completed rescues	{r} पूरे बचावों में {n} भोजन पहुँचाए गए	{r} complete rescues mein {n} meals pahunchaye gaye
+{n} meals delivered in the last 30 days	पिछले 30 दिनों में {n} भोजन पहुँचाए गए	Pichhle 30 dinon mein {n} meals pahunchaye gaye
+{n} meals delivered in total	कुल {n} भोजन पहुँचाए गए	Kul {n} meals pahunchaye gaye
+{n} meals delivered to people in need	ज़रूरतमंदों तक {n} भोजन पहुँचाए गए	Zarooratmandon tak {n} meals pahunchaye gaye
+{n} meals reached people this month	इस महीने {n} भोजन लोगों तक पहुँचे	Is mahine {n} meals logon tak pahunche
+{n} meals saved	{n} भोजन बचाए गए	{n} meals bachaye gaye
+{n} meals today	आज {n} भोजन	Aaj {n} meals
+{n} meals will reach people.	{n} भोजन लोगों तक पहुँचेंगे।	{n} meals logon tak pahunchenge.
+{n} min away ({km} km) · heading to the {to}	{n} मिनट दूर ({km} km) · {to} की ओर	{n} minute door ({km} km) · {to} ki taraf
+{n} not verified	{n} सत्यापित नहीं	{n} verified nahi
+{n} organisations alerted	{n} संस्थाओं को सूचना दी गई	{n} organisations ko alert kiya gaya
+{n} partner organisations involved	{n} साझेदार संस्थाएँ शामिल	{n} partner organisations shamil
+{n} people served (reported by partners)	{n} लोगों को खिलाया (साझेदारों के अनुसार)	{n} logon ko khilaya (partners ke anusaar)
+{n} pickup(s) found — partners alerted	{n} पिकअप मिले — साझेदारों को सूचना दी गई	{n} pickup mile — partners ko alert kiya
+{n} pickups delivered, {m} meals	{n} पिकअप पहुँचाए, {m} भोजन	{n} pickups deliver kiye, {m} meals
+{n} rows have problems	{n} पंक्तियों में समस्या है	{n} rows mein problem hai
+{n} rows saved	{n} पंक्तियाँ सहेजी गईं	{n} rows save ho gayi
+{ok} of {n} pickup safety checks passed	{n} में से {ok} पिकअप सुरक्षा जाँचें पास	{n} mein se {ok} pickup safety checks pass
+{p} kg protein	{p} kg प्रोटीन	{p} kg protein
+{p} vs same day last week	पिछले हफ़्ते के उसी दिन से {p}	Pichhle hafte ke usi din se {p}
+{w} of {p} units wasted	{p} में से {w} यूनिट बर्बाद	{p} mein se {w} units waste
+{x1} is now live — {x2} people on the waiting list can be invited.	{x1} अब लाइव है — प्रतीक्षा सूची के {x2} लोगों को आमंत्रित किया जा सकता है।	{x1} ab live hai — waiting list ke {x2} logon ko invite kiya ja sakta hai.
+{x1} issued a food recall affecting {x2} pickup(s).	{x1} ने खाद्य रिकॉल जारी किया, {x2} पिकअप प्रभावित।	{x1} ne food recall jaari kiya, {x2} pickup affected.
+{x1} issued donation receipt {x2} for "{x3}".	{x1} ने "{x3}" के लिए दान रसीद {x2} जारी की।	{x1} ne "{x3}" ke liye donation receipt {x2} jaari ki.
+{x1} joined WasteLess AI with your invite link. Thank you!	{x1} आपके आमंत्रण लिंक से WasteLess AI से जुड़ा। धन्यवाद!	{x1} aapke invite link se WasteLess AI se juda. Dhanyavaad!
+7-day average	7 दिन का औसत	7 din ka average
+80G / 12A registration number (for donation receipts)	80G / 12A पंजीकरण संख्या (दान रसीदों के लिए)	80G / 12A registration number (donation receipts ke liye)
+80G registration	80G पंजीकरण	80G registration
+A backup is a full copy of the database. To restore, stop the server and replace the database file with the backup.	बैकअप डेटाबेस की पूरी कॉपी है। वापस लाने के लिए सर्वर रोकें और डेटाबेस फ़ाइल को बैकअप से बदलें।	Backup database ki poori copy hai. Restore karne ke liye server rokein aur database file ko backup se badlein.
+A menu item over some days	कुछ दिनों का एक मेनू आइटम	Kuchh dinon ka ek menu item
+A receipt already exists for this pickup	इस पिकअप की रसीद पहले से है	Is pickup ki receipt pehle se hai
+A short cinematic clip of a community kitchen serving food	खाना परोसती सामुदायिक रसोई की छोटी सिनेमाई क्लिप	Khana parosti community kitchen ki chhoti cinematic clip
+A social media post is waiting for approval.	एक सोशल मीडिया पोस्ट स्वीकृति की प्रतीक्षा में है।	Ek social media post approval ka intezaar kar rahi hai.
+A thank-you message for the kitchen (optional)	रसोई के लिए धन्यवाद संदेश (वैकल्पिक)	Kitchen ke liye thank-you message (optional)
+A warm photo-style illustration of volunteers handing food boxes at dusk	शाम को खाने के डिब्बे देते स्वयंसेवकों का गर्मजोशी भरा फ़ोटो जैसा चित्र	Shaam ko khane ke dabbe dete volunteers ka warm photo-style chitra
+About {co2} kg CO₂e avoided (estimate)	लगभग {co2} kg CO₂e बचा (अनुमान)	Lagbhag {co2} kg CO₂e bacha (estimate)
+About {k} kcal and {p} kg protein delivered (estimate)	लगभग {k} kcal और {p} kg प्रोटीन पहुँचाया (अनुमान)	Lagbhag {k} kcal aur {p} kg protein pahunchaya (estimate)
+About {kg} kg of food saved from landfill	लगभग {kg} kg खाना कूड़े में जाने से बचा	Lagbhag {kg} kg khana landfill mein jaane se bacha
+About {kg} kg of food saved, avoiding about {co2} kg CO₂e (estimate)	लगभग {kg} kg खाना बचा, जिससे लगभग {co2} kg CO₂e बचा (अनुमान)	Lagbhag {kg} kg khana bacha, jisse lagbhag {co2} kg CO₂e bacha (estimate)
+about {n} kg CO₂e avoided	लगभग {n} kg CO₂e बचा	lagbhag {n} kg CO₂e bacha
+About {n} meals · good until {w}	लगभग {n} भोजन · {w} तक ठीक	Lagbhag {n} meals · {w} tak theek
+About {w} litres of water footprint saved (estimate)	लगभग {w} लीटर पानी का फ़ुटप्रिंट बचा (अनुमान)	Lagbhag {w} litre paani ka footprint bacha (estimate)
+About how many people	लगभग कितने लोग	Lagbhag kitne log
+About how many people can it feed?	लगभग कितने लोगों का पेट भर सकता है?	Lagbhag kitne logon ka pet bhar sakta hai?
+Access token	एक्सेस टोकन	Access token
+Accessibility	सुगम्यता	Accessibility
+Account connected	खाता जुड़ गया	Account connect ho gaya
+Account not found	खाता नहीं मिला	Account nahi mila
+action must be picked_up or delivered	action picked_up या delivered होना चाहिए	action picked_up ya delivered hona chahiye
+Active emergencies	सक्रिय आपातकाल	Active emergencies
+Active model {v} ({mode}): average error {mae} units, against {b} for the 7-day average.	सक्रिय मॉडल {v} ({mode}): औसत त्रुटि {mae} यूनिट, जबकि 7 दिन के औसत की {b}।	Active model {v} ({mode}): average error {mae} units, jabki 7-din average ka {b}.
+Ad campaigns	विज्ञापन अभियान	Ad campaigns
+Add a city	शहर जोड़ें	City add karein
+Add a community fridge	सामुदायिक फ़्रिज जोड़ें	Community fridge add karein
+Add a country	देश जोड़ें	Country add karein
+Add a device	डिवाइस जोड़ें	Device add karein
+Add a language	भाषा जोड़ें	Language add karein
+Add a photo of the food being handed over	सौंपे जा रहे खाने की फ़ोटो जोड़ें	Diye ja rahe khane ki photo add karein
+Add a section on next steps	अगले कदमों पर एक भाग जोड़ो	Next steps par ek section add karo
+Add a slide about volunteers	स्वयंसेवकों पर एक स्लाइड जोड़ो	Volunteers par ek slide add karo
+Add a sponsor	प्रायोजक जोड़ें	Sponsor add karein
+Add a table of meals by month	महीने के अनुसार भोजन की तालिका जोड़ो	Mahine ke hisaab se meals ki table add karo
+Add a tracked link (counts clicks and sign-ups)	ट्रैक होने वाला लिंक जोड़ें (क्लिक और रजिस्ट्रेशन गिनता है)	Tracked link add karein (clicks aur sign-ups ginta hai)
+Add containers	कंटेनर जोड़ें	Containers add karein
+Add countries and cities, set local rules and launch when ready.	देश और शहर जोड़ें, स्थानीय नियम तय करें और तैयार होने पर शुरू करें।	Countries aur cities add karein, local rules set karein aur ready hone par launch karein.
+Add hours	घंटे जोड़ें	Hours add karein
+Add keys for AI, SMS, WhatsApp, email, social media and payments in Integrations.	Integrations में AI, SMS, WhatsApp, ईमेल, सोशल मीडिया और भुगतान की कुंजियाँ जोड़ें।	Integrations mein AI, SMS, WhatsApp, email, social media aur payments ki keys add karein.
+add storage in Integrations	Integrations में स्टोरेज जोड़ें	Integrations mein storage add karein
+Add the app ID and secret for this platform in Integrations first	पहले Integrations में इस प्लेटफ़ॉर्म का ऐप ID और सीक्रेट जोड़ें	Pehle Integrations mein is platform ka app ID aur secret add karein
+Add the app ID and secret in Integrations first	पहले Integrations में ऐप ID और सीक्रेट जोड़ें	Pehle Integrations mein app ID aur secret add karein
+Add volunteers for evening pickups	शाम के पिकअप के लिए स्वयंसेवक जोड़ें	Shaam ke pickups ke liye volunteers add karein
+Add volunteers in the Volunteers page first	पहले Volunteers पेज में स्वयंसेवक जोड़ें	Pehle Volunteers page mein volunteers add karein
+Add with a token	टोकन से जोड़ें	Token se add karein
+Add your 80G registration number in Organisation profile to issue receipts. Then use “Receipt” on a delivered pickup.	रसीदें जारी करने के लिए संस्था प्रोफ़ाइल में अपनी 80G पंजीकरण संख्या जोड़ें। फिर डिलीवर हुए पिकअप पर “रसीद” इस्तेमाल करें।	Receipts jaari karne ke liye Organisation profile mein apna 80G registration number add karein. Phir delivered pickup par “Receipt” use karein.
+Add your 80G registration number in Profile first	पहले प्रोफ़ाइल में अपनी 80G पंजीकरण संख्या जोड़ें	Pehle Profile mein apna 80G registration number add karein
+Add your location in Profile first (or allow location)	पहले प्रोफ़ाइल में अपना स्थान जोड़ें (या लोकेशन की अनुमति दें)	Pehle Profile mein apni location add karein (ya location allow karein)
+Added	जोड़ा गया	Add ho gaya
+Addresses to paste into other services	दूसरी सेवाओं में डालने के पते	Doosri services mein paste karne ke address
+After adding, translate the text in Admin → Languages. Until then English is shown.	जोड़ने के बाद Admin → Languages में अनुवाद करें। तब तक अंग्रेज़ी दिखेगी।	Add karne ke baad Admin → Languages mein translate karein. Tab tak English dikhegi.
+after best-before!	best-before के बाद!	best-before ke baad!
+Age	उम्र	Umar
+Agree pickup windows with the busiest kitchens	सबसे व्यस्त रसोइयों के साथ पिकअप का समय तय करें	Sabse busy kitchens ke saath pickup time tay karein
+AI (chatbot, captions, images, videos)	AI (चैटबॉट, कैप्शन, इमेज, वीडियो)	AI (chatbot, captions, images, videos)
+AI assistant	AI सहायक	AI assistant
+AI image	AI इमेज	AI image
+AI images and videos need an AI provider key (Admin → Integrations → AI). Posters, animations and documents work without one.	AI इमेज और वीडियो के लिए AI प्रदाता की कुंजी चाहिए (Admin → Integrations → AI)। पोस्टर, एनिमेशन और दस्तावेज़ बिना कुंजी के भी बनते हैं।	AI images aur videos ke liye AI provider key chahiye (Admin → Integrations → AI). Posters, animations aur documents bina key ke bhi bante hain.
+AI insights & what-if	AI जानकारी और क्या-होगा-अगर	AI insights & what-if
+AI on	AI चालू	AI on
+AI Studio	AI स्टूडियो	AI Studio
+AI Studio is turned off	AI स्टूडियो बंद है	AI Studio band hai
+AI video	AI वीडियो	AI video
+Alerts	अलर्ट	Alerts
+All	सभी	Sab
+All cities	सभी शहर	Sabhi cities
+All my area	मेरा पूरा क्षेत्र	Mera poora area
+Allergens (nuts, dairy, gluten) are written on the label	एलर्जी वाली चीज़ें (मेवे, डेयरी, ग्लूटेन) लेबल पर लिखी हैं	Allergens (nuts, dairy, gluten) label par likhe hain
+Allergens & tags	एलर्जेन और टैग	Allergens & tags
+Amount	राशि	Amount
+An ESP32 example sketch is in docs/IOT.md.	ESP32 का उदाहरण कोड docs/IOT.md में है।	ESP32 ka example sketch docs/IOT.md mein hai.
+An NGO is coming to collect the food	एक NGO खाना लेने आ रहा है	Ek NGO khana lene aa raha hai
+Animal shelter	पशु आश्रय	Animal shelter
+Animals	पशु	Janwar
+Animals (shelters, gaushala)	पशु (आश्रय, गौशाला)	Janwar (shelters, gaushala)
+animation	एनिमेशन	animation
+Animation (video)	एनिमेशन (वीडियो)	Animation (video)
+Answers	जवाब	Jawab
+Any	कोई भी	Koi bhi
+Any food near me right now?	अभी मेरे पास कोई खाना है?	Abhi mere paas koi khana hai?
+Any S3-compatible bucket for daily backups.	रोज़ के बैकअप के लिए कोई भी S3-संगत बकेट।	Daily backups ke liye koi bhi S3-compatible bucket.
+Any SMTP server: Gmail app password, Zoho, Amazon SES…	कोई भी SMTP सर्वर: Gmail ऐप पासवर्ड, Zoho, Amazon SES…	Koi bhi SMTP server: Gmail app password, Zoho, Amazon SES…
+Anything using it stops working.	इसे इस्तेमाल करने वाली हर चीज़ काम करना बंद कर देगी।	Ise use karne wali har cheez kaam karna band kar degi.
+API documentation	API दस्तावेज़	API documentation
+API keys	API कुंजियाँ	API keys
+API keys & webhooks	API कुंजियाँ और वेबहुक	API keys & webhooks
+Apply edit	बदलाव लागू करें	Edit apply karein
+Approve	स्वीकृत करें	Approve karein
+Approve organisations	संस्थाओं को स्वीकृत करें	Organisations approve karein
+arrive about {t}	लगभग {t} पहुँचेंगे	lagbhag {t} pahunchenge
+As	के रूप में	As
+Ask me anything about WasteLess AI or your work here.	WasteLess AI या यहाँ अपने काम के बारे में कुछ भी पूछें।	WasteLess AI ya yahan apne kaam ke baare mein kuchh bhi poochhein.
+Ask the assistant	सहायक से पूछें	Assistant se poochhein
+Ask the assistant (✦ button) — it knows how everything works.	सहायक से पूछें (✦ बटन) — उसे सब कुछ पता है।	Assistant se poochhein (✦ button) — use sab pata hai.
+Ask your POS provider (Petpooja, Posist, etc.) to send sales to this address, or use our sample script.	अपने POS प्रदाता (Petpooja, Posist आदि) से बिक्री इस पते पर भेजने को कहें, या हमारी उदाहरण स्क्रिप्ट इस्तेमाल करें।	Apne POS provider (Petpooja, Posist, etc.) se sales is address par bhejne ko kahein, ya hamari sample script use karein.
+At home	घर पर	Ghar par
+At pickup	पिकअप पर	Pickup par
+at room temperature	कमरे के तापमान पर	room temperature par
+Attach a photo or video to edit	बदलने के लिए फ़ोटो या वीडियो जोड़ें	Edit karne ke liye photo ya video attach karein
+Availability	उपलब्धता	Availability
+Average time from accept to delivery	स्वीकार से डिलीवरी तक औसत समय	Accept se delivery tak average time
+Avg ms	औसत ms	Avg ms
+Back	पीछे	Peechhe
+Back to draft	वापस ड्राफ़्ट में	Wapas draft mein
+Back to my admin account	मेरे एडमिन खाते पर वापस	Mere admin account par wapas
+Back up now	अभी बैकअप लें	Abhi backup lein
+backup	बैकअप	backup
+Backup made	बैकअप बन गया	Backup ban gaya
+Backup not found	बैकअप नहीं मिला	Backup nahi mila
+Backup upload to cloud storage failed: {x1}	क्लाउड स्टोरेज पर बैकअप अपलोड विफल: {x1}	Cloud storage par backup upload fail: {x1}
+Backups	बैकअप	Backups
+Bad name	गलत नाम	Galat naam
+Bad secret	गलत सीक्रेट	Galat secret
+Bad signature	गलत हस्ताक्षर	Galat signature
+Badges	बैज	Badges
+Badges & impact	बैज और प्रभाव	Badges & impact
+bakery	बेकरी	bakery
+Bakery	बेकरी	Bakery
+Banquet / event venue	बैंक्वेट / कार्यक्रम स्थल	Banquet / event venue
+Based on {n} real daily logs from kitchens on WasteLess AI. Your own forecast uses your history, weather and holidays.	WasteLess AI की रसोइयों के {n} असली दैनिक लॉग पर आधारित। आपका अपना पूर्वानुमान आपके इतिहास, मौसम और छुट्टियों का उपयोग करता है।	WasteLess AI ki kitchens ke {n} asli daily logs par based. Aapka apna forecast aapki history, mausam aur chhuttiyon ka use karta hai.
+Based on the FSSAI Save Food Share Food (IFSA) guidelines for surplus food distribution.	अतिरिक्त भोजन वितरण के लिए FSSAI Save Food Share Food (IFSA) दिशानिर्देशों पर आधारित।	Surplus food distribution ke liye FSSAI Save Food Share Food (IFSA) guidelines par based.
+Baselines	आधार रेखाएँ	Baselines
+Before you donate	दान करने से पहले	Daan karne se pehle
+Best route for today's pickups	आज के पिकअप का सबसे अच्छा रास्ता	Aaj ke pickups ka sabse accha raasta
+Best-before can be at most 24 hours from now	best-before अभी से अधिकतम 24 घंटे हो सकता है	Best-before abhi se maximum 24 ghante ho sakta hai
+billing	बिलिंग	billing
+bin	बिन	bin
+Biogas plant	बायोगैस संयंत्र	Biogas plant
+Board ID and token	बोर्ड ID और टोकन	Board ID aur token
+breakfast	नाश्ता	nashta
+Budget	बजट	Budget
+built-in	अंतर्निहित	built-in
+Built-in answers	अंतर्निहित जवाब	Built-in jawab
+Built-in languages cannot be removed	अंतर्निहित भाषाएँ हटाई नहीं जा सकतीं	Built-in languages hatayi nahi ja sakti
+Business	व्यवसाय	Business
+Calendarific key for festivals in many countries (optional).	कई देशों के त्योहारों के लिए Calendarific कुंजी (वैकल्पिक)।	Kai countries ke tyohaaron ke liye Calendarific key (optional).
+Call for volunteers	स्वयंसेवकों के लिए अपील	Volunteers ke liye appeal
+Campaign	अभियान	Campaign
+Campaign name	अभियान का नाम	Campaign ka naam
+Campaign not found	अभियान नहीं मिला	Campaign nahi mila
+Campaign saved as draft	अभियान ड्राफ़्ट के रूप में सहेजा गया	Campaign draft ki tarah save hua
+Cancel the offer	पेशकश रद्द करें	Offer cancel karein
+Cancel this offer?	यह पेशकश रद्द करें?	Yeh offer cancel karein?
+Cancelled	रद्द	Cancelled
+Cannot go	नहीं जा सकते	Nahi ja sakte
+Cause	कारण	Kaaran
+Celebrate {festival} without food waste	{festival} बिना खाने की बर्बादी के मनाएँ	{festival} bina khane ki barbaadi ke manayein
+certificate	प्रमाणपत्र	certificate
+Certificate	प्रमाणपत्र	Certificate
+Certificate of volunteering	स्वयंसेवा प्रमाणपत्र	Volunteering certificate
+Chance of running out	खत्म होने की संभावना	Khatam hone ka chance
+Change data (full)	डेटा बदलें (पूरा)	Data badlein (full)
+Change the title to "Q3 review"	शीर्षक "Q3 review" कर दो	Title "Q3 review" kar do
+changed!	बदला गया!	badla gaya!
+Channel	चैनल	Channel
+Channel @username or chat ID — the bot must be an admin of the channel	चैनल @username या chat ID — बॉट को चैनल का एडमिन होना चाहिए	Channel @username ya chat ID — bot channel ka admin hona chahiye
+Chart	चार्ट	Chart
+Chat	चैट	Chat
+Check	जाँचें	Check karein
+Check file	फ़ाइल जाँचें	File check karein
+Checks at pickup	पिकअप पर जाँचें	Pickup par checks
+Choose	चुनें	Chunein
+Choose a menu item or a listing to recall	रिकॉल के लिए मेनू आइटम या लिस्टिंग चुनें	Recall ke liye menu item ya listing chunein
+Choose a music file first (upload an MP3)	पहले संगीत फ़ाइल चुनें (MP3 अपलोड करें)	Pehle music file chunein (MP3 upload karein)
+Choose a paid plan	सशुल्क प्लान चुनें	Paid plan chunein
+Choose an item	आइटम चुनें	Item chunein
+Choose at least one account	कम से कम एक खाता चुनें	Kam se kam ek account chunein
+Choose the city this admin manages	वह शहर चुनें जिसे यह एडमिन संभालेगा	Woh city chunein jise yeh admin sambhalega
+Choose the country this admin manages	वह देश चुनें जिसे यह एडमिन संभालेगा	Woh country chunein jise yeh admin sambhalega
+cities	शहर	cities
+Cities live	लाइव शहर	Live cities
+Cities will appear here as they join.	शहर जुड़ने पर यहाँ दिखेंगे।	Cities judne par yahan dikhengi.
+City added	शहर जोड़ा गया	City add ho gayi
+city admin	शहर एडमिन	city admin
+City admin	शहर एडमिन	City admin
+City comparison · last 30 days	शहरों की तुलना · पिछले 30 दिन	City comparison · pichhle 30 din
+City dashboard	शहर डैशबोर्ड	City dashboard
+City not found	शहर नहीं मिला	City nahi mili
+claimed	लिया गया	claimed
+Claimed — the donor has been told	ले लिया — दानकर्ता को बता दिया गया	Claim ho gaya — donor ko bata diya gaya
+Claude, GPT or Gemini key. Without it the assistant and Studio use the built-in engine.	Claude, GPT या Gemini की कुंजी। इसके बिना सहायक और स्टूडियो अंतर्निहित इंजन से चलते हैं।	Claude, GPT ya Gemini key. Iske bina assistant aur Studio built-in engine se chalte hain.
+Clear chat	चैट साफ़ करें	Chat clear karein
+Click "Join the Network", choose Food provider or NGO / partner, fill in your organisation and city, and accept the privacy terms. An administrator verifies new organisations.	"Join the Network" पर क्लिक करें, खाना देने वाला या NGO / साझेदार चुनें, अपनी संस्था और शहर भरें और निजता शर्तें स्वीकार करें। एडमिन नई संस्थाओं की जाँच करता है।	"Join the Network" par click karein, Food provider ya NGO / partner chunein, apni organisation aur city bharein aur privacy terms accept karein. Admin nayi organisations verify karta hai.
+clicks	क्लिक	clicks
+Clicks	क्लिक	Clicks
+Clicks / sign-ups	क्लिक / रजिस्ट्रेशन	Clicks / sign-ups
+closed	बंद	closed
+Cloud backup storage (S3 / R2 / B2)	क्लाउड बैकअप स्टोरेज (S3 / R2 / B2)	Cloud backup storage (S3 / R2 / B2)
+Cloud copy	क्लाउड कॉपी	Cloud copy
+cloud upload failed	क्लाउड अपलोड विफल	cloud upload fail
+CO₂ and water use standard average factors — estimates, not measurements.	CO₂ और पानी के लिए मानक औसत कारक — अनुमान हैं, माप नहीं।	CO₂ aur paani ke liye standard average factors — estimate hain, measurement nahi.
+CO₂ and water use standard factors: {a} kg food per meal, {b} kg CO₂e and {c} litres of water per kg of food.	CO₂ और पानी के मानक कारक: प्रति भोजन {a} kg खाना, प्रति kg खाने पर {b} kg CO₂e और {c} लीटर पानी।	CO₂ aur paani ke standard factors: har meal {a} kg khana, har kg khane par {b} kg CO₂e aur {c} litre paani.
+Code (e.g. ta, bn, ar)	कोड (जैसे ta, bn, ar)	Code (jaise ta, bn, ar)
+code checked	कोड जाँचा गया	code check hua
+Code prefix	कोड उपसर्ग	Code prefix
+Collect food	खाना लें	Khana lein
+Collect safely	सुरक्षित रूप से लें	Safely lein
+collected	ले लिया गया	collected
+Collected	ले लिया	Le liya
+Collected — thank you!	ले लिया गया — धन्यवाद!	Le liya gaya — dhanyavaad!
+College	कॉलेज	College
+Colour	रंग	Rang
+Columns needed: date, item, prepared, sold (and optionally wasted)	ज़रूरी कॉलम: date, item, prepared, sold (और चाहें तो wasted)	Zaroori columns: date, item, prepared, sold (aur chahein to wasted)
+coming soon	जल्द आ रहा है	jaldi aa raha hai
+Coming soon	जल्द आ रहा है	Jaldi aa raha hai
+comments	टिप्पणियाँ	comments
+Community fridge "{x1}" is empty — time to restock.	सामुदायिक फ़्रिज "{x1}" खाली है — फिर से भरने का समय।	Community fridge "{x1}" khaali hai — phir se bharne ka time.
+Community fridges	सामुदायिक फ़्रिज	Community fridges
+Compare cities	शहरों की तुलना	Cities compare karein
+Complaints (6 months)	शिकायतें (6 महीने)	Complaints (6 mahine)
+Compost / biogas	कम्पोस्ट / बायोगैस	Compost / biogas
+Compost unit	कम्पोस्ट इकाई	Compost unit
+Connect	जोड़ें	Connect karein
+Connect a Facebook Page first	पहले Facebook पेज जोड़ें	Pehle Facebook Page connect karein
+Connect an account	खाता जोड़ें	Account connect karein
+Connect an account in the Accounts tab first.	पहले Accounts टैब में खाता जोड़ें।	Pehle Accounts tab mein account connect karein.
+Connect Facebook with login and add your ad account ID in Integrations first	पहले लॉगिन से Facebook जोड़ें और Integrations में अपना विज्ञापन खाता ID डालें	Pehle login se Facebook connect karein aur Integrations mein apna ad account ID daalein
+Connect services	सेवाएँ जोड़ें	Services connect karein
+Connect with	इससे जोड़ें	Connect with
+Connect your billing / POS	अपना बिलिंग / POS जोड़ें	Apna billing / POS connect karein
+connected	जुड़ा हुआ	connected
+Connected accounts	जुड़े खाते	Connected accounts
+Connection failed	कनेक्शन विफल	Connection fail
+Connection works	कनेक्शन काम कर रहा है	Connection kaam kar raha hai
+Connections	कनेक्शन	Connections
+Container not found	कंटेनर नहीं मिला	Container nahi mila
+Containers	कंटेनर	Containers
+Containers you are holding	आपके पास रखे कंटेनर	Aapke paas rakhe containers
+Contains dairy	इसमें डेयरी है	Dairy hai
+Contains egg	इसमें अंडा है	Anda hai
+Contains gluten	इसमें ग्लूटेन है	Gluten hai
+Contains nuts	इसमें मेवे हैं	Nuts hain
+Contains seafood	इसमें समुद्री भोजन है	Seafood hai
+Contains soy	इसमें सोया है	Soy hai
+Cook the right amount	सही मात्रा में पकाएँ	Sahi quantity mein pakayein
+Cook what will be eaten. Share what is left with people nearby through WasteLess AI.	उतना पकाएँ जितना खाया जाएगा। बचा हुआ WasteLess AI से पास के लोगों के साथ बाँटें।	Utna pakayein jitna khaya jayega. Bacha hua WasteLess AI se paas ke logon ke saath baantein.
+Cooked	पका हुआ	Paka hua
+Cooked at	पकाने का समय	Pakane ka time
+Cooked non-veg	पका मांसाहारी	Paka non-veg
+Cooked veg	पका शाकाहारी	Paka veg
+copied to cloud	क्लाउड पर कॉपी हुआ	cloud par copy hua
+Copy brief	ब्रीफ़ कॉपी करें	Brief copy karein
+Copy this key now — it will not be shown again.	यह कुंजी अभी कॉपी करें — दोबारा नहीं दिखेगी।	Yeh key abhi copy karein — dobara nahi dikhegi.
+corporate	कॉर्पोरेट	corporate
+Corporate volunteering	कॉर्पोरेट स्वयंसेवा	Corporate volunteering
+Countries	देश	Countries
+Countries (codes)	देश (कोड)	Countries (codes)
+Countries & cities	देश और शहर	Countries & cities
+Country	देश	Country
+Country added	देश जोड़ा गया	Country add ho gaya
+country admin	देश एडमिन	country admin
+Country admin	देश एडमिन	Country admin
+Country code (2 letters)	देश कोड (2 अक्षर)	Country code (2 letters)
+Country not found	देश नहीं मिला	Country nahi mila
+Create	बनाएँ	Banayein
+Create & share	बनाएँ और साझा करें	Banayein & share karein
+Create a bot with @BotFather.	@BotFather से बॉट बनाएँ।	@BotFather se bot banayein.
+Create a login for {n}	{n} के लिए लॉगिन बनाएँ	{n} ke liye login banayein
+Create an API key with “Send POS sales” in the API keys tab.	API keys टैब में “Send POS sales” वाली API कुंजी बनाएँ।	API keys tab mein “Send POS sales” wali API key banayein.
+Create login	लॉगिन बनाएँ	Login banayein
+Create menu items that do not exist yet	जो मेनू आइटम अभी नहीं हैं, उन्हें बनाएँ	Jo menu items abhi nahi hain unhe banayein
+Create with a prompt	प्रॉम्प्ट से बनाएँ	Prompt se banayein
+created	बनाया गया	created
+Crop to square, brighter, add text "Thank you" at the bottom	चौकोर काटो, चमकीला करो, नीचे "Thank you" लिखो	Square crop karo, brighter karo, neeche "Thank you" likho
+CSR / ESG report	CSR / ESG रिपोर्ट	CSR / ESG report
+CSR report for this quarter with charts	चार्ट के साथ इस तिमाही की CSR रिपोर्ट	Charts ke saath is quarter ki CSR report
+CSR sponsors shown on the website	वेबसाइट पर दिखने वाले CSR प्रायोजक	Website par dikhne wale CSR sponsors
+Currency	मुद्रा	Currency
+Currency (3 letters)	मुद्रा (3 अक्षर)	Currency (3 letters)
+Current plan	मौजूदा प्लान	Current plan
+Daily at	रोज़ाना	Roz
+Daily budget	दैनिक बजट	Daily budget
+Daily post limit reached (Platform settings → Social). This protects your accounts from being marked as spam.	दैनिक पोस्ट सीमा पूरी (Platform settings → Social)। इससे आपके खाते स्पैम नहीं माने जाते।	Daily post limit poori (Platform settings → Social). Isse aapke accounts spam mark nahi hote.
+dairy	डेयरी	dairy
+Dairy / sweets	डेयरी / मिठाई	Dairy / mithai
+Dal, rice, paneer, rotis — packed in 4 large containers	दाल, चावल, पनीर, रोटियाँ — 4 बड़े डिब्बों में पैक	Dal, chawal, paneer, rotiyan — 4 bade dabbon mein pack
+database	डेटाबेस	database
+Date and time	तारीख और समय	Date aur time
+date must be today or earlier (YYYY-MM-DD)	तारीख आज या उससे पहले की होनी चाहिए (YYYY-MM-DD)	Date aaj ya usse pehle ki honi chahiye (YYYY-MM-DD)
+day	दिन	din
+Delete for ever	हमेशा के लिए हटाएँ	Hamesha ke liye delete karein
+Delete my account	मेरा खाता हटाएँ	Mera account delete karein
+Delete this backup?	यह बैकअप हटाएँ?	Yeh backup delete karein?
+Delete this file?	यह फ़ाइल हटाएँ?	Yeh file delete karein?
+Delete this post?	यह पोस्ट हटाएँ?	Yeh post delete karein?
+Deleted	हटाया गया	Delete ho gaya
+Deliver within the best-before time	best-before समय के भीतर पहुँचाएँ	Best-before time ke andar deliver karein
+Delivered	पहुँचा दिया	Deliver kiya
+Delivered on	पहुँचाने की तारीख	Delivery ki date
+Deliveries with a photo	फ़ोटो वाली डिलीवरी	Photo wali deliveries
+delivery	डिलीवरी	delivery
+delivery photo	डिलीवरी फ़ोटो	delivery photo
+Describe the picture you want	बताएँ आपको कैसी तस्वीर चाहिए	Batayein aapko kaisi picture chahiye
+Describe the video you want	बताएँ आपको कैसा वीडियो चाहिए	Batayein aapko kaisa video chahiye
+Details for kitchens and NGOs	रसोइयों और NGO के लिए विवरण	Kitchens aur NGOs ke liye details
+Device key	डिवाइस कुंजी	Device key
+Device not found	डिवाइस नहीं मिला	Device nahi mila
+Devices	डिवाइस	Devices
+dinner	रात का खाना	dinner
+Direction	दिशा	Direction
+Disconnect	अलग करें	Disconnect karein
+Disconnect this account?	यह खाता अलग करें?	Yeh account disconnect karein?
+Distance	दूरी	Doori
+Do not donate for people	लोगों के लिए दान न करें	Logon ke liye daan na karein
+Donate again	फिर से दान करें	Phir se daan karein
+Donate food	खाना दान करें	Khana daan karein
+Donate right now	अभी दान करें	Abhi daan karein
+Donation in kind	वस्तु के रूप में दान	Donation in kind
+Donation receipt	दान रसीद	Donation receipt
+Donation receipt (80G)	दान रसीद (80G)	Donation receipt (80G)
+Donation receipts (80G)	दान रसीदें (80G)	Donation receipts (80G)
+Done — here is the edited version. Ask for more changes, or open AI Studio to compare versions.	हो गया — यह बदला हुआ संस्करण है। और बदलाव माँगें, या संस्करणों की तुलना के लिए AI स्टूडियो खोलें।	Ho gaya — yeh edited version hai. Aur changes maangein, ya versions compare karne ke liye AI Studio kholein.
+Done.	हो गया।	Ho gaya.
+Donor	दानकर्ता	Donor
+Donor collections	दानकर्ता संग्रह	Donor collections
+donor offer	दान पेशकश	donor offer
+Donor offers	दान पेशकशें	Donor offers
+donor_offer	दान पेशकश	donor offer
+Download	डाउनलोड	Download
+Download anonymised dataset	गुमनाम डेटासेट डाउनलोड करें	Anonymised dataset download karein
+Download my certificate	मेरा प्रमाणपत्र डाउनलोड करें	Mera certificate download karein
+Download my data	मेरा डेटा डाउनलोड करें	Mera data download karein
+drop	गिरावट	drop
+dry	सूखा	dry
+Dry ration	सूखा राशन	Sookha ration
+Dynamic pricing idea: give {d}% off {s} to sell the expected surplus.	बदलती कीमत का सुझाव: अनुमानित अतिरिक्त बेचने के लिए {s} {d}% छूट दें।	Dynamic pricing idea: expected surplus bechne ke liye {s} {d}% off dein.
+Each evening enter how much was prepared, sold and wasted. Two weeks of logs unlock the AI forecast.	हर शाम दर्ज करें कितना बना, बिका और बर्बाद हुआ। दो हफ़्ते के लॉग से AI पूर्वानुमान शुरू होता है।	Har shaam daalein kitna bana, bika aur waste hua. Do hafte ke logs se AI forecast shuru hota hai.
+Each webhook is signed: X-WasteLess-Signature = sha256=HMAC(secret, body).	हर वेबहुक पर हस्ताक्षर होता है: X-WasteLess-Signature = sha256=HMAC(secret, body)।	Har webhook signed hota hai: X-WasteLess-Signature = sha256=HMAC(secret, body).
+Earlier versions	पुराने संस्करण	Purane versions
+Eating	खाएँगे	Khayenge
+Editing	बदल रहे हैं	Edit ho raha hai
+effect	असर	asar
+Email (SMTP)	ईमेल (SMTP)	Email (SMTP)
+emergency	आपातकाल	emergency
+Emergency	आपातकाल	Emergency
+Emergency / disaster mode	आपातकाल / आपदा मोड	Emergency / disaster mode
+Emergency mode	आपातकालीन मोड	Emergency mode
+Emergency not found	आपातकाल नहीं मिला	Emergency nahi mili
+Emergency relief	आपातकालीन राहत	Emergency relief
+Emergency: {x1}. About {x2} meals are needed. Mark extra food as “Emergency relief” when you list it.	आपातकाल: {x1}। लगभग {x2} भोजन चाहिए। अतिरिक्त खाना सूचीबद्ध करते समय “आपातकालीन राहत” चुनें।	Emergency: {x1}. Lagbhag {x2} meals chahiye. Extra khana list karte waqt “Emergency relief” chunein.
+Emergency: {x1}. Mark extra food as “Emergency relief” when you list it.	आपातकाल: {x1}। अतिरिक्त खाना सूचीबद्ध करते समय “आपातकालीन राहत” चुनें।	Emergency: {x1}. Extra khana list karte waqt “Emergency relief” chunein.
+End	अंत	End
+Energy delivered	पहुँचाई गई ऊर्जा	Energy pahunchayi
+Enter a valid phone number	सही फ़ोन नंबर डालें	Sahi phone number daalein
+Enter the 4-digit handover code from the kitchen	रसोई का 4 अंकों का हैंडओवर कोड डालें	Kitchen ka 4-digit handover code daalein
+enterprise	एंटरप्राइज़	enterprise
+entries	प्रविष्टियाँ	entries
+error	त्रुटि	error
+Error	त्रुटि	Error
+error (MAE)	त्रुटि (MAE)	error (MAE)
+Error rate	त्रुटि दर	Error rate
+errors	त्रुटियाँ	errors
+Errors	त्रुटियाँ	Errors
+estimate	अनुमान	estimate
+Estimate	अनुमान लगाएँ	Estimate karein

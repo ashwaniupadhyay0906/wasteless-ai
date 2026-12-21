@@ -1,0 +1,73 @@
+Choose a file first	पहले फ़ाइल चुनें	Pehle file chunein
+Could not read the file	फ़ाइल पढ़ी नहीं जा सकी	File padhi nahi ja saki
+Could not open the file	फ़ाइल खुल नहीं सकी	File khul nahi saki
+Website	वेबसाइट	Website
+Accounts	खाते	Accounts
+Provider panel	प्रदाता पैनल	Provider panel
+NGO panel	NGO पैनल	NGO panel
+Admin panel	एडमिन पैनल	Admin panel
+Platform	प्लेटफ़ॉर्म	Platform
+Dashboards	डैशबोर्ड	Dashboards
+Languages	भाषाएँ	Languages
+Themes	थीम	Themes
+Branding	ब्रांडिंग	Branding
+AI forecasting	AI पूर्वानुमान	AI forecasting
+Live updates	लाइव अपडेट	Live updates
+Offline	ऑफ़लाइन	Offline
+General	सामान्य	General
+The Python AI service is not running, or there is not enough history for backtesting.	Python AI सेवा नहीं चल रही, या बैकटेस्टिंग के लिए पर्याप्त इतिहास नहीं है।	Python AI service nahi chal rahi, ya backtesting ke liye kaafi history nahi hai.
+Account lockout after repeated wrong passwords, plus rate limits	बार-बार गलत पासवर्ड पर खाता लॉक, साथ में दर सीमा	Baar-baar galat password par account lock, saath me rate limits
+Consent recorded at registration (DPDP Act 2023)	पंजीकरण पर सहमति दर्ज (DPDP अधिनियम 2023)	Registration par consent record (DPDP Act 2023)
+Content-Security-Policy, X-Frame-Options and other security headers	Content-Security-Policy, X-Frame-Options और अन्य सुरक्षा हेडर	Content-Security-Policy, X-Frame-Options aur doosre security headers
+Deactivate	निष्क्रिय करें	Deactivate karein
+Documents to review	समीक्षा वाले दस्तावेज़	Review ke liye documents
+Download failed	डाउनलोड विफल	Download fail ho gaya
+Escape	Escape	Escape
+FSSAI licence	FSSAI लाइसेंस	FSSAI licence
+Generate link	लिंक बनाएँ	Link banayein
+GST certificate	GST प्रमाणपत्र	GST certificate
+Light theme	लाइट थीम	Light theme
+Login card	लॉग इन कार्ड	Login card
+Minutes before notifying the next partners	अगले पार्टनरों को सूचना से पहले मिनट	Agle partners ko batane se pehle minute
+New link	नया लिंक	Naya link
+New messages	नए संदेश	Naye messages
+NGO registration certificate	NGO पंजीकरण प्रमाणपत्र	NGO registration certificate
+Not given	नहीं बताया	Nahi bataya
+Notification rounds	सूचना राउंड	Notification rounds
+Off	बंद	Off
+On	चालू	On
+Open complaints	खुली शिकायतें	Open complaints
+Partners notified per round	प्रति राउंड सूचित पार्टनर	Har round me bataye partners
+Passwords hashed with scrypt; weak and common passwords are refused	पासवर्ड scrypt से हैश होते हैं; कमज़ोर और आम पासवर्ड स्वीकार नहीं	Passwords scrypt se hash hote hain; weak aur common passwords reject hote hain
+Pending approvals	लंबित स्वीकृतियाँ	Pending approvals
+Python	Python	Python
+Python (numpy FedAvg)	Python (numpy FedAvg)	Python (numpy FedAvg)
+Remove verification	सत्यापन हटाएँ	Verification hatayein
+Require two-step verification for administrators	व्यवस्थापकों के लिए दो-चरण सत्यापन ज़रूरी करें	Admins ke liye 2-step verification zaroori karein
+Role-based admin permissions and a full audit log	भूमिका-आधारित व्यवस्थापक अनुमतियाँ और पूरा ऑडिट लॉग	Role-based admin permissions aur poora audit log
+Safety buffer (× standard deviation)	सुरक्षा बफ़र (× मानक विचलन)	Safety buffer (× standard deviation)
+Search radius (km)	खोज दायरा (किमी)	Search radius (km)
+Sessions in HttpOnly, SameSite cookies with CSRF tokens	CSRF टोकन के साथ HttpOnly, SameSite कुकी में सत्र	CSRF tokens ke saath HttpOnly, SameSite cookies me sessions
+Shop & establishment licence	दुकान और प्रतिष्ठान लाइसेंस	Shop aur establishment licence
+Sidebar & navbar (dark)	साइडबार और नेवबार (डार्क)	Sidebar aur navbar (dark)
+Starlette · scikit-learn · pandas	Starlette · scikit-learn · pandas	Starlette · scikit-learn · pandas
+Stories to review	समीक्षा वाली कहानियाँ	Review ke liye stories
+Tab	Tab	Tab
+Trust / society deed	ट्रस्ट / सोसाइटी डीड	Trust / society deed
+Two-step verification (TOTP) with one-time recovery codes	एक बार उपयोग वाले रिकवरी कोड के साथ दो-चरण सत्यापन (TOTP)	One-time recovery codes ke saath 2-step verification (TOTP)
+Unpublish	प्रकाशन हटाएँ	Unpublish karein
+Use the holiday calendar	छुट्टी कैलेंडर उपयोग करें	Holiday calendar use karein
+Use the Python AI service	Python AI सेवा उपयोग करें	Python AI service use karein
+Use weather (Open-Meteo, free)	मौसम उपयोग करें (Open-Meteo, मुफ़्त)	Weather use karein (Open-Meteo, free)
+Warn kitchens this many hours before stock expires	स्टॉक समाप्त होने से इतने घंटे पहले किचन को चेताएँ	Stock expire hone se itne ghante pehle kitchens ko warn karein
+Weight: capacity fit	भार: क्षमता मेल	Weight: capacity fit
+Weight: distance	भार: दूरी	Weight: doori
+Weight: urgency	भार: तात्कालिकता	Weight: urgency
+Weight: verified partner	भार: सत्यापित पार्टनर	Weight: verified partner
+12A / 80G certificate	12A / 80G प्रमाणपत्र	12A / 80G certificate
+Forecasting	पूर्वानुमान	Forecasting
+How surplus is ranked for partners, and how the notification cascade works when nobody responds.	पार्टनरों के लिए अतिरिक्त भोजन का क्रम कैसे तय होता है, और कोई जवाब न दे तो सूचना आगे कैसे जाती है।	Partners ke liye surplus kaise rank hota hai, aur koi jawab na de to notification aage kaise jaati hai.
+Inventory alerts	इन्वेंटरी अलर्ट	Inventory alerts
+Matching & notifications	मिलान और सूचनाएँ	Matching aur notifications
+Signals the AI forecast uses. The Python AI service is used when it is running; otherwise the built-in model is used.	AI पूर्वानुमान जिन संकेतों का उपयोग करता है। Python AI सेवा चलने पर उसका, वरना अंतर्निहित मॉडल का उपयोग होता है।	AI forecast jin signals ka use karta hai. Python AI service chal rahi ho to wo, warna built-in model use hota hai.
+When on, every administrator must turn on two-step verification before using the panel.	चालू होने पर हर व्यवस्थापक को पैनल उपयोग से पहले दो-चरण सत्यापन चालू करना होगा।	On hone par har admin ko panel use karne se pehle 2-step verification on karna hoga.

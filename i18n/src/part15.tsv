@@ -1,0 +1,135 @@
+# WAI v1.14: remaining panel features
+{a} of {b} done	{b} में से {a} पूरे	{b} me se {a} ho gaye
+{n} approved document(s) expire within 30 days or have expired.	{n} स्वीकृत दस्तावेज़ 30 दिन में समाप्त हो रहे हैं या हो चुके हैं।	{n} approved document 30 din me expire ho rahe hain ya ho chuke hain.
+{n} complaint(s) are past their answer time.	{n} शिकायतों का जवाब देने का समय निकल चुका है।	{n} complaint ka jawab dene ka time nikal chuka hai.
+{n} day(s)	{n} दिन	{n} din
+{n} open listing(s) expire within 2 hours and nobody has taken them yet.	{n} खुली लिस्टिंग 2 घंटे में समाप्त होंगी और अभी तक किसी ने नहीं ली।	{n} open listing 2 ghante me expire hongi aur abhi tak kisi ne nahi li.
+{x} left	{x} बाकी	{x} baaki
+{x1} confirmed they stopped serving the recalled food ({x2}).	{x1} ने पुष्टि की कि उन्होंने वापस मँगाया गया खाना परोसना बंद कर दिया ({x2})।	{x1} ne confirm kiya ki recall wala khana serve karna band kar diya ({x2}).
+A backup is a full copy of the database. Restore puts all data back to how it was in that backup; a fresh backup of the current data is made first.	बैकअप डेटाबेस की पूरी कॉपी है। रिस्टोर करने पर सारा डेटा उस बैकअप जैसा हो जाता है; पहले मौजूदा डेटा का नया बैकअप बनता है।	Backup database ki poori copy hai. Restore karne par saara data us backup jaisa ho jaata hai; pehle abhi ke data ka naya backup banta hai.
+A reminder was already sent in the last 24 hours	पिछले 24 घंटे में रिमाइंडर पहले ही भेजा जा चुका है	Pichhle 24 ghante me reminder pehle hi bheja ja chuka hai
+Accepted	स्वीकार	Accepted
+Add photo	फ़ोटो जोड़ें	Photo jodein
+Add plan	प्लान जोड़ें	Plan jodein
+Add your location	अपनी लोकेशन जोड़ें	Apni location jodein
+Add your location in Profile to see the map.	नक्शा देखने के लिए प्रोफ़ाइल में अपनी लोकेशन जोड़ें।	Map dekhne ke liye Profile me apni location jodein.
+Add your menu items	अपने मेनू आइटम जोड़ें	Apne menu items jodein
+All data will go back to how it was in {name}. Anything added after that backup will be replaced.	सारा डेटा {name} जैसा हो जाएगा। उस बैकअप के बाद जोड़ा गया सब बदल जाएगा।	Saara data {name} jaisa ho jaayega. Us backup ke baad joda gaya sab badal jaayega.
+Assign to	इन्हें सौंपें	Assign karein
+Assigned	सौंप दिया	Assign ho gaya
+Assigned to	किसे सौंपा	Kisko diya
+Backup {name} will replace the current data when the app is restarted (stop it and run npm start again). The current data was saved first as {safety}.	ऐप दोबारा चालू करने पर बैकअप {name} मौजूदा डेटा की जगह ले लेगा (बंद करके फिर npm start चलाएँ)। मौजूदा डेटा पहले {safety} के रूप में सेव हो गया है।	App dobara chalu karne par backup {name} abhi ke data ki jagah le lega (band karke phir npm start chalayein). Abhi ka data pehle {safety} naam se save ho gaya hai.
+Before anything changes, a fresh backup of the current data is made, so you can undo this. The restore finishes when the app is restarted.	कुछ बदलने से पहले मौजूदा डेटा का नया बैकअप बनता है, ताकि आप इसे वापस कर सकें। ऐप दोबारा चालू होने पर रिस्टोर पूरा होता है।	Kuch badalne se pehle abhi ke data ka naya backup banta hai, taaki aap ise wapas kar sakein. App dobara chalu hone par restore poora hota hai.
+Cancel restore	रिस्टोर रद्द करें	Restore cancel karein
+Change photo	फ़ोटो बदलें	Photo badlein
+Change role	भूमिका बदलें	Role badlein
+Choose an active admin	कोई सक्रिय एडमिन चुनें	Koi active admin chunein
+closed {when}	{when} बंद हुआ	{when} band hua
+Complaint #{x1} was assigned to you.	शिकायत #{x1} आपको सौंपी गई।	Complaint #{x1} aapko assign hui.
+Confirm that you stopped serving this food. The kitchen is told.	पुष्टि करें कि आपने यह खाना परोसना बंद कर दिया। किचन को बताया जाएगा।	Confirm karein ki aapne yeh khana serve karna band kar diya. Kitchen ko bataya jaayega.
+Confirm you acted on this recall	पुष्टि करें कि आपने इस रिकॉल पर कदम उठाया	Confirm karein ki aapne is recall par action liya
+confirmed	पुष्टि हुई	confirm hua
+Confirmed	पुष्टि हुई	Confirm hua
+Download a blank template (CSV)	खाली टेम्पलेट डाउनलोड करें (CSV)	Khaali template download karein (CSV)
+Earned	मिल गया	Mil gaya
+Edit volunteer	स्वयंसेवक बदलें	Volunteer edit karein
+Email (optional)	ईमेल (वैकल्पिक)	Email (optional)
+Email is not connected yet, so no report can be sent. The administrator connects it in Integrations → Email.	ईमेल अभी जुड़ा नहीं है, इसलिए रिपोर्ट नहीं भेजी जा सकती। एडमिन इसे Integrations → Email में जोड़ते हैं।	Email abhi connect nahi hai, isliye report nahi bheji ja sakti. Admin ise Integrations → Email me jodte hain.
+Email looks wrong	ईमेल गलत लग रहा है	Email galat lag raha hai
+empty = what was left	खाली = जो बचा	khaali = jo bacha
+Every Monday morning the managers get an email with last week’s prepared, sold and wasted totals, the waste rate, food donated and the most-wasted items. Weeks with no logs are skipped.	हर सोमवार सुबह मैनेजरों को पिछले हफ़्ते का बना, बिका और बर्बाद खाना, वेस्ट रेट, दान किया खाना और सबसे ज़्यादा बर्बाद आइटम ईमेल पर मिलते हैं। जिस हफ़्ते कोई लॉग नहीं, वह छोड़ दिया जाता है।	Har Monday subah managers ko pichhle hafte ka bana, bika aur waste khana, waste rate, donate kiya khana aur sabse zyada waste items email par milte hain. Jis hafte koi log nahi, woh chhod diya jaata hai.
+Expiry date	समाप्ति तिथि	Expiry date
+Fill item, prepared and sold	आइटम, बना और बिका भरें	Item, bana aur bika bharein
+Full log	पूरा लॉग	Poora log
+Getting started	शुरुआत करें	Shuruaat
+Give between 1 and 6 plans	1 से 6 प्लान दें	1 se 6 plan dein
+Keep at least one manager	कम से कम एक मैनेजर रखें	Kam se kam ek manager rakhein
+Keep one free plan (amount 0) for organisations that do not pay	जो संस्थाएँ भुगतान नहीं करतीं, उनके लिए एक मुफ़्त प्लान (राशि 0) रखें	Jo sansthaayein payment nahi karti, unke liye ek free plan (amount 0) rakhein
+Last 3 months	पिछले 3 महीने	Pichhle 3 mahine
+Last month	पिछला महीना	Pichhla mahina
+Last restore: {name} on {when}	पिछला रिस्टोर: {name}, {when}	Pichhla restore: {name}, {when}
+Leave empty if the document does not expire	अगर दस्तावेज़ की समाप्ति नहीं होती तो खाली छोड़ें	Agar document expire nahi hota to khaali chhodein
+less than 2 hours left	2 घंटे से कम बाकी	2 ghante se kam baaki
+List	सूची	List
+List extra food for NGOs	NGO के लिए बचा खाना लिस्ट करें	NGO ke liye bacha khana list karein
+Make manager	मैनेजर बनाएँ	Manager banayein
+Make manager?	मैनेजर बनाएँ?	Manager banayein?
+Make staff	स्टाफ़ बनाएँ	Staff banayein
+Make staff?	स्टाफ़ बनाएँ?	Staff banayein?
+Managers can list surplus, accept requests, add staff and change settings.	मैनेजर बचा खाना लिस्ट कर सकते हैं, अनुरोध स्वीकार कर सकते हैं, स्टाफ़ जोड़ सकते हैं और सेटिंग बदल सकते हैं।	Manager surplus list kar sakte hain, request accept kar sakte hain, staff jod sakte hain aur settings badal sakte hain.
+Map	नक्शा	Map
+Map library could not load	नक्शा लोड नहीं हो सका	Map load nahi ho saka
+Map of open surplus	खुले बचे खाने का नक्शा	Open surplus ka map
+Mark all read	सब पढ़ा हुआ करें	Sab padha hua karein
+Network waste rate	नेटवर्क वेस्ट रेट	Network waste rate
+Next month	अगला महीना	Agla mahina
+No photo for this listing	इस लिस्टिंग की कोई फ़ोटो नहीं	Is listing ki koi photo nahi
+No unread notifications.	कोई बिना पढ़ी सूचना नहीं।	Koi unread notification nahi.
+Not allowed	अनुमति नहीं	Allowed nahi
+Not assigned	किसी को नहीं सौंपा	Assign nahi
+not confirmed yet	अभी पुष्टि नहीं	abhi confirm nahi
+Nothing in this tab	इस टैब में कुछ नहीं	Is tab me kuch nahi
+Nothing to show on the map	नक्शे पर दिखाने को कुछ नहीं	Map par dikhane ko kuch nahi
+Only a manager can change this.	इसे केवल मैनेजर बदल सकते हैं।	Ise sirf manager badal sakte hain.
+Only a super admin can restore a backup	बैकअप केवल सुपर एडमिन रिस्टोर कर सकते हैं	Backup sirf super admin restore kar sakte hain
+Only staff accounts can be removed here. Make a manager staff first.	यहाँ केवल स्टाफ़ खाते हटाए जा सकते हैं। पहले मैनेजर को स्टाफ़ बनाएँ।	Yahan sirf staff account hataye ja sakte hain. Pehle manager ko staff banayein.
+out for {n} day(s)	{n} दिन से बाहर	{n} din se bahar
+overdue by {x}	{x} देर	{x} late
+Phone number looks wrong	फ़ोन नंबर गलत लग रहा है	Phone number galat lag raha hai
+Photo	फ़ोटो	Photo
+Photo added	फ़ोटो जुड़ गई	Photo jud gayi
+Photo is too large (max 3 MB)	फ़ोटो बहुत बड़ी है (अधिकतम 3 MB)	Photo bahut badi hai (max 3 MB)
+Plan {x1}: the short code must be unique	प्लान {x1}: छोटा कोड अलग होना चाहिए	Plan {x1}: short code alag hona chahiye
+Plan prices saved	प्लान की कीमतें सेव हुईं	Plan prices save ho gayi
+Plans and monthly prices	प्लान और मासिक कीमतें	Plans aur monthly prices
+Please return container {x1} to {x2}. Mark it returned in Containers.	कृपया कंटेनर {x1} {x2} को लौटाएँ। Containers में इसे लौटाया हुआ चिह्नित करें।	Please container {x1} {x2} ko lautayein. Containers me ise returned mark karein.
+Previous month	पिछला महीना	Pichhla mahina
+Price ₹ / month	कीमत ₹ / महीना	Price ₹ / mahina
+Prices are in rupees per month. A paid plan stays active for 30 days after payment. Keep one free plan (price 0). Features: one per line, up to 5.	कीमतें रुपये प्रति महीना हैं। भुगतान के बाद पेड प्लान 30 दिन चालू रहता है। एक मुफ़्त प्लान (कीमत 0) रखें। फ़ीचर: हर लाइन में एक, अधिकतम 5।	Prices rupaye per mahina hain. Payment ke baad paid plan 30 din chalu rehta hai. Ek free plan (price 0) rakhein. Features: har line me ek, max 5.
+Quick food log · today	झटपट फ़ूड लॉग · आज	Quick food log · aaj
+Recall not found	रिकॉल नहीं मिला	Recall nahi mila
+Record your first daily food log	अपना पहला दैनिक फ़ूड लॉग भरें	Apna pehla daily food log bharein
+Remind	याद दिलाएँ	Yaad dilayein
+Reminder sent	रिमाइंडर भेजा गया	Reminder bhej diya
+Remove plan	प्लान हटाएँ	Plan hatayein
+Restore cancelled	रिस्टोर रद्द हुआ	Restore cancel ho gaya
+Restore is ready. Restart the app (stop it and run npm start again) to finish. The current data was saved first as	रिस्टोर तैयार है। पूरा करने के लिए ऐप दोबारा चालू करें (बंद करके फिर npm start चलाएँ)। मौजूदा डेटा पहले इस नाम से सेव हुआ:	Restore taiyaar hai. Poora karne ke liye app dobara chalu karein (band karke phir npm start chalayein). Abhi ka data pehle is naam se save hua:
+Restore is ready. Restart the app to finish.	रिस्टोर तैयार है। पूरा करने के लिए ऐप दोबारा चालू करें।	Restore taiyaar hai. Poora karne ke liye app dobara chalu karein.
+Restore is waiting for a restart	रिस्टोर ऐप के दोबारा चालू होने का इंतज़ार कर रहा है	Restore app ke dobara chalu hone ka intezaar kar raha hai
+Restore this backup?	यह बैकअप रिस्टोर करें?	Yeh backup restore karein?
+Role changed	भूमिका बदल गई	Role badal gaya
+Save plans	प्लान सेव करें	Plans save karein
+Scan to check this certificate	इस प्रमाणपत्र की जाँच के लिए स्कैन करें	Is certificate ko check karne ke liye scan karein
+See complaints →	शिकायतें देखें →	Complaints dekhein →
+See documents →	दस्तावेज़ देखें →	Documents dekhein →
+See listings →	लिस्टिंग देखें →	Listings dekhein →
+See photo	फ़ोटो देखें	Photo dekhein
+Send a return reminder to the NGO	NGO को लौटाने का रिमाइंडर भेजें	NGO ko lautane ka reminder bhejein
+Send me the weekly report	मुझे साप्ताहिक रिपोर्ट भेजें	Mujhe weekly report bhejein
+Set below in “Plans and monthly prices”.	नीचे “प्लान और मासिक कीमतें” में सेट करें।	Neeche “Plans aur monthly prices” me set karein.
+Set expiry date	समाप्ति तिथि सेट करें	Expiry date set karein
+Short code	छोटा कोड	Short code
+Show figures for	आँकड़े दिखाएँ	Aankde dikhayein
+Since	कब से	Kab se
+Staff can only do daily work; they cannot change settings or staff.	स्टाफ़ केवल रोज़ का काम कर सकते हैं; वे सेटिंग या स्टाफ़ नहीं बदल सकते।	Staff sirf roz ka kaam kar sakte hain; woh settings ya staff nahi badal sakte.
+Stopped serving — confirm	परोसना बंद किया — पुष्टि करें	Serve karna band kiya — confirm karein
+Thank you — the kitchen was told	धन्यवाद — किचन को बता दिया गया	Dhanyavaad — kitchen ko bata diya gaya
+The certificate is issued once your first donation is delivered	आपका पहला दान पहुँचने के बाद प्रमाणपत्र मिलता है	Aapka pehla daan pahunchne ke baad certificate milta hai
+This month	इस महीने	Is mahine
+This year	इस साल	Is saal
+Thrown away the remaining packets	बचे पैकेट फेंक दिए	Bache packet phenk diye
+Today	आज	Aaj
+Too much text in the plan features; keep them shorter	प्लान फ़ीचर में बहुत ज़्यादा लिखा है; छोटा करें	Plan features me bahut zyada likha hai; chhota karein
+Type RESTORE in capital letters	बड़े अक्षरों में RESTORE लिखें	Capital letters me RESTORE likhein
+Type RESTORE to confirm	पुष्टि के लिए RESTORE लिखें	Confirm karne ke liye RESTORE likhein
+Unread	बिना पढ़ी	Unread
+Upload a licence or registration document	लाइसेंस या पंजीकरण दस्तावेज़ अपलोड करें	Licence ya registration document upload karein
+Use a date like 2027-03-31	2027-03-31 जैसी तारीख लिखें	2027-03-31 jaisi date likhein
+Valid	मान्य	Valid
+Valid until (optional)	कब तक मान्य (वैकल्पिक)	Kab tak valid (optional)
+Volunteer updated	स्वयंसेवक अपडेट हुआ	Volunteer update ho gaya
+We remind you 30 days before it expires	समाप्ति से 30 दिन पहले हम याद दिलाएँगे	Expire hone se 30 din pehle hum yaad dilayenge
+Weekly email report	साप्ताहिक ईमेल रिपोर्ट	Weekly email report
+What did you do? (optional)	आपने क्या किया? (वैकल्पिक)	Aapne kya kiya? (optional)
+You cannot change your own role	आप अपनी भूमिका नहीं बदल सकते	Aap apna role nahi badal sakte
+Plan prices	प्लान कीमतें	Plan prices

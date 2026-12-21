@@ -1,0 +1,211 @@
+// Default website text in Hindi and Hinglish (only text fields; images, switches and numbers come from English).
+// Admins can change all of it in Website content → language tabs.
+
+export const CONTENT_I18N = {
+  hi: {
+    hero: {
+      badge: 'AI से खाने की बर्बादी का अनुमान और पुनर्वितरण',
+      line1: 'अनुमान. बचाव.', line2: 'पुनर्वितरण.', accent: 'ज़्यादा लोगों तक भोजन.',
+      lead: 'WasteLess AI बताता है कि असल में कितना खाना खाया जाएगा, रसोई को ज़्यादा बनाने से पहले चेतावनी देता है, और बचे हुए सुरक्षित खाने को पास के NGO और शेल्टर तक पहुँचाता है।',
+      cta_primary: 'शुरू करें', cta_secondary: 'देखें यह कैसे काम करता है',
+    },
+    flow: [
+      { title: 'दर्ज करें', text: 'रसोई रोज़ बना, बिका और बर्बाद हुआ खाना दर्ज करती है' },
+      { title: 'अनुमान', text: 'AI माँग का अनुमान लगाता है और बर्बादी का खतरा पहले बताता है' },
+      { title: 'मिलान', text: 'बचा खाना सबसे सही नज़दीकी साथी से जोड़ा जाता है' },
+      { title: 'पहुँचाएँ', text: 'खाना लोगों तक पहुँचने तक पिकअप पर नज़र रखी जाती है' },
+    ],
+    how: {
+      title: 'बचे खाने से साझा भोजन तक',
+      lead: 'रसोई के रोज़ के रिकॉर्ड से लेकर पहुँचे हुए भोजन तक — हर कदम पर नज़र।',
+      steps: [
+        { title: '1 · दर्ज करें और सूची बनाएँ', text: 'प्रदाता हर दिन हर व्यंजन का बना, बिका और बर्बाद हुआ खाना दर्ज करते हैं। सुरक्षित बचा खाना मात्रा, सुरक्षित रहने के समय और पिकअप समय के साथ सूची में डाला जाता है।' },
+        { title: '2 · अनुमान और मिलान', text: 'मॉडल हर व्यंजन की कल की माँग का अनुमान लगाता है और बताता है कि कितना बनाना है। बचा खाना दूरी, क्षमता, जल्दी और सत्यापन के आधार पर साथियों से मिलाया जाता है।' },
+        { title: '3 · पिकअप और वितरण', text: 'प्रदाता सबसे अच्छा अनुरोध स्वीकार करता है, साथी खाने की जाँच करता है, पिकअप और वितरण दर्ज करता है, और पहुँचे हुए भोजन असली प्रभाव के रूप में गिने जाते हैं।' },
+      ],
+      note: 'फ़ेडरेटेड लर्निंग: हर रसोई के रिकॉर्ड से एक अलग मॉडल सीखता है, और साझा मॉडल में सिर्फ़ मॉडल के वेट औसत किए जाते हैं (FedAvg)। यह सीखना WasteLess सर्वर पर होता है, जहाँ रोज़ के रिकॉर्ड रखे जाते हैं; दूसरे संगठन आपके रिकॉर्ड कभी नहीं देखते।',
+    },
+    orgs: {
+      title: 'प्रदाता या साथी के रूप में जुड़ें',
+      provider: { title: 'भोजन प्रदाता', text: 'रेस्टोरेंट, कॉलेज कैंटीन, होटल, कैटरर और विक्रेता।',
+        points: ['हर व्यंजन का 7 दिन का माँग अनुमान', 'कितना बनाना है उसकी सलाह', 'ज़्यादा बनाने और ख़राब होने की चेतावनी', 'एक क्लिक में बचे खाने की सूची'] },
+      partner: { title: 'NGO और शेल्टर', text: 'NGO, शेल्टर, सामुदायिक रसोई और स्वयंसेवक समूह।',
+        points: ['मिलान स्कोर के अनुसार पास का बचा खाना', 'नई सूची पर तुरंत सूचना', 'खाद्य सुरक्षा जाँच और वितरण पर नज़र', 'अपनी रोज़ की क्षमता तय करें'] },
+      note: 'लॉग इन से पहले हर संगठन की पुष्टि एडमिन करता है।',
+    },
+    impact: { title: 'असली आँकड़े, वितरण के समय दर्ज',
+      points: ['पहुँचे हुए भोजन — पाने वाले साथी द्वारा पुष्टि, अनुमान नहीं', 'पूरे हुए बचाव — लोगों तक पहुँची सूचियाँ', 'हर रसोई की बर्बादी दर — बर्बाद ÷ बना, रोज़', 'अनुमान की सटीकता — सरल तरीकों से तुलना, एडमिन को दिखाई जाती है'] },
+    stories: { title: 'बचाव जो लोगों तक पहुँचे' },
+    about: {
+      title: 'हमने WasteLess AI क्यों बनाया',
+      text: 'WasteLess AI एक अंतिम वर्ष का MCA प्रोजेक्ट है जो दो जुड़ी समस्याओं पर मशीन लर्निंग लगाता है: रसोई में ज़रूरत से ज़्यादा खाना बनना, और बचा खाना ज़रूरतमंदों तक न पहुँचना।',
+      tech: ['React · HTML5 · CSS3 · JavaScript', 'Node.js REST API और WebSocket', 'Python · Pandas · scikit-learn', 'SQL डेटाबेस (SQLite / PostgreSQL)', 'फ़ेडरेटेड लर्निंग (FedAvg)', 'मैप और मौसम API'],
+      team: [{ name: 'Ashwani Upadhyay', role: 'समूह प्रमुख' }, { name: 'Harshit Chauhan', role: 'सदस्य' }, { name: 'Harsh K. Verma', role: 'सदस्य' }, { name: 'Ms. Kanak Tripathi', role: 'प्रोजेक्ट पर्यवेक्षक' }],
+      group: 'समूह A2-G11 · MCA, सेक्शन A · GCET',
+      values: [{ title: 'टिकाऊपन', text: 'संसाधनों का सोच-समझकर उपयोग और टाली जा सकने वाली बर्बादी में कमी।' }, { title: 'समुदाय', text: 'खाना देने वालों, NGO और स्वयंसेवकों को एक जुड़े नेटवर्क में लाना।' }, { title: 'पारदर्शिता', text: 'जाँचे गए नतीजे, अनुमान और झलकियाँ हमेशा अलग-अलग दिखाना।' }],
+    },
+    contact: { title: 'संपर्क करें', lead: 'अपनी रसोई या संगठन को जोड़ना चाहते हैं, या प्रोजेक्ट के बारे में कोई सवाल है?' },
+    footer: { line1: 'SDG 2 भुखमरी समाप्ति · SDG 12 ज़िम्मेदार उपभोग · SDG 13 जलवायु कार्रवाई', line2: 'MCA प्रोजेक्ट · गलगोटियास कॉलेज ऑफ़ इंजीनियरिंग एंड टेक्नोलॉजी', tagline: 'समझदारी से अनुमान. अतिरिक्त खाने का बचाव. सही जगह पुनर्वितरण.' },
+    features: {
+      eyebrow: 'स्मार्ट सुविधाएँ', title: 'हर भोजन के लिए समझदारी.', lead: 'अनुमान से लेकर पुनर्वितरण तक, हर हिस्सा खाना बचाने के असली काम में मदद करता है।',
+      cards: [
+        { title: 'AI मांग पूर्वानुमान', text: 'हर रसोई के रोज़ के रिकॉर्ड से सीखकर अगले 7 दिन के लिए कितना बनाना है, यह बताता है।' },
+        { title: 'स्मार्ट पुनर्वितरण', text: 'सुरक्षित अतिरिक्त खाने को दूरी, क्षमता, जल्दी और पिकअप समय के हिसाब से NGO से मिलाता है।' },
+        { title: 'लाइव ट्रैकिंग', text: 'हर पिकअप अनुरोध से डिलीवरी तक स्थिति और पहुँचने के समय के साथ दिखता है।' },
+        { title: 'हैंडओवर कोड', text: 'डिलीवरी तभी पक्की होती है जब लेने वाला साथी कोड डालता है।' },
+        { title: 'फ़ेडरेटेड लर्निंग', text: 'हर रसोई के रिकॉर्ड से सर्वर पर एक अलग मॉडल सीखता है; सिर्फ़ वेट मिलाए जाते हैं। दूसरे संगठन आपके रिकॉर्ड कभी नहीं देखते।' },
+        { title: 'जाँचे जा सकने वाले रिकॉर्ड', text: 'डिलीवरी ऐसे रिकॉर्ड में दर्ज होती है जिसे बदला नहीं जा सकता और कोई भी जाँच सकता है।' },
+      ],
+    },
+    insights: { eyebrow: 'AI जानकारी · पूर्वानुमान', title: 'मांग का अनुमान.', accent: 'अतिरिक्त खाने से बचाव.',
+      lead: 'नेटवर्क में कल की अनुमानित मांग, पूर्वानुमान मॉडल से। साथी रसोइयों के पर्याप्त रोज़ाना रिकॉर्ड होने पर यह दिखता है।',
+      note: 'पूर्वानुमान सक्रिय मॉडल से आते हैं और तभी दिखते हैं जब पर्याप्त इतिहास हो।' },
+    cta: { eyebrow: 'नेटवर्क से जुड़ें', title: 'अच्छे खाने को उसकी अगली मंज़िल तक पहुँचाने में मदद करें.', text: 'खाना देने वाले, NGO या स्वयंसेवक: खाना बचाने के एक जुड़े हुए नेटवर्क का हिस्सा बनें।', button: 'नेटवर्क से जुड़ें' },
+    maintenance: { message: 'हम सुधार कर रहे हैं। कृपया थोड़ी देर बाद आएँ।' },
+    seo: { title: 'WasteLess AI — अनुमान. बचाव. पुनर्वितरण.', description: 'WasteLess AI खाने की माँग का अनुमान लगाता है, बर्बादी से पहले चेतावनी देता है और बचे खाने को पास के NGO और शेल्टर से जोड़ता है।' },
+    page_privacy: { title: 'गोपनीयता नीति', body: [
+      'हम सिर्फ़ वही जानकारी लेते हैं जो प्लेटफ़ॉर्म को चाहिए: आपका नाम, ईमेल, संगठन का विवरण, स्थान और आपका दर्ज किया भोजन डेटा।',
+      'रोज़ के भोजन रिकॉर्ड WasteLess सर्वर पर रखे जाते हैं और आपकी रसोई की माँग का अनुमान लगाने में इस्तेमाल होते हैं। सीखना फ़ेडरेटेड है: हर रसोई के रिकॉर्ड से सर्वर पर अलग मॉडल सीखता है और रसोइयों के बीच सिर्फ़ मॉडल वेट जोड़े जाते हैं। दूसरे संगठन आपके रिकॉर्ड नहीं देख सकते।',
+      'प्रदाता का संपर्क विवरण साथी को सिर्फ़ पिकअप स्वीकार होने के बाद दिखता है।',
+      'पासवर्ड एकतरफ़ा हैश के रूप में रखे जाते हैं। ज़रूरी गतिविधियाँ ऑडिट लॉग में दर्ज होती हैं जिसे सिर्फ़ एडमिन देख सकते हैं।',
+      'आप संपर्क फ़ॉर्म से कभी भी एडमिन से अपना खाता और डेटा सुधारने या हटाने को कह सकते हैं।',
+    ] },
+    page_terms: { title: 'उपयोग की शर्तें', body: [
+      'खाते सिर्फ़ उन भोजन प्रदाताओं और साथियों के लिए हैं जिन्हें एडमिन ने स्वीकृत किया है। दर्ज जानकारी सही होनी चाहिए।',
+      'प्रदाता सिर्फ़ वही खाना सूची में डालें जो खाने के लिए सुरक्षित हो, सही लेबल वाला हो और सुरक्षित समय के अंदर हो।',
+      'साथी पिकअप पर खाने की जाँच करें, उसे सुरक्षित रखें और ले जाएँ, और ज़रूरतमंदों तक मुफ़्त पहुँचाएँ।',
+      'गलत इस्तेमाल, गलत जानकारी या बार-बार न आने पर खाता निलंबित हो सकता है।',
+      'WasteLess AI संगठनों को जोड़ता है; हर संगठन अपने संभाले गए खाने के लिए ज़िम्मेदार रहता है।',
+    ] },
+    page_food_safety: { title: 'खाद्य सुरक्षा दिशानिर्देश', body: [
+      'सिर्फ़ वही खाना दान करें जो थाली में परोसा न गया हो और कमरे के तापमान पर ज़्यादा देर न रखा गया हो।',
+      'पिकअप तक गरम खाना गरम और ठंडा खाना ठंडा रखें। जो पका खाना जल्दी न उठाया जाए उसे फ़्रिज में रखें।',
+      'खाने को साफ़, ढके, खाद्य-योग्य डिब्बों में पैक करें। शाकाहारी और मांसाहारी खाना अलग रखें।',
+      'हर पैक पर व्यंजन का नाम, बनने का समय और आम एलर्जी (मेवे, दूध, ग्लूटेन) लिखें।',
+      'हर सूची में सुरक्षित रहने का सही समय डालें। वह समय बीतने पर प्लेटफ़ॉर्म सूची अपने आप बंद कर देता है।',
+      'साथी पिकअप पर सुरक्षा जाँच दर्ज करते हैं और असुरक्षित दिखने, महकने या लगने वाला खाना लेने से मना कर सकते हैं।',
+      'अपने स्थानीय प्राधिकरण के खाद्य सुरक्षा नियमों का पालन करें (भारत में FSSAI नियम)।',
+    ] },
+  },
+  hinglish: {
+    hero: {
+      badge: 'AI se food waste ka anumaan aur redistribution',
+      line1: 'Predict. Rescue.', line2: 'Redistribute.', accent: 'Zyada logon ko khana.',
+      lead: 'WasteLess AI batata hai ki asal mein kitna khana khaya jayega, kitchen ko zyada banane se pehle alert deta hai, aur bacha hua safe khana paas ke NGOs aur shelters tak pahunchata hai.',
+      cta_primary: 'Shuru karein', cta_secondary: 'Dekhein kaise kaam karta hai',
+    },
+    flow: [
+      { title: 'Log', text: 'Kitchen roz bana, bika aur waste hua khana darj karti hai' },
+      { title: 'Predict', text: 'AI demand ka anumaan lagata hai aur waste ka risk pehle batata hai' },
+      { title: 'Match', text: 'Bacha khana sabse sahi nazdeeki partner se joda jata hai' },
+      { title: 'Deliver', text: 'Khana logon tak pahunchne tak pickup track hota hai' },
+    ],
+    how: {
+      title: 'Bache khane se share kiye bhojan tak',
+      lead: 'Kitchen ke roz ke log se lekar pahunche hue meal tak — har step track hota hai.',
+      steps: [
+        { title: '1 · Log karo aur list karo', text: 'Providers har din har dish ka bana, bika aur waste hua khana darj karte hain. Safe bacha khana quantity, best-before aur pickup time ke saath list hota hai.' },
+        { title: '2 · Predict aur match', text: 'Model har dish ki kal ki demand ka anumaan lagata hai aur batata hai kitna banana hai. Surplus ko distance, capacity, urgency aur verification ke hisaab se partners se match kiya jata hai.' },
+        { title: '3 · Pickup aur delivery', text: 'Provider sabse achhi request accept karta hai, partner khana check karta hai, pickup aur delivery mark karta hai, aur pahunche meals asli impact mein gine jaate hain.' },
+      ],
+      note: 'Federated learning: har kitchen ke records se ek alag model seekhta hai, aur shared model mein sirf model weights average hote hain (FedAvg). Ye training WasteLess server par hoti hai, jahan daily logs rakhe jaate hain; doosre organisations aapke logs kabhi nahi dekhte.',
+    },
+    orgs: {
+      title: 'Provider ya partner ke roop mein judiye',
+      provider: { title: 'Food providers', text: 'Restaurants, college canteens, hotels, caterers aur vendors.',
+        points: ['Har dish ka 7 din ka demand forecast', 'Kitna banana hai uski salah', 'Zyada banane aur expiry ke alerts', 'Ek click mein surplus listing'] },
+      partner: { title: 'NGOs aur shelters', text: 'NGOs, shelters, community kitchens aur volunteer groups.',
+        points: ['Match score ke hisaab se paas ka surplus', 'Nayi listing par turant alert', 'Food safety check aur delivery tracking', 'Apni roz ki capacity set karein'] },
+      note: 'Login se pehle har organisation ko admin verify karta hai.',
+    },
+    impact: { title: 'Asli numbers, delivery par darj',
+      points: ['Pahunche meals — lene wale partner ne confirm kiye, andaza nahi', 'Poore rescues — jo listings logon tak pahunchi', 'Har kitchen ka waste rate — waste ÷ bana, roz', 'Forecast accuracy — simple tareekon se tulna, admin ko dikhti hai'] },
+    stories: { title: 'Rescues jo logon tak pahunche' },
+    about: {
+      title: 'Humne WasteLess AI kyun banaya',
+      text: 'WasteLess AI ek final-year MCA project hai jo do jude hue problems par machine learning lagata hai: kitchens ka zarurat se zyada khana banana, aur bacha khana zarooratmandon tak na pahunchna.',
+      tech: ['React · HTML5 · CSS3 · JavaScript', 'Node.js REST API aur WebSocket', 'Python · Pandas · scikit-learn', 'SQL database (SQLite / PostgreSQL)', 'Federated learning (FedAvg)', 'Maps aur weather API'],
+      team: [{ name: 'Ashwani Upadhyay', role: 'Group leader' }, { name: 'Harshit Chauhan', role: 'Member' }, { name: 'Harsh K. Verma', role: 'Member' }, { name: 'Ms. Kanak Tripathi', role: 'Project supervisor' }],
+      group: 'Group A2-G11 · MCA, Section A · GCET',
+      values: [{ title: 'Sustainability', text: 'Resources ka soch-samajh kar use aur bachne layak waste mein kami.' }, { title: 'Community', text: 'Providers, NGOs aur volunteers ko ek connected network mein laana.' }, { title: 'Transparency', text: 'Verified results, estimates aur previews hamesha alag dikhana.' }],
+    },
+    contact: { title: 'Sampark karein', lead: 'Apni kitchen ya organisation jodna chahte hain, ya project ke baare mein koi sawaal hai?' },
+    footer: { line1: 'SDG 2 Zero Hunger · SDG 12 Responsible Consumption · SDG 13 Climate Action', line2: 'MCA Project · Galgotias College of Engineering & Technology', tagline: 'Smart forecast. Surplus ka bachav. Sahi jagah redistribution.' },
+    features: {
+      eyebrow: 'Smart features', title: 'Har meal ke liye intelligence.', lead: 'Prediction se redistribution tak, har module khana bachane ke asli kaam mein madad karta hai.',
+      cards: [
+        { title: 'AI demand forecast', text: 'Har kitchen ke daily logs se seekh kar agle 7 din ke liye kitna banana hai, batata hai.' },
+        { title: 'Smart redistribution', text: 'Safe surplus ko distance, capacity, urgency aur pickup time ke hisaab se NGO se match karta hai.' },
+        { title: 'Live tracking', text: 'Har pickup request se delivery tak status aur arrival time ke saath dikhta hai.' },
+        { title: 'Handover code', text: 'Delivery tabhi confirm hoti hai jab receiving partner code daalta hai.' },
+        { title: 'Federated learning', text: 'Har kitchen ke records se server par ek alag model train hota hai; sirf weights combine hote hain. Doosre organisations aapke logs kabhi nahi dekhte.' },
+        { title: 'Verifiable records', text: 'Deliveries tamper-evident ledger mein record hoti hain jise koi bhi check kar sakta hai.' },
+      ],
+    },
+    insights: { eyebrow: 'AI insights · forecasting', title: 'Demand predict karein.', accent: 'Surplus rokein.',
+      lead: 'Network mein kal ki expected demand, forecasting model se. Partner kitchens ke kaafi daily logs hone par dikhti hai.',
+      note: 'Forecast active model se aate hain aur tabhi dikhte hain jab kaafi history ho.' },
+    cta: { eyebrow: 'Network se judiye', title: 'Achhe khane ko uski agli manzil tak pahunchaiye.', text: 'Food provider, NGO ya volunteer: food-rescue ke ek connected network ka hissa baniye.', button: 'Network se judiye' },
+    maintenance: { message: 'Hum sudhaar kar rahe hain. Thodi der baad aaiye.' },
+    seo: { title: 'WasteLess AI — Predict. Rescue. Redistribute.', description: 'WasteLess AI khane ki demand ka anumaan lagata hai, waste se pehle alert deta hai aur bacha khana paas ke NGOs aur shelters se jodta hai.' },
+    page_privacy: { title: 'Privacy policy', body: [
+      'Hum sirf wahi jaankari lete hain jo platform ko chahiye: aapka naam, email, organisation ki details, location aur aapka darj kiya food data.',
+      'Roz ke food logs WasteLess server par rakhe jaate hain aur aapki kitchen ki demand ka forecast banane mein use hote hain. Training federated hai: har kitchen ke records se server par alag model seekhta hai aur kitchens ke beech sirf model weights jode jaate hain. Doosre organisations aapke logs nahi dekh sakte.',
+      'Provider ka contact partner ko sirf pickup accept hone ke baad dikhta hai.',
+      'Passwords one-way hash ke roop mein rakhe jaate hain. Zaroori actions audit log mein darj hote hain jo sirf admins dekh sakte hain.',
+      'Aap contact form se kabhi bhi admin se apna account aur data sudharne ya hatane ko keh sakte hain.',
+    ] },
+    page_terms: { title: 'Terms of use', body: [
+      'Accounts sirf un food providers aur partners ke liye hain jinhe admin ne approve kiya hai. Darj jaankari sahi honi chahiye.',
+      'Providers sirf wahi khana list karein jo khane ke liye safe ho, sahi label wala ho aur best-before ke andar ho.',
+      'Partners pickup par khana check karein, use safe rakhein aur le jaayein, aur zarooratmandon ko muft pahunchayein.',
+      'Galat istemaal, galat jaankari ya baar-baar na aane par account suspend ho sakta hai.',
+      'WasteLess AI organisations ko jodta hai; har organisation apne sambhale khane ki zimmedar rehti hai.',
+    ] },
+    page_food_safety: { title: 'Food safety guidelines', body: [
+      'Sirf wahi khana donate karein jo plate mein serve na hua ho aur room temperature par zyada der na rakha gaya ho.',
+      'Pickup tak garam khana garam aur thanda khana thanda rakhein. Jo pakka khana jaldi na uthe use fridge mein rakhein.',
+      'Khana saaf, dhake, food-grade dabbon mein pack karein. Veg aur non-veg alag rakhein.',
+      'Har pack par dish ka naam, banne ka time aur common allergens (nuts, dairy, gluten) likhein.',
+      'Har listing mein sahi best-before time daalein. Time nikalne par platform listing apne aap band kar deta hai.',
+      'Partners pickup par safety check darj karte hain aur unsafe dikhne, mehekne ya lagne wala khana lene se mana kar sakte hain.',
+      'Apne local authority ke food safety rules maanein (India mein FSSAI regulations).',
+    ] },
+  },
+};
+
+export const SLIDE_I18N = {
+  'Good food, prepared with care, deserves to be eaten.': { hi: 'प्यार से बना अच्छा खाना, खाया जाना चाहिए।', hinglish: 'Pyaar se bana achha khana, khaya jaana chahiye.' },
+  'Surplus food becomes a shared meal, not landfill.': { hi: 'बचा खाना कूड़े में नहीं, साझा भोजन बनता है।', hinglish: 'Bacha khana kachre mein nahi, share kiya meal banta hai.' },
+  'Fresh food that would have been wasted, rescued in time.': { hi: 'जो ताज़ा खाना बर्बाद होता, वह समय पर बचाया गया।', hinglish: 'Jo fresh khana waste hota, wo time par bachaya gaya.' },
+  'Kitchens, volunteers and NGOs working as one network.': { hi: 'रसोई, स्वयंसेवक और NGO एक नेटवर्क की तरह काम करते हैं।', hinglish: 'Kitchens, volunteers aur NGOs ek network ki tarah kaam karte hain.' },
+  'Every pickup tracked until it reaches the right hands.': { hi: 'हर पिकअप पर नज़र, जब तक वह सही हाथों तक न पहुँचे।', hinglish: 'Har pickup track hota hai, jab tak sahi haathon tak na pahunche.' },
+  'Partners receive meals matched to their capacity.': { hi: 'साथियों को उनकी क्षमता के अनुसार भोजन मिलता है।', hinglish: 'Partners ko unki capacity ke hisaab se meals milte hain.' },
+};
+
+export const FAQ_I18N = {
+  'Is WasteLess AI free to use?': {
+    hi: { question: 'क्या WasteLess AI मुफ़्त है?', answer: 'हाँ। भोजन प्रदाता और साथी संगठन बिना किसी शुल्क के पंजीकरण और उपयोग कर सकते हैं।' },
+    hinglish: { question: 'Kya WasteLess AI free hai?', answer: 'Haan. Food providers aur partner organisations bina kisi charge ke register aur use kar sakte hain.' },
+  },
+  'Who can register?': {
+    hi: { question: 'कौन पंजीकरण कर सकता है?', answer: 'प्रदाता के रूप में रेस्टोरेंट, कैंटीन, होटल, कैटरर और विक्रेता; साथी के रूप में NGO, शेल्टर, सामुदायिक रसोई और स्वयंसेवक समूह। हर संगठन की पुष्टि एडमिन करता है।' },
+    hinglish: { question: 'Kaun register kar sakta hai?', answer: 'Provider ke roop mein restaurants, canteens, hotels, caterers aur vendors; partner ke roop mein NGOs, shelters, community kitchens aur volunteer groups. Har organisation ko admin verify karta hai.' },
+  },
+  'How does the AI forecast work?': {
+    hi: { question: 'AI अनुमान कैसे काम करता है?', answer: 'यह हर रसोई के बने, बिके और बर्बाद हुए खाने के रोज़ के रिकॉर्ड, हफ़्ते के दिन, खास दिनों और मौसम से सीखता है, और अगले 7 दिन की माँग के साथ बनाने की सही मात्रा बताता है।' },
+    hinglish: { question: 'AI forecast kaise kaam karta hai?', answer: 'Ye har kitchen ke bane, bike aur waste hue khane ke roz ke log, hafte ke din, special days aur mausam se seekhta hai, aur agle 7 din ki demand ke saath kitna banana hai batata hai.' },
+  },
+  'How is food safety handled?': {
+    hi: { question: 'खाद्य सुरक्षा का ध्यान कैसे रखा जाता है?', answer: 'प्रदाता सिर्फ़ सुरक्षित खाना सुरक्षित समय के साथ डालते हैं, समय बीतने पर सूची अपने आप बंद होती है, और साथी पिकअप पर सुरक्षा जाँच दर्ज कर असुरक्षित खाना लौटा सकते हैं। खाद्य सुरक्षा दिशानिर्देश देखें।' },
+    hinglish: { question: 'Food safety ka dhyan kaise rakha jata hai?', answer: 'Providers sirf safe khana best-before time ke saath list karte hain, time nikalne par listing apne aap band hoti hai, aur partners pickup par safety check karke unsafe khana mana kar sakte hain. Food safety guidelines dekhein.' },
+  },
+  'Is my kitchen’s data private?': {
+    hi: { question: 'क्या मेरी रसोई का डेटा निजी है?', answer: 'दूसरे संगठन आपकी बिक्री या बर्बादी का डेटा कभी नहीं देखते। आपके रिकॉर्ड WasteLess सर्वर पर रखे जाते हैं; साझा मॉडल के लिए हर रसोई के रिकॉर्ड अलग से सिखाए जाते हैं और सिर्फ़ मॉडल वेट जोड़े जाते हैं (फ़ेडरेटेड लर्निंग, सर्वर पर)।' },
+    hinglish: { question: 'Kya meri kitchen ka data private hai?', answer: 'Doosre organisations aapka sales ya waste data kabhi nahi dekhte. Aapke logs WasteLess server par rakhe jaate hain; shared model ke liye har kitchen ke records alag se train hote hain aur sirf model weights jode jaate hain (federated learning, server par).' },
+  },
+  'How much history is needed for a forecast?': {
+    hi: { question: 'अनुमान के लिए कितना पुराना रिकॉर्ड चाहिए?', answer: 'हर व्यंजन के लगभग दो हफ़्ते के रोज़ के रिकॉर्ड।' },
+    hinglish: { question: 'Forecast ke liye kitni history chahiye?', answer: 'Har dish ke lagbhag do hafte ke roz ke logs.' },
+  },
+};

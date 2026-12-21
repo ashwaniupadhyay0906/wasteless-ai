@@ -1,0 +1,16 @@
+# WAI v1.15: pickup calendar
+{n} pickup(s)	{n} पिकअप	{n} pickup
++{n} more	+{n} और	+{n} aur
+Agenda	एजेंडा	Agenda
+Month	महीना	Mahina
+No pickups in the next 60 days	अगले 60 दिनों में कोई पिकअप नहीं	Agle 60 din me koi pickup nahi
+No pickups on this day.	इस दिन कोई पिकअप नहीं।	Is din koi pickup nahi.
+On the way	रास्ते में	Raaste me
+Open in My pickups	मेरे पिकअप में खोलें	My pickups me kholein
+Previous	पिछला	Pichhla
+Show or hide	दिखाएँ या छिपाएँ	Dikhayein ya chhupayein
+Week	हफ़्ता	Hafta
+# WAI v1.16: forecast after a gap in logging
+Open daily food log	दैनिक फ़ूड लॉग खोलें	Daily food log kholein
+Recent food logs are missing	हाल के फ़ूड लॉग नहीं हैं	Haal ke food log nahi hain
+The forecast needs at least 4 of the last 7 days. Fill the Daily food log for the past few days and it appears here.	पूर्वानुमान के लिए पिछले 7 में से कम से कम 4 दिन का लॉग चाहिए। पिछले कुछ दिनों का दैनिक फ़ूड लॉग भरें, फिर यह यहाँ दिखेगा।	Forecast ke liye pichhle 7 me se kam se kam 4 din ka log chahiye. Pichhle kuch din ka Daily food log bharein, phir yeh yahan dikhega.

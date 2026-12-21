@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#062b26" />
+  <link rel="icon" href="/api/public/favicon" />
+  <link rel="apple-touch-icon" href="/api/public/icon/180" />
+  <link rel="manifest" href="/api/public/manifest" />
+  <meta name="description" content="WasteLess AI predicts food demand, flags waste before it happens and matches surplus food with nearby NGOs and shelters." />
+  <title>WasteLess AI — Predict. Rescue. Redistribute.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/slide-chef.webp" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/landing.css" />
+  <link rel="stylesheet" href="css/home.css" />
+  <link rel="stylesheet" href="css/pw-toggle.css" />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <link rel="stylesheet" href="/css/preloader.css" />
+  <script src="/js/preloader.js"></script>
+</head>
+<body>
+  <div class="announce" id="announce" hidden><span id="announceText"></span><button id="announceMore" hidden data-i18n>Read more →</button><button class="announce-x" id="announceClose" aria-label="Dismiss">✕</button></div>
+  <div class="maint" id="maint" hidden><div><svg class="brand-leaf" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27C5 13 13 5 27 5c0 14-8 22-22 22Z" fill="currentColor"/></svg><h2 data-i18n>We'll be right back</h2><p id="maintText"></p><button class="btn btn-ghost" data-auth="login" data-i18n>Login</button></div></div>
+  <!-- ============ v1.07 HEADER — every menu item scrolls to its section; sections and order come from Admin → Website content ============ -->
+  <div class="announce emergency" id="emergencyBar" hidden></div>
+  <header class="hdr" id="nav">
+    <div class="wrap hdr-row">
+      <a class="brand" href="#top" aria-label="WasteLess AI home" id="brandLink">
+        <img class="brand-logo" id="brandLogo" alt="" hidden />
+        <svg class="brand-leaf" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27C5 13 13 5 27 5c0 14-8 22-22 22Z" fill="currentColor"/><path d="M5 27 18 14" stroke="var(--leaf-vein)" stroke-width="2" stroke-linecap="round"/></svg>
+        <span class="brand-txt" id="brandName">WasteLess <em>AI</em></span>
+      </a>
+      <nav class="hdr-nav" id="navLinks" aria-label="Main">
+        <button data-panel="hero" data-i18n>Home</button>
+        <button data-panel="how" data-i18n>How It Works</button>
+        <div class="dd" data-dd>
+          <button class="dd-btn" aria-haspopup="true" aria-expanded="false"><span data-i18n>Features</span> <span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="dd-menu" role="menu">
+            <button role="menuitem" data-panel="features" data-i18n>Features</button>
+            <button role="menuitem" data-panel="insights" data-i18n>AI forecasting</button>
+            <button role="menuitem" data-panel="tryai" data-i18n>Try the AI</button>
+            <button role="menuitem" data-panel="live" data-i18n>Live map</button>
+          </div>
+        </div>
+        <button data-panel="impact" data-i18n>Impact</button>
+        <div class="dd" data-dd>
+          <button class="dd-btn" aria-haspopup="true" aria-expanded="false"><span data-i18n>About</span> <span class="chev" aria-hidden="true">⌄</span></button>
+          <div class="dd-menu" role="menu">
+            <button role="menuitem" data-panel="about" data-i18n>About</button>
+            <button role="menuitem" data-panel="orgs" data-i18n>For Organisations</button>
+            <button role="menuitem" data-panel="stories" data-i18n>Stories</button>
+            <button role="menuitem" data-panel="faq" data-i18n>FAQ</button>
+            <button role="menuitem" data-panel="contact" data-i18n>Contact</button>
+          </div>
+        </div>
+        <div class="mob-extra">
+          <button class="btn ghost" data-auth="login"><span data-i18n>Login</span></button>
+          <a class="btn ghost" href="/donate"><span aria-hidden="true">🍱</span> <span data-i18n>Donate food</span></a>
+          <button class="btn lime mob-join" data-auth="signup"><span data-i18n>Join the Network</span> →</button>
+        </div>
+      </nav>
+      <div class="hdr-tools">
+        <label class="pill-sel" title="Language"><span aria-hidden="true">🌐</span><select id="langSel" aria-label="Language"><option value="en">English</option><option value="hi">हिन्दी</option><option value="hinglish">Hinglish</option></select></label>
+        <div class="theme-pick">
+          <button class="icon-btn" id="themeBtn" aria-haspopup="true" aria-expanded="false" aria-label="Theme" data-i18n-aria="Theme"><span id="themeIcon" aria-hidden="true">☾</span></button>
+          <div class="theme-menu" id="themeMenu" role="menu" hidden>
+            <button role="menuitemradio" data-theme-set="system"><span aria-hidden="true">◐</span> <span data-i18n>System</span></button>
+            <button role="menuitemradio" data-theme-set="light"><span aria-hidden="true">☀</span> <span data-i18n>Light</span></button>
+            <button role="menuitemradio" data-theme-set="dark"><span aria-hidden="true">☾</span> <span data-i18n>Dark</span></button>
+            <button role="menuitemradio" data-theme-set="night"><span aria-hidden="true">✦</span> <span data-i18n>Night</span></button>
+            <button role="menuitemradio" data-theme-set="contrast"><span aria-hidden="true">◑</span> <span data-i18n>High contrast</span></button>
+          </div>
+        </div>
+        <button class="btn ghost hide-sm" data-auth="login" id="loginBtn"><span data-i18n>Login</span></button>
+        <button class="btn lime hide-sm" data-auth="signup" id="joinBtn"><span data-i18n>Join the Network</span> <span aria-hidden="true">→</span></button>
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <div id="sections">
+    <!-- ============ HERO: photo slideshow, headline, live forecast card, live numbers ============ -->
+    <section class="sec-hero" id="s-hero" data-sec="hero" aria-roledescription="carousel" aria-label="WasteLess AI highlights">
+      <div class="slides" id="slides" aria-hidden="true"></div>
+      <div class="shade" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <span class="tag"><span class="dot" aria-hidden="true"></span> <span id="heroBadge">AI for a zero-food-waste world</span></span>
+          <h1 class="headline" id="headline" aria-label="Predict. Rescue. Redistribute. Feed more.">
+            <span class="ln" id="hl1">Predict. Rescue.</span>
+            <span class="ln" id="hl2">Redistribute.</span>
+            <span class="ln accent" id="hl3">Feed more.</span>
+          </h1>
+          <p class="intro" id="heroLead">WasteLess AI forecasts how much food will actually be eaten, warns kitchens before they over-prepare, and routes safe surplus to NGOs and shelters nearby.</p>
+          <div class="ctas">
+            <a class="btn lime btn-lg" id="ctaPrimaryBtn" href="#" data-link="signup"><span id="ctaPrimary">Get Started</span> <span aria-hidden="true">→</span></a>
+            <a class="btn ghost btn-lg" id="ctaSecondaryBtn" href="#how" data-link="#how"><span aria-hidden="true">▷</span>&nbsp; <span id="ctaSecondary">See how it works</span></a>
+          </div>
+        </div>
+        <aside class="forecast glass" id="heroCards" aria-label="AI demand forecast">
+          <div class="fhead"><span class="ai-chip">AI</span><div><b data-i18n>AI Demand Forecast</b><small id="fcSub" data-i18n>Network-wide · next day</small></div></div>
+          <div class="fc-body" id="fcBody">
+            <div class="fc-empty"><p data-i18n>Forecasts appear here as soon as partner kitchens start logging their daily food data.</p></div>
+          </div>
+        </aside>
+        <div class="stats glass" id="heroStats" aria-label="Live impact">
+          <div class="stat"><span class="symbol" aria-hidden="true">🍽</span><div><b id="stMeals">—</b><small data-i18n>Meals delivered</small></div></div>
+          <div class="stat"><span class="symbol" aria-hidden="true">♻</span><div><b id="stKg">—</b><small data-i18n>kg food rescued (estimate)</small></div></div>
+          <div class="stat"><span class="symbol" aria-hidden="true">🤝</span><div><b id="stPartners">—</b><small data-i18n>Verified partner NGOs</small></div></div>
+          <div class="stat"><span class="symbol" aria-hidden="true">🌿</span><div><b id="stCo2">—</b><small data-i18n>kg CO₂e avoided (estimate)</small></div></div>
+          <p class="stats-note" id="statsNote" hidden></p>
+        </div>
+        <div class="dots" id="progress" role="tablist" aria-label="Choose photo"></div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS: route illustration + steps ============ -->
+    <section class="sec" id="s-how" data-sec="how" aria-labelledby="howT">
+      <div class="wrap">
+        <div class="split">
+          <div>
+            <div class="sec-head"><span class="eyebrow" data-i18n>Live food rescue network</span><h2 id="howT" class="sec-title">From surplus to shared</h2><p class="sub" id="howLead"></p></div>
+            <div class="flow" id="flowTrack"></div>
+          </div>
+          <div class="map-art" role="img" aria-label="Illustration: food goes from a kitchen, through a volunteer pickup, to an NGO">
+            <div class="gridmap"></div><div class="road"></div><div class="road two"></div>
+            <svg class="route-line" viewBox="0 0 600 440" preserveAspectRatio="none" aria-hidden="true"><path d="M85 320 C180 270 190 205 270 215 S390 275 490 110" fill="none" stroke="currentColor" stroke-width="5"/></svg>
+            <span class="pin p1"></span><span class="pin p2"></span><span class="pin p3"></span><span class="pin p4"></span>
+            <span class="maplabel l1" data-i18n>Kitchen</span><span class="maplabel l2" data-i18n>Volunteer pickup</span><span class="maplabel l3" data-i18n>NGO receiver</span>
+            <div class="ngo-card glass"><b data-i18n>How a match is chosen</b><small data-i18n>Distance · capacity · urgency · verification</small><span class="match" data-i18n>Illustration</span></div>
+          </div>
+        </div>
+        <div class="how-grid" id="howSteps"></div>
+        <div class="callout" id="howNote" hidden></div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section class="sec" id="s-features" data-sec="features" aria-labelledby="featT">
+      <div class="wrap">
+        <div class="sec-head"><span class="eyebrow" id="featEyebrow">Smart features</span><h2 id="featT" class="sec-title">Intelligence for every meal.</h2><p class="sub" id="featLead"></p></div>
+        <div class="cards c3" id="featCards"></div>
+      </div>
+    </section>
+
+    <!-- ============ AI FORECASTING (real model output only) ============ -->
+    <section class="sec" id="s-insights" data-sec="insights" aria-labelledby="insT">
+      <div class="wrap split ai-split">
+        <div>
+          <div class="sec-head"><span class="eyebrow" id="insEyebrow">AI insights · forecasting</span><h2 id="insT" class="sec-title"><span id="insTitle">Predict demand.</span><br><span class="lime-text" id="insAccent">Prevent surplus.</span></h2><p class="sub" id="insLead"></p></div>
+          <div id="insBoxes"></div>
+        </div>
+        <div class="dash glass-card">
+          <h3 data-i18n>Network demand, next 7 days</h3>
+          <p class="muted small" id="insSub"></p>
+          <div id="insChart"><div class="empty-state"><span aria-hidden="true">📈</span><b data-i18n>Data not available yet</b><p data-i18n>The forecast chart appears when partner kitchens have about two weeks of daily logs and a model has been trained.</p></div></div>
+          <p class="muted small" id="insNote"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ IMPACT ============ -->
+    <section class="sec" id="s-impact" data-sec="impact" aria-labelledby="impactT">
+      <div class="wrap split top">
+        <div class="sec-head"><span class="eyebrow" data-i18n>Live impact</span><h2 id="impactT" class="sec-title">Food that reached people, counted as it happens</h2>
+          <p class="sub" data-i18n>Every number comes from confirmed deliveries. Nothing is estimated or invented.</p>
+          <ul class="ticks" id="impactPoints"></ul></div>
+        <div>
+          <div class="impact-live" id="sxImpactBox"><p class="muted" data-i18n>Loading live impact…</p></div>
+          <p class="muted small method" id="impactMethod"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LIVE MAP ============ -->
+    <section class="sec" id="s-live" data-sec="live" aria-labelledby="liveT">
+      <div class="wrap">
+        <div class="sec-head"><span class="eyebrow" data-i18n>Live map</span><h2 id="liveT" class="sec-title" data-i18n>Live impact map</h2>
+          <p class="sub" data-i18n>Cities on the network and the kitchens and NGOs doing the most this month.</p></div>
+        <div class="ticker-big" id="liveTicker"></div>
+        <div class="live-wrap"><div id="liveMap" class="live-map"><p class="muted" data-i18n>Loading…</p></div><div id="liveBoard" class="glass-card"></div></div>
+        <p class="small"><a class="link" href="/transparency" data-i18n>Full transparency report</a> · <a class="link" href="/verify" data-i18n>Verify a delivery or certificate</a></p>
+      </div>
+    </section>
+
+    <!-- ============ TRY THE AI ============ -->
+    <section class="sec" id="s-tryai" data-sec="tryai" aria-labelledby="tryT">
+      <div class="wrap split top">
+        <div class="sec-head">
+          <span class="eyebrow">✦ WasteLess AI</span>
+          <h2 id="tryT" class="sec-title" data-i18n>How much would your kitchen save?</h2>
+          <p class="sub" data-i18n>Tell us how many meals you cook each day. The AI looks at real kitchens on WasteLess and estimates how much is usually left over.</p>
+          <div class="prompt-chips" id="askChips">
+            <button data-ask="How does WasteLess AI work?" data-i18n>How does WasteLess AI work?</button>
+            <button data-ask="How do I register my kitchen?" data-i18n>How do I register my kitchen?</button>
+            <button data-ask="I have extra food from a wedding" data-i18n>I have extra food from a wedding</button>
+            <button data-ask="How many meals were saved?" data-i18n>How many meals were saved?</button>
+          </div>
+        </div>
+        <div class="glass-card try-card">
+          <h3 data-i18n>Leftover estimate</h3>
+          <form id="tryForm" class="form"><div class="grid2"><label><span data-i18n>Meals you prepare</span><input name="prepared" type="number" min="1" required value="200" /></label>
+            <label><span data-i18n>Day</span><select name="weekday" id="tryDay"></select></label></div>
+            <label><span data-i18n>Meal</span><select name="meal_slot"><option value="" data-i18n>Any</option><option value="breakfast" data-i18n>Breakfast</option><option value="lunch" data-i18n>Lunch</option><option value="dinner" data-i18n>Dinner</option></select></label>
+            <p class="form-msg" role="status"></p><button class="btn lime" type="submit"><span data-i18n>Estimate</span> →</button></form>
+          <div id="tryOut"></div>
+          <h3 data-i18n>Impact calculator</h3>
+          <p class="muted small" data-i18n>If your kitchen shares this many meals every day, in one year that is:</p>
+          <label class="calc"><input type="range" id="calcMeals" min="5" max="500" value="40" aria-label="Meals per day" /> <b id="calcN">40</b> <span data-i18n>meals / day</span></label>
+          <div class="calc-out" id="calcOut"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JOIN AS KITCHEN / NGO ============ -->
+    <section class="sec" id="s-orgs" data-sec="orgs" aria-labelledby="orgsT">
+      <div class="wrap">
+        <div class="sec-head"><span class="eyebrow" data-i18n>For organisations</span><h2 id="orgsT" class="sec-title" data-i18n>Choose how you join</h2><p class="sub" id="orgsNote"></p></div>
+        <div class="role-grid" id="roleGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ STORIES (only published, reviewed stories) ============ -->
+    <section class="sec" id="s-stories" data-sec="stories" aria-labelledby="storiesT">
+      <div class="wrap">
+        <div class="sec-head"><span class="eyebrow" data-i18n>Stories</span><h2 id="storiesT" class="sec-title" data-i18n>From the people behind the meals</h2></div>
+        <div class="story-grid" id="sxStoriesBox"><p class="muted" data-i18n>Loading stories…</p></div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="sec" id="s-about" data-sec="about" aria-labelledby="aboutT">
+      <div class="wrap">
+        <div class="sec-head"><span class="eyebrow" data-i18n>About WasteLess AI</span><h2 id="aboutT" class="sec-title">Why we built WasteLess AI</h2><p class="sub" id="aboutText"></p></div>
+        <div class="cards c3" id="aboutValues"></div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="sec" id="s-faq" data-sec="faq" aria-labelledby="faqT">
+      <div class="wrap split top">
+        <div class="sec-head"><span class="eyebrow" data-i18n>FAQ</span><h2 id="faqT" class="sec-title" data-i18n>Questions people ask</h2>
+          <p class="sub" data-i18n>Still have a question?</p><div><button class="btn ghost" data-panel="contact" data-i18n>Contact us</button></div></div>
+        <div id="sxFaqBox"></div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="sec" id="s-contact" data-sec="contact" aria-labelledby="contactT">
+      <div class="wrap split top">
+        <div class="sec-head"><span class="eyebrow" data-i18n>Contact</span><h2 id="contactT" class="sec-title">Get in touch</h2><p class="sub" id="contactLead"></p>
+          <ul class="contact-list" id="contactList"></ul></div>
+        <div class="glass-card">
+          <h3 data-i18n>Send a message</h3>
+          <p class="muted small" data-i18n>Send us a message and an administrator will reply.</p>
+          <form id="contactForm" class="form" novalidate>
+            <div class="grid2"><label><span data-i18n>Name</span><input name="name" required minlength="2" maxlength="80" autocomplete="name" /></label>
+            <label><span data-i18n>Email</span><input name="email" type="email" required autocomplete="email" /></label></div>
+            <label><span data-i18n>Subject</span><input name="subject" maxlength="120" /></label>
+            <label><span data-i18n>Message</span><textarea name="message" rows="4" required minlength="10" maxlength="2000"></textarea></label>
+            <p class="form-msg" role="status"></p><button class="btn lime" type="submit"><span data-i18n>Send message</span> →</button></form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JOIN THE NETWORK (call to action) ============ -->
+    <section class="sec" id="s-cta" data-sec="cta" aria-labelledby="ctaT">
+      <div class="wrap"><div class="cta-box">
+        <span class="eyebrow" id="ctaEyebrow">Join the network</span>
+        <h2 id="ctaT" class="sec-title">Help good food find its next destination.</h2>
+        <p id="ctaText"></p>
+        <div class="ctas center"><a class="btn lime btn-lg" id="ctaBtn" href="#" data-link="signup"><span id="ctaBtnText">Join the Network</span> →</a>
+          <a class="btn ghost btn-lg" href="/donate"><span aria-hidden="true">🍱</span> <span data-i18n>Donate food</span></a></div>
+      </div></div>
+    </section>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <a class="brand" href="#top"><svg class="brand-leaf" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27C5 13 13 5 27 5c0 14-8 22-22 22Z" fill="currentColor"/></svg><span class="brand-txt" id="footName">WasteLess <em>AI</em></span></a>
+          <p id="footTag">Predict smarter. Rescue surplus. Redistribute with purpose.</p>
+        </div>
+        <div><b data-i18n>Explore</b><button data-panel="how" data-i18n>How it works</button><button data-panel="features" data-i18n>Features</button><button data-panel="impact" data-i18n>Impact</button><button data-panel="tryai" data-i18n>Try the AI</button><button data-panel="updates" data-i18n>What's new</button></div>
+        <div><b data-i18n>Network</b><button data-auth="signup" data-role="provider" data-i18n>Food providers</button><button data-auth="signup" data-role="ngo" data-i18n>NGO receivers</button><a href="/donate" data-i18n>Donate food</a><a href="/rsvp" data-i18n>Hostel mess RSVP</a></div>
+        <div><b data-i18n>Trust and help</b><a href="/transparency" data-i18n>Transparency report</a><a href="/verify" data-i18n>Verify a record</a><button data-panel="privacy" data-i18n>Privacy</button><button data-panel="terms" data-i18n>Terms</button><button data-panel="safety" data-i18n>Food safety</button></div>
+      </div>
+      <div class="copyright"><span id="footCopy"></span><span id="footCredit" class="foot-credit" hidden></span></div>
+    </div>
+  </footer>
+
+  <!-- ============ SIDE PANELS (menu content) ============ -->
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
+    <header class="drawer-head">
+      <span class="drawer-kicker" id="drawerKicker"></span>
+      <h2 id="drawerTitle"></h2>
+      <button class="x" id="drawerClose" aria-label="Close" data-i18n-aria="Close">✕</button>
+    </header>
+    <div class="drawer-body" id="drawerBody"></div>
+  </aside>
+
+  <!-- ============ AUTH MODAL ============ -->
+  <div class="modal" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle" hidden>
+    <div class="modal-card">
+      <aside class="auth-side" aria-hidden="true">
+        <img class="auth-logo" src="/api/public/icon/192" alt="" />
+        <p class="auth-kicker" data-i18n>Food rescue network</p>
+        <h3 class="auth-head"><span data-i18n>Predict.</span> <span data-i18n>Rescue.</span> <em data-i18n>Feed more.</em></h3>
+        <ul class="auth-points">
+          <li data-i18n>Forecast tomorrow’s cooking from your own food logs</li>
+          <li data-i18n>Hand extra food to verified NGOs nearby</li>
+          <li data-i18n>Every handover confirmed with a one-time code</li>
+        </ul>
+        <p class="auth-foot" data-i18n>Your data stays in your account. Admin sign-in is separate.</p>
+      </aside>
+      <button class="x" data-close aria-label="Close" data-i18n-aria="Close">✕</button>
+      <div class="tabs" role="tablist">
+        <button role="tab" data-tab="login" aria-selected="true" data-i18n>Login</button>
+        <button role="tab" data-tab="signup" aria-selected="false" data-i18n>Create account</button>
+      </div>
+      <h2 id="authTitle">Welcome back</h2>
+
+      <form id="loginForm" class="form" novalidate>
+        <label><span data-i18n>Email</span><input name="email" type="email" required autocomplete="email" /></label>
+        <label><span data-i18n>Password</span><input name="password" type="password" required autocomplete="current-password" /></label>
+        <p class="form-msg" role="status"></p>
+        <button class="btn btn-primary btn-block" type="submit"><span data-i18n>Login</span> →</button>
+        <button type="button" class="link-btn" id="toForgot" data-i18n>Forgot password?</button>
+      </form>
+
+      <form id="twofaForm" class="form" novalidate hidden>
+        <p class="muted small" data-i18n>Open your authenticator app and enter the 6-digit code. You can also use one of your recovery codes.</p>
+        <label><span data-i18n>Code</span><input name="code" class="otp-input" inputmode="numeric" autocomplete="one-time-code" required minlength="6" maxlength="11" /></label>
+        <p class="form-msg" role="status"></p>
+        <button class="btn btn-primary btn-block" type="submit"><span data-i18n>Verify</span> →</button>
+        <button type="button" class="link-btn" data-tab-go="login">← <span data-i18n>Back to login</span></button>
+      </form>
+
+      <form id="forgotForm" class="form" novalidate hidden>
+        <p class="muted small" data-i18n>Enter your account email, then choose how to get back in.</p>
+        <label><span data-i18n>Email</span><input name="email" type="email" required autocomplete="email" /></label>
+        <div class="rec-methods" role="radiogroup" aria-label="Way to reset" id="recMethods">
+          <label class="rec-m"><input type="radio" name="method" value="question" /><span><b data-i18n>Security questions</b><small data-i18n>Answer the two questions you set</small></span></label>
+          <label class="rec-m"><input type="radio" name="method" value="email" checked /><span><b data-i18n>Code by email</b><small data-i18n>6-digit code to your registered email</small></span></label>
+          <label class="rec-m"><input type="radio" name="method" value="sms" /><span><b data-i18n>Code by SMS</b><small data-i18n>6-digit code to your registered mobile</small></span></label>
+          <label class="rec-m"><input type="radio" name="method" value="admin" /><span><b data-i18n>Ask the administrator</b><small data-i18n>A reset link is sent to your registered email</small></span></label>
+        </div>
+        <div id="recStep" class="form"></div>
+        <p class="form-msg" role="status"></p>
+        <button class="btn btn-primary btn-block" type="submit" id="recGo"><span>Continue</span> →</button>
+        <button type="button" class="link-btn" data-tab-go="login">← <span data-i18n>Back to login</span></button>
+      </form>
+
+      <form id="resetForm" class="form" novalidate hidden>
+        <label><span><span data-i18n>New password</span> <small data-i18n>(min 8 characters)</small></span><input name="password" type="password" required minlength="8" autocomplete="new-password" /></label>
+        <label><span data-i18n>Confirm password</span><input name="confirm" type="password" required minlength="8" autocomplete="new-password" /></label>
+        <p class="form-msg" role="status"></p>
+        <button class="btn btn-primary btn-block" type="submit"><span data-i18n>Set new password</span> →</button>
+      </form>
+
+      <form id="signupForm" class="form" novalidate hidden>
+        <div class="seg" role="radiogroup" aria-label="I am a">
+          <label><input type="radio" name="role" value="provider" checked /><span data-i18n>Food provider</span></label>
+          <label><input type="radio" name="role" value="ngo" /><span data-i18n>NGO / partner</span></label>
+        </div>
+        <p class="small muted role-help"><span data-i18n>Giving food as a donor? No account needed.</span> <a href="/donate" data-i18n>Donate food</a>. <span data-i18n>Want to volunteer? Your local NGO adds volunteers to its team.</span></p>
+        <div class="grid2">
+          <label><span data-i18n>Your name</span><input name="name" required minlength="2" autocomplete="name" /></label>
+          <label><span data-i18n>Email</span><input name="email" type="email" required autocomplete="email" /></label>
+        </div>
+        <label><span><span data-i18n>Password</span> <small data-i18n>(8+ characters, letters and numbers)</small></span><input name="password" type="password" required minlength="8" autocomplete="new-password" /></label>
+        <div class="grid2">
+          <label><span data-i18n>Organisation name</span><input name="org_name" required minlength="2" /></label>
+          <label><span data-i18n>Type</span><select name="org_type" id="orgType"></select></label>
+        </div>
+        <div class="loc">
+          <button type="button" class="btn btn-ghost" id="useLoc">⌖ <span data-i18n>Use my current location</span></button>
+          <span id="locTxt" class="muted" data-i18n>Fills country, state, city and address for you. Location helps match surplus with nearby partners.</span>
+          <input type="hidden" name="lat" /><input type="hidden" name="lng" />
+        </div>
+        <div class="grid3">
+          <label><span data-i18n>Country</span><select name="country_code" id="countrySel" required></select></label>
+          <label><span data-i18n>State</span><select name="state" id="stateSel" required></select></label>
+          <label><span data-i18n>City / town</span><select id="citySel" required></select></label>
+        </div>
+        <input type="hidden" name="city_id" id="cityIdIn" /><input type="hidden" name="city_lat" id="cityLatIn" /><input type="hidden" name="city_lng" id="cityLngIn" />
+        <label id="cityOther" hidden><span data-i18n>Your city / town / district</span><input name="city" id="cityOtherIn" maxlength="60" /></label>
+        <p class="muted small" id="cityWait" hidden></p>
+        <div class="grid2">
+          <label><span data-i18n>Phone</span><input name="phone" inputmode="tel" /></label>
+        </div>
+        <label><span data-i18n>Address</span><input name="address" /></label>
+        <label class="ngo-only" hidden><span data-i18n>Meals you can receive per day</span><input name="capacity_meals" type="number" min="0" /></label>
+        <input type="hidden" name="ref" /><input type="hidden" name="utm" />
+        <label class="consent"><input type="checkbox" name="consent" value="1" required /><span><span data-i18n>I agree to the</span> <button type="button" class="link-btn" data-panel="privacy" data-i18n>Privacy</button> &amp; <button type="button" class="link-btn" data-panel="terms" data-i18n>Terms</button><span data-i18n>, and allow my organisation's data to be used to run the service (DPDP Act 2023).</span></span></label>
+        <p class="form-msg" role="status"></p>
+        <button class="btn btn-primary btn-block" type="submit"><span data-i18n>Create account</span> →</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="ticker" id="ticker" hidden aria-live="off"></div>
+  <div class="cookie" id="cookieBar" hidden><span data-i18n>We use only essential cookies (login, language). No tracking or ads.</span> <button class="btn btn-ghost btn-sm" id="cookieOk" data-i18n>OK</button></div>
+  <script src="js/landing.js" type="module"></script>
+  <script src="js/chat-widget.js" defer></script>
+  <script src="js/pw-toggle.js" defer></script>
+</body>
+</html>

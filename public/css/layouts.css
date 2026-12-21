@@ -1,0 +1,71 @@
+/* WAI v1.12: page layouts used by the styles in Admin → Appearance (set as data-layout on <html> by js/preloader.js).
+   standard  — the original sidebar
+   floating  — a sidebar and header that float away from the screen edges, with round corners
+   rail      — a slim icon rail that opens on hover or keyboard focus
+   topnav    — the menu runs across the top; each group opens a drop-down
+   twolevel  — group icons on the left, the pages of the chosen group beside them
+   Only screens wider than 920 px change; phones and small tablets always use the drawer menu. */
+
+html.wl-app:not([style*='--vh']) { --vh: 100vh; }
+
+@media (min-width: 921px) {
+  html.wl-app .side { height: var(--vh); }
+  html.wl-app .shell { min-height: var(--vh); }
+
+  /* ---------------------------------------------------------------- floating */
+  html[data-layout="floating"] .shell { grid-template-columns: 272px minmax(0, 1fr); column-gap: 18px; padding-left: 16px; }
+  html[data-layout="floating"] .side { top: 16px; height: calc(var(--vh) - 32px); margin: 16px 0; border-radius: 26px; box-shadow: 0 24px 60px -24px rgba(0, 0, 0, .6); border: 1px solid rgba(255, 255, 255, .07); }
+  html[data-layout="floating"] .side-head { border-bottom-color: transparent; padding-top: 22px; }
+  html[data-layout="floating"] .menu a { border-radius: 999px; padding-left: 14px; }
+  html[data-layout="floating"] .me-card { border-radius: 999px; }
+  html[data-layout="floating"] .top { top: 12px; margin: 16px 16px 0 0; border-radius: 22px; border: 1px solid var(--line); box-shadow: 0 10px 30px -18px rgba(0, 0, 0, .45); }
+  html[data-layout="floating"] .view { padding: 22px 18px 60px 2px; }
+  html[data-layout="floating"] .offline-bar { margin: 12px 16px 0 0; border-radius: 14px; }
+
+  /* ---------------------------------------------------------------- rail */
+  html[data-layout="rail"] .shell { grid-template-columns: 78px minmax(0, 1fr); }
+  html[data-layout="rail"] .side { width: 78px; z-index: 45; transition: width .22s ease, box-shadow .22s ease; }
+  html[data-layout="rail"] .side:hover, html[data-layout="rail"] .side:focus-within { width: 278px; box-shadow: 24px 0 50px -24px rgba(0, 0, 0, .55); }
+  html[data-layout="rail"] .side:not(:hover):not(:focus-within) :is(.panel-tag, .brand-name, .grp span, .menu a > span:last-child, .version-chip, .me-txt, .me-out) { visibility: hidden; }
+  html[data-layout="rail"] .side:not(:hover):not(:focus-within) .brand-default { font-size: 0; }
+  html[data-layout="rail"] .side:not(:hover):not(:focus-within) .brand-img img { max-width: 44px; object-fit: cover; object-position: left center; }
+  html[data-layout="rail"] .side:not(:hover):not(:focus-within) .menu button.grp { height: 14px; border-bottom: 1px solid rgba(190, 255, 230, .12); margin-bottom: 6px; }
+  html[data-layout="rail"] .side:not(:hover):not(:focus-within) .version-chip { height: 0; padding: 0; border: 0; overflow: hidden; }
+  html[data-layout="rail"] .side:not(:hover):not(:focus-within) .me-card { padding: 6px; justify-content: center; background: transparent; border-color: transparent; }
+  html[data-layout="rail"] .menu a { padding: 11px 14px; }
+  html[data-layout="rail"] .menu a .ic { font-size: 1.12rem; min-width: 22px; text-align: center; }
+
+  /* ---------------------------------------------------------------- top menu */
+  html[data-layout="topnav"] .shell { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; }
+  html[data-layout="topnav"] .side { position: sticky; top: 0; z-index: 45; height: auto; min-height: 62px; flex-direction: row; align-items: center; gap: 14px; padding: 0 22px; overflow: visible; border-right: 0; border-bottom: 1px solid rgba(255, 255, 255, .08); }
+  html[data-layout="topnav"] .side-head { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 0; flex: none; }
+  html[data-layout="topnav"] .side-head .panel-tag { font-size: .62rem; }
+  html[data-layout="topnav"] .menu { display: flex; flex-wrap: wrap; align-items: center; gap: 2px; flex: 1 1 auto; overflow: visible; padding: 8px 0; min-width: 0; }
+  html[data-layout="topnav"] .grp-box { position: relative; }
+  html[data-layout="topnav"] .menu button.grp { width: auto; margin: 0; padding: 9px 14px; border-radius: 999px; font-size: .86rem; letter-spacing: 0; text-transform: none; font-weight: 600; color: rgba(234, 246, 242, .86); gap: 6px; }
+  html[data-layout="topnav"] .menu button.grp:hover, html[data-layout="topnav"] .grp-box.open > button.grp { background: rgba(255, 255, 255, .1); color: #fff; }
+  html[data-layout="topnav"] .grp-box.has-on > button.grp { background: color-mix(in srgb, var(--brand) 22%, transparent); color: #fff; }
+  html[data-layout="topnav"] .grp-box .grp-chev { transform: none !important; font-size: .7rem; opacity: .8; }
+  html[data-layout="topnav"] .grp-pages { display: none; position: absolute; top: 100%; left: 0; z-index: 60; min-width: 250px; max-height: 70vh; overflow-y: auto; margin-top: 6px; padding: 8px; border-radius: 16px;
+    background: var(--side); border: 1px solid rgba(255, 255, 255, .1); box-shadow: 0 24px 50px -16px rgba(0, 0, 0, .6); }
+  html[data-layout="topnav"] .grp-box.open .grp-pages { display: grid; gap: 2px; animation: fadeUp .16s ease; }
+  html[data-layout="topnav"] .grp-box:last-child .grp-pages, html[data-layout="topnav"] .grp-box:nth-last-child(2) .grp-pages { left: auto; right: 0; }
+  html[data-layout="topnav"] .side-foot { display: none; }
+  html[data-layout="topnav"] .top { position: relative; top: auto; }
+
+  /* ---------------------------------------------------------------- two-level menu */
+  html[data-layout="twolevel"] .shell { grid-template-columns: 304px minmax(0, 1fr); }
+  html[data-layout="twolevel"] .menu.tl { display: grid; grid-template-columns: 78px minmax(0, 1fr); padding: 0; overflow: hidden; }
+  html[data-layout="twolevel"] .tl-rail { display: grid; align-content: start; gap: 4px; padding: 10px 8px; overflow-y: auto; background: rgba(0, 0, 0, .2); border-right: 1px solid rgba(255, 255, 255, .06); scrollbar-width: none; }
+  html[data-layout="twolevel"] .tl-rail button { display: grid; justify-items: center; gap: 4px; padding: 9px 4px; border: 0; border-radius: 12px; background: transparent; color: rgba(234, 246, 242, .72); cursor: pointer; font: inherit; }
+  html[data-layout="twolevel"] .tl-rail button .ic { font-size: 1.15rem; }
+  html[data-layout="twolevel"] .tl-rail small { font-size: .6rem; line-height: 1.15; text-align: center; overflow-wrap: anywhere; max-height: 2.4em; overflow: hidden; }
+  html[data-layout="twolevel"] .tl-rail button:hover { background: rgba(255, 255, 255, .07); color: #fff; }
+  html[data-layout="twolevel"] .tl-rail button.on { background: rgba(255, 255, 255, .14); color: #fff; box-shadow: inset 3px 0 0 var(--brand); }
+  html[data-layout="twolevel"] .tl-rail button:focus-visible { outline: 2px solid var(--brand); outline-offset: -2px; }
+  html[data-layout="twolevel"] .tl-pages { overflow-y: auto; padding: 6px 10px 16px; min-width: 0; }
+  html[data-layout="twolevel"] .tl-pages .grp { display: block; margin: 14px 8px 8px; font-size: .68rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: rgba(214, 240, 232, .55); }
+}
+[data-theme="contrast"] .tl-rail button.on { background: #ffe600 !important; color: #000 !important; }
+/* v1.12: the page column never grows wider than the screen, so wide tables scroll inside their own box */
+html.wl-app .view, html.wl-app .card { grid-template-columns: minmax(0, 1fr); }
